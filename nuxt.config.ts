@@ -27,7 +27,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: "es" },
-      title: "NeoCaoh — Simulador Pokémon TCG gratis en español",
+      title: "NEOTCG (NeoCaoh) — Simulador Pokémon TCG gratis en español",
       meta: [
         { charset: "utf-8" },
         { name: "viewport", content: "width=device-width, initial-scale=1" },
@@ -35,13 +35,16 @@ export default defineNuxtConfig({
         {
           name: "description",
           content:
-            "NeoCaoh es el simulador Pokémon TCG gratis de la comunidad hispana. Juega online en español, arma tu mazo con las expansiones Neo y desafía a entrenadores de todo el mundo.",
+            "NEOTCG (NeoCaoh) es el simulador Pokémon TCG gratis de la comunidad hispana. Juega online en español con Base Set, Jungle, Fossil, Team Rocket, Gym y la era Neo: arma tu mazo, compite en ranking y torneos.",
         },
         // Vista previa al compartir (WhatsApp, Facebook, X, Discord)
         { property: "og:type", content: "website" },
-        { property: "og:site_name", content: "NeoCaoh" },
+        { property: "og:site_name", content: "NEOTCG" },
         { property: "og:locale", content: "es_CL" },
-        { property: "og:title", content: "NeoCaoh — Un nuevo comienzo" },
+        { property: "og:locale:alternate", content: "en_US" },
+        { name: "application-name", content: "NEOTCG" },
+        { name: "apple-mobile-web-app-title", content: "NEOTCG" },
+        { property: "og:title", content: "NEOTCG — Simulador Pokémon TCG gratis" },
         {
           property: "og:description",
           content:
@@ -61,6 +64,7 @@ export default defineNuxtConfig({
         { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32.png" },
         { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
         { rel: "manifest", href: "/site.webmanifest" },
+        { rel: "alternate", type: "text/plain", href: "/llms.txt", title: "LLMs.txt" },
         { rel: "preconnect", href: "https://fonts.googleapis.com" },
         {
           rel: "stylesheet",
@@ -92,9 +96,10 @@ export default defineNuxtConfig({
 
   // Optimizamos Nitro para Vercel (quitamos el prerender forzado que congela la página)
   nitro: {
+    // El sitemap ya no se prerenderiza: incluye los mazos públicos y debe salir al día
     prerender: {
-      crawlLinks: true,
-      routes: ["/sitemap.xml"],
+      crawlLinks: false,
+      routes: [],
       failOnError: false,
     },
   },
@@ -106,6 +111,8 @@ export default defineNuxtConfig({
     "/imagenes del juego/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/icons/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     // El catálogo cambia al correr `npm run subir-cartas`: poco tiempo + revalidar en segundo plano
+    "/llms.txt": { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=86400" } },
+    "/llms-full.txt": { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=86400" } },
     "/data/**": { headers: { "cache-control": "public, max-age=3600, stale-while-revalidate=86400" } },
   },
 

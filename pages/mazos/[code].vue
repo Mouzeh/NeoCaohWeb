@@ -11,17 +11,97 @@ const code = computed(() => String(route.params.code).toUpperCase());
 const catalog = ref<Record<string, CardInfo> | null>(null);
 const catalogReady = ref(false);
 const deck = ref<DeckDetail | null>(null);
+// (se llena con lo del SSR más abajo para que la página llegue renderizada)
 const reviews = ref<DeckReview[]>([]);
 const me = ref<DeckMe | null>(null);
 const loading = ref(true);
 const notFound = ref("");
 
-usePageSeo({
-  title: "Mazo de la comunidad — NeoCaoh",
-  description: "Lista de cartas, valoraciones y comentarios de un mazo de la comunidad de NeoCaoh.",
+// SEO: el servidor de la web pide el mazo (sin sesión) para que buscadores e IAs
+// lean título, descripción y lista de cartas. Los privados dan 404 → noindex.
+const api = useRuntimeConfig().public.gameApi as string;
+const { data: seoDeck } = await useAsyncData(
+  `deck-seo-${code.value}`,
+  () =>
+    $fetch<{ deck: DeckDetail }>(`${api}/api/community-decks/${encodeURIComponent(code.value)}`, { query: { seo: 1 } })
+      .then((r) => r.deck)
+      .catch(() => null),
+  { server: true, lazy: false },
+);
+if (seoDeck.value && !deck.value) {
+  deck.value = { ...seoDeck.value };
+  loading.value = false;
+}
+const TYPE_ES: Record<string, string> = Object.fromEntries(Object.entries(TYPE_META).map(([k, v]) => [k, v.label]));
+const seoTitle = computed(() =>
+  seoDeck.value ? `${seoDeck.value.name} — mazo de ${seoDeck.value.author} | Mazos NEOTCG` : "Mazo de la comunidad — NEOTCG",
+);
+const seoDesc = computed(() => {
+  const d = seoDeck.value;
+  if (!d) return "Lista de cartas, valoraciones y comentarios de un mazo de la comunidad de NEOTCG (NeoCaoh).";
+  const types = d.types.map((t) => TYPE_ES[t] || t).join(", ");
+  const strat = d.description ? ` ${d.description.replace(/\s+/g, " ").slice(0, 110)}` : "";
+  return `Mazo Pokémon TCG tier ${d.tier}${types ? ` de tipo ${types}` : ""} armado por ${d.author}: 60 cartas, ${d.rating_count ? `${d.rating.toFixed(1)}★ en ${d.rating_count} reseñas, ` : ""}${d.copies} copias.${strat}`.slice(0, 300);
 });
-watch(deck, (d) => {
-  if (d) useHead({ title: `${d.name} por ${d.author} — Mazos NeoCaoh` });
+const seoImage = computed(() => {
+  const id = seoDeck.value?.cover?.[0];
+  return id ? `https://play.neotcg.cl/cards/${encodeURIComponent(id)}.webp` : undefined;
+});
+useSeoMeta({
+  title: seoTitle,
+  description: seoDesc,
+  ogTitle: seoTitle,
+  ogDescription: seoDesc,
+  ogType: "article",
+  ogImage: seoImage,
+  twitterTitle: seoTitle,
+  twitterDescription: seoDesc,
+  robots: () => (seoDeck.value ? "index, follow" : "noindex, nofollow"),
+});
+useHead(() => {
+  const d = seoDeck.value;
+  if (!d) return {};
+  const url = `https://www.neotcg.cl/mazos/${d.code}`;
+  return {
+    script: [
+      {
+        type: "application/ld+json",
+        innerHTML: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CreativeWork",
+              "@id": `${url}#deck`,
+              name: d.name,
+              url,
+              inLanguage: "es",
+              genre: "Mazo de Pokémon TCG",
+              author: { "@type": "Person", name: d.author },
+              dateCreated: d.created_at.replace(" ", "T") + "Z",
+              dateModified: d.updated_at.replace(" ", "T") + "Z",
+              description: seoDesc.value,
+              image: seoImage.value,
+              isPartOf: { "@type": "VideoGame", name: "NEOTCG", url: "https://www.neotcg.cl/" },
+              ...(d.rating_count
+                ? { aggregateRating: { "@type": "AggregateRating", ratingValue: d.rating, ratingCount: d.rating_count, bestRating: 5, worstRating: 1 } }
+                : {}),
+              interactionStatistic: [
+                { "@type": "InteractionCounter", interactionType: "https://schema.org/LikeAction", userInteractionCount: d.likes },
+              ],
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "NEOTCG", item: "https://www.neotcg.cl/" },
+                { "@type": "ListItem", position: 2, name: "Mazos", item: "https://www.neotcg.cl/mazos" },
+                { "@type": "ListItem", position: 3, name: d.name, item: url },
+              ],
+            },
+          ],
+        }),
+      },
+    ],
+  };
 });
 
 async function load() {
@@ -195,6 +275,22 @@ async function saveEdit() {
     alert(e.message);
   }
 }
+const visBusy = ref(false);
+async function toggleVisibility() {
+  if (!deck.value) return;
+  const toPrivate = !deck.value.private;
+  if (toPrivate && !confirm("¿Hacerlo privado? Deja de salir en la lista y nadie más podrá verlo ni importarlo.")) return;
+  visBusy.value = true;
+  try {
+    await decksApi.update(code.value, { visibility: toPrivate ? "private" : "public" });
+    deck.value.private = toPrivate;
+  } catch (e: any) {
+    alert(e.message);
+  } finally {
+    visBusy.value = false;
+  }
+}
+
 async function removeDeck() {
   if (!confirm("¿Borrar este mazo de la web? Se pierden sus reseñas y me gusta.")) return;
   try {
@@ -240,6 +336,9 @@ const fmtDate = (s: string) =>
               <img decoding="async" :src="TYPE_META[t]?.icon" alt="" class="w-5 h-5" />{{ TYPE_META[t]?.label }}
             </span>
             <span v-if="deck.hidden" class="rounded-full bg-scarlet/80 px-3 py-1 text-sm">Oculto</span>
+            <span v-if="deck.private" class="inline-flex items-center gap-1.5 rounded-full bg-night/60 px-3 py-1 text-sm">
+              <AppIcon name="lock" class="w-3.5 h-3.5" />Privado · solo tú lo ves
+            </span>
           </div>
 
           <template v-if="!editing">
@@ -304,6 +403,7 @@ const fmtDate = (s: string) =>
               {{ copied ? "¡Copiado!" : code }}
             </button>
             <button
+              v-if="!deck.private"
               type="button"
               class="btn-outline"
               :class="me?.liked ? '!border-scarlet !text-[#FF9AAC]' : ''"
@@ -316,6 +416,10 @@ const fmtDate = (s: string) =>
             </button>
             <button v-if="me?.is_author && !editing" type="button" class="btn-outline" @click="startEdit">
               <AppIcon name="edit" class="w-4 h-4" /> Editar
+            </button>
+            <button v-if="me?.is_author" type="button" class="btn-outline" :disabled="visBusy" @click="toggleVisibility">
+              <AppIcon :name="deck.private ? 'globe' : 'lock'" class="w-4 h-4" />
+              {{ deck.private ? "Hacer público" : "Hacer privado" }}
             </button>
             <button v-if="me?.can_delete" type="button" class="btn-outline hover:!border-scarlet" @click="removeDeck">
               <AppIcon name="trash" class="w-4 h-4" /> Borrar

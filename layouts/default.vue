@@ -4,6 +4,7 @@
     <main>
       <slot />
     </main>
+    <FriendCommunities />
     <AppFooter />
     <CookieBanner />
   </div>

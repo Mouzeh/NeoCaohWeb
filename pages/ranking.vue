@@ -13,7 +13,9 @@ usePageSeo({
       big="ranking"
       :title="['Quién manda', 'en la mesa']"
       description="Los mejores entrenadores por ELO y las cartas que más se están jugando este mes. Se actualiza cada minuto."
-    />
+    >
+      <NuxtLink to="/jugadores" class="btn-outline"><AppIcon name="users" class="w-4 h-4" /> Ver todos los jugadores</NuxtLink>
+    </PageHero>
     <LiveBoard />
   </div>
 </template>

@@ -45,6 +45,12 @@ const cover = computed(() => props.deck.cover.map((id) => cardOf(props.catalog, 
         :title="`Tier ${deck.tier}`"
         >{{ deck.tier }}</span
       >
+      <span
+        v-if="deck.private"
+        class="absolute top-11 left-3 inline-flex items-center gap-1 rounded-full bg-night/80 px-2.5 py-0.5 text-xs font-medium text-white/85"
+        title="Privado: solo tú lo ves"
+        ><AppIcon name="lock" class="w-3 h-3" />Privado</span
+      >
       <span class="absolute top-3 right-3 flex gap-1">
         <img decoding="async"
           v-for="t in deck.types"

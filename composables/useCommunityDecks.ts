@@ -17,7 +17,11 @@ export type DeckSummary = {
   created_at: string;
   updated_at: string;
   hidden?: boolean;
+  /** Solo lo ve su autor (no sale en la lista ni en buscadores) */
+  private?: boolean;
 };
+
+export type Visibility = "public" | "private";
 
 export type DeckDetail = DeckSummary & { description: string; cards: string[] };
 
@@ -159,9 +163,9 @@ export function useCommunityDecks() {
     liked: () => req<{ decks: DeckSummary[] }>("/liked"),
     get: (code: string) =>
       req<{ deck: DeckDetail; reviews: DeckReview[]; me: DeckMe | null }>(`/${encodeURIComponent(code)}`),
-    publish: (body: { slot: number; name?: string; description?: string }) =>
-      req<{ success: true; code: string }>("", { method: "POST", body }),
-    update: (code: string, body: { name?: string; description?: string }) =>
+    publish: (body: { slot: number; name?: string; description?: string; visibility?: Visibility }) =>
+      req<{ success: true; code: string; private: boolean }>("", { method: "POST", body }),
+    update: (code: string, body: { name?: string; description?: string; visibility?: Visibility }) =>
       req(`/${code}`, { method: "PATCH", body }),
     remove: (code: string) => req(`/${code}`, { method: "DELETE" }),
     like: (code: string) => req<{ liked: boolean; likes: number }>(`/${code}/like`, { method: "POST" }),

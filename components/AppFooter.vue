@@ -13,7 +13,9 @@ const cols = [
     links: [
       { label: 'Jugar en web', to: '/play' },
       { label: 'Cartas',       to: '/cartas' },
+      { label: 'Mazos',        to: '/mazos' },
       { label: 'Ranking',      to: '/ranking' },
+      { label: 'Jugadores',    to: '/jugadores' },
       { label: 'Descargar',    to: '/descargar' },
       { label: 'Noticias',     to: '/blog' },
     ],
@@ -30,6 +32,7 @@ const cols = [
   {
     head: 'Proyecto',
     links: [
+      { label: 'English',   to: '/en' },
       { label: 'Donar',     to: '/donar' },
       { label: 'Contacto',  to: '/contacto' },
       { label: 'Términos',  to: '/terminos' },

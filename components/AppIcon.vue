@@ -31,7 +31,9 @@ defineProps<{
     | "search"
     | "plus"
     | "cards"
-    | "edit";
+    | "edit"
+    | "lock"
+    | "users";
 }>();
 </script>
 
@@ -199,5 +201,13 @@ defineProps<{
       <path d="M4 7v12a2 2 0 0 0 2 2h9" />
     </template>
     <path v-else-if="name === 'edit'" d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4" />
+    <template v-else-if="name === 'lock'">
+      <rect x="4.5" y="10.5" width="15" height="10" rx="2" />
+      <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" />
+    </template>
+    <template v-else-if="name === 'users'">
+      <circle cx="9" cy="8" r="3.5" />
+      <path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.4 3.5 5.2" />
+    </template>
   </svg>
 </template>

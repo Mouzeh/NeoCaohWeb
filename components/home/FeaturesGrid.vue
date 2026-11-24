@@ -12,7 +12,7 @@ const features = [
     n: "02",
     image: "/imagenes del juego/creacion de deck.webp",
     title: "Constructor de mazos",
-    desc: "Editor visual con más de 220 cartas. Valida tu mazo al instante con filtros avanzados.",
+    desc: "Editor visual con más de 1.000 cartas clásicas. Valida tu mazo al instante con filtros avanzados.",
   },
   {
     n: "03",

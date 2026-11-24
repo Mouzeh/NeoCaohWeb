@@ -26,6 +26,11 @@ const description = ref("");
 const busy = ref(false);
 const error = ref("");
 const existing = ref("");
+const visibility = ref<"public" | "private">("public");
+const VIS = [
+  { key: "public" as const, icon: "globe" as const, label: "Público", hint: "Sale en la lista: cualquiera lo ve, lo valora y lo copia." },
+  { key: "private" as const, icon: "lock" as const, label: "Privado", hint: "Solo tú lo ves. Úsalo para guardarlo e importarlo en el juego con su código." },
+];
 
 onMounted(() =>
   loadCatalog()
@@ -74,7 +79,7 @@ async function publish() {
   error.value = "";
   existing.value = "";
   try {
-    const r = await decksApi.publish({ slot: current.value.slot, name: name.value.trim(), description: description.value.trim() });
+    const r = await decksApi.publish({ slot: current.value.slot, name: name.value.trim(), description: description.value.trim(), visibility: visibility.value });
     router.push(`/mazos/${r.code}`);
   } catch (e: any) {
     error.value = e.message;
@@ -154,14 +159,38 @@ async function publish() {
                 />
                 <p class="mt-1 text-right font-mono text-[0.65rem] text-white/35">{{ description.length }}/1500</p>
               </div>
+              <fieldset>
+                <legend class="auth-label">Visibilidad</legend>
+                <div class="grid grid-cols-2 gap-2" role="radiogroup">
+                  <button
+                    v-for="v in VIS"
+                    :key="v.key"
+                    type="button"
+                    role="radio"
+                    :aria-checked="visibility === v.key"
+                    class="flex flex-col gap-1 rounded-2xl p-3 text-left ring-1 transition-colors"
+                    :class="visibility === v.key ? 'bg-aqua/10 ring-aqua' : 'bg-white/[0.04] ring-white/10 hover:ring-white/30'"
+                    :disabled="!current"
+                    @click="visibility = v.key"
+                  >
+                    <span class="inline-flex items-center gap-2 font-display font-black italic uppercase text-lg">
+                      <AppIcon :name="v.icon" class="w-4 h-4" />{{ v.label }}
+                    </span>
+                    <span class="text-xs text-white/55 leading-snug">{{ v.hint }}</span>
+                  </button>
+                </div>
+              </fieldset>
               <p v-if="error" class="auth-error" role="alert">
                 <AppIcon name="alert" class="w-4 h-4 mt-0.5 shrink-0" />
                 <span>{{ error }} <NuxtLink v-if="existing" :to="`/mazos/${existing}`" class="underline">Verlo</NuxtLink></span>
               </p>
               <button type="submit" class="btn-primary w-full" :disabled="!current || busy">
-                {{ busy ? "Publicando…" : current ? "Publicar mazo" : "Elige un mazo primero" }}
+                {{ busy ? "Guardando…" : !current ? "Elige un mazo primero" : visibility === "private" ? "Guardar como privado" : "Publicar mazo" }}
               </button>
-              <p class="text-xs text-white/45">Cualquiera podrá ver la lista de cartas. Puedes borrarlo cuando quieras.</p>
+              <p class="text-xs text-white/45">
+                {{ visibility === "private" ? "Nadie más podrá verlo ni importarlo." : "Cualquiera podrá ver la lista de cartas." }}
+                Puedes cambiarlo o borrarlo cuando quieras.
+              </p>
             </form>
 
             <div v-if="current" class="mt-6">

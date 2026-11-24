@@ -3,13 +3,8 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { energyMeta } from "~/data/cards";
 
-const sets = [
-  "Neo Genesis",
-  "Neo Discovery",
-  "Neo Revelation",
-  "Neo Destiny",
-  "Legendary Collection",
-];
+import { EDITIONS } from "~/data/editions";
+const sets = EDITIONS.map((e) => e.name);
 const types = Object.values(energyMeta).filter((t) => t.label !== "Incolora");
 
 const root = ref<HTMLElement | null>(null);
