@@ -97,7 +97,7 @@ const content = computed(() => ({
         points: [
           "Discord: Únete a nuestra comunidad oficial",
           "GitHub: Reporta issues técnicos en nuestro repositorio",
-          "Email: contacto@neotcg.cl"
+          "Email: rudyedgardo1997@gmail.com"
         ]
       },
       acknowledgment: {
@@ -197,7 +197,7 @@ const content = computed(() => ({
         points: [
           "Discord: Join our official community",
           "GitHub: Report technical issues in our repository",
-          "Email: contacto@neotcg.cl"
+          "Email: rudyedgardo1997@gmail.com"
         ]
       },
       acknowledgment: {

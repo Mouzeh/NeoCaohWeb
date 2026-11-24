@@ -7,7 +7,7 @@ export const SITE = {
   instagram: "https://www.instagram.com/neotcg.cl/",
   version: "Beta 1.6",
   playUrl: "/play",
-  email: "contacto@neotcg.cl",
+  email: "rudyedgardo1997@gmail.com",
   donations: {
     rut: {
       bank: "BancoEstado",
