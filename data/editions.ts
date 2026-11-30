@@ -20,7 +20,12 @@ export const EDITIONS: Edition[] = [
   { name: "Wizards Black Star Promos", es: "Promos Wizards", year: 1999, era: "Otras" },
 ];
 
-export type Format = { id: string; name: string; en: string; pool: string; poolEn: string; note: string; noteEn: string; color: string };
+export type Format = {
+  id: string; name: string; en: string; pool: string; poolEn: string; note: string; noteEn: string; color: string;
+  logo?: string;          // ruta en /public (los logos de formatos van en /formatos)
+  flag?: "AR" | "CL";     // bandera junto al nombre (formatos nacionales)
+  soon?: boolean;         // reglas todavía por publicar
+};
 
 export const FORMATS: Format[] = [
   {
@@ -29,9 +34,21 @@ export const FORMATS: Format[] = [
     en: "Base-Neo",
     pool: "Las ediciones clásicas, de Base Set a Neo Destiny",
     poolEn: "The classic sets, from Base Set to Neo Destiny",
-    note: "El formato principal. Reglas de la guía Old School Santiago y rulings oficiales de WotC.",
-    noteEn: "The main format, with the Old School Santiago guide and official WotC rulings.",
+    note: "El formato principal del juego, con los rulings oficiales de WotC.",
+    noteEn: "The game's main format, with the official WotC rulings.",
+    color: "#2EE6C8",
+    logo: "/formatos/base-neo.webp",
+  },
+  {
+    id: "base_neo_cl",
+    name: "Base-Neo Chileno",
+    en: "Base-Neo Chile",
+    pool: "Base Set a Neo Destiny",
+    poolEn: "Base Set to Neo Destiny",
+    note: "Reglas de la guía Old School Santiago, la liga de Pokémon TCG clásico de Chile.",
+    noteEn: "Rules from the Old School Santiago guide, Chile's classic Pokémon TCG league.",
     color: "#4D99FF",
+    flag: "CL",
   },
   {
     id: "base_neo_arg",
@@ -42,6 +59,41 @@ export const FORMATS: Format[] = [
     note: "Reglamento Old School TCG ARG: sin baneos, 1 retirada por turno y Envenenado no apaga poderes.",
     noteEn: "Old School TCG ARG rules: no bans, one retreat per turn, Poison doesn't shut off powers.",
     color: "#73C7FF",
+    flag: "AR",
+  },
+  {
+    id: "hall_of_fame",
+    name: "Hall of Fame",
+    en: "Hall of Fame",
+    pool: "Reglas próximamente",
+    poolEn: "Rules coming soon",
+    note: "Un formato nuevo para los clásicos de siempre. Muy pronto publicamos qué cartas valen.",
+    noteEn: "A new format for the all-time classics. We'll publish the card pool very soon.",
+    color: "#F2C94C",
+    logo: "/formatos/hall-of-fame.webp",
+    soon: true,
+  },
+  {
+    id: "rocket_on",
+    name: "Rocket On",
+    en: "Rocket-On",
+    pool: "De Team Rocket a Neo Destiny (sin Base, Jungla ni Fósil)",
+    poolEn: "Team Rocket to Neo Destiny (no Base, Jungle or Fossil)",
+    note: "El Modified de 2001-02: Pokémon Oscuros, gimnasios de Kanto y toda la era Neo.",
+    noteEn: "The 2001-02 Modified format: Dark Pokémon, Kanto gyms and the whole Neo era.",
+    color: "#E0303A",
+    logo: "/formatos/rocket-on.webp",
+  },
+  {
+    id: "rombo_circulo",
+    name: "Rombo Círculo",
+    en: "Diamond-Circle",
+    pool: "Solo cartas comunes (●) y poco comunes (◆) de Base a Neo",
+    poolEn: "Only commons (●) and uncommons (◆) from Base to Neo",
+    note: "Sin raras ni holos: mazos baratos, creativos y llenos de sorpresas.",
+    noteEn: "No rares or holos: cheap, creative decks full of surprises.",
+    color: "#F2A03D",
+    logo: "/formatos/rombo-circulo.webp",
   },
   {
     id: "base",

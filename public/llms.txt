@@ -11,7 +11,7 @@
 - Plataformas / Platforms: navegador web, Windows, macOS, Android (la misma cuenta en todas)
 - Expansiones / Sets: Base Set, Jungle, Fossil, Team Rocket, Gym Heroes, Gym Challenge, Neo Genesis, Neo Discovery, Neo Revelation, Neo Destiny, Southern Islands, Legendary Collection y promos Wizards (más de 1.000 cartas)
 - Modos / Modes: casual, ranked con temporadas mensuales (Bronce a Diamante), torneos (eliminación directa y suizo con Top 4/8), Castillo de Batalla contra la COM, líderes de gimnasio, eventos de trivia, pase de batalla
-- Formatos / Formats: Base-Neo (principal, guía Old School Santiago), Base-Neo Argentina (reglamento Old School TCG ARG, con promos argentinas), Base (solo Base Set), Base-Jungla (Base-Jungle) y Base-Jungla-Fósil (Base-Jungle-Fossil)
+- Formatos / Formats: Base-Neo (principal, rulings oficiales de WotC), Base-Neo Chileno (guía Old School Santiago), Base-Neo Argentina (reglamento Old School TCG ARG, con promos argentinas), Rocket On (Rocket-On: de Team Rocket a Neo Destiny), Rombo Círculo (Diamond-Circle: solo comunes y poco comunes), Hall of Fame (reglas próximamente), Base (solo Base Set), Base-Jungla (Base-Jungle) y Base-Jungla-Fósil (Base-Jungle-Fossil)
 - Funciones / Features: editor de mazos con tier (SS a C), mazos de la comunidad públicos o privados con código NEO-XXXXX, intercambio GTS, sobres, amigos y mensajes, chat con stickers, modo espectador
 - Proyecto de fans sin fines de lucro financiado por donaciones. No está afiliado a Nintendo, Game Freak, Creatures ni The Pokémon Company.
 
@@ -45,7 +45,7 @@
 
 ## Comunidades amigas / Affiliates
 
-- [Old School Santiago](https://oldschoolsantiago.netlify.app/): liga comunitaria de Pokémon TCG clásico en Santiago de Chile (standings, mazos y noticias); sus reglas son la base del formato Base-Neo
+- [Old School Santiago](https://oldschoolsantiago.netlify.app/): liga comunitaria de Pokémon TCG clásico en Santiago de Chile (standings, mazos y noticias); sus reglas son la base del formato Base-Neo Chileno
 
 ## Legal
 

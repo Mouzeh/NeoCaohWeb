@@ -62,11 +62,47 @@ const eras = computed(() =>
           class="relative rounded-[24px] bg-panel p-6 pl-7 ring-1 ring-white/[0.06] overflow-hidden"
         >
           <span class="absolute left-0 top-0 bottom-0 w-1.5" :style="{ background: f.color }" aria-hidden="true" />
-          <h3 class="font-display font-black italic uppercase text-3xl leading-none" :style="{ color: f.color }">
+          <span
+            class="absolute -right-12 -top-12 w-40 h-40 rounded-full blur-3xl opacity-20"
+            :style="{ background: f.color }"
+            aria-hidden="true"
+          />
+          <!-- Logo del formato (si tiene); el nombre queda debajo para lectores y buscadores -->
+          <div v-if="f.logo" class="relative h-20 flex items-center">
+            <img
+              :src="f.logo"
+              :alt="en ? f.en : f.name"
+              class="max-h-20 max-w-full w-auto object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.45)]"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <h3
+            class="relative flex items-center gap-2.5 font-display font-black italic uppercase leading-none"
+            :class="f.logo ? 'mt-3 text-lg' : 'text-3xl'"
+            :style="{ color: f.color }"
+          >
+            <svg v-if="f.flag === 'AR'" viewBox="0 0 30 20" class="w-9 h-6 shrink-0 rounded-[3px] ring-1 ring-white/30" role="img" aria-label="Argentina">
+              <rect width="30" height="20" fill="#74ACDF" />
+              <rect y="6.67" width="30" height="6.66" fill="#FFF" />
+              <circle cx="15" cy="10" r="2.2" fill="#F6B40E" stroke="#85340A" stroke-width="0.4" />
+            </svg>
+            <svg v-else-if="f.flag === 'CL'" viewBox="0 0 30 20" class="w-9 h-6 shrink-0 rounded-[3px] ring-1 ring-white/30" role="img" aria-label="Chile">
+              <rect width="30" height="20" fill="#FFF" />
+              <rect y="10" width="30" height="10" fill="#D52B1E" />
+              <rect width="10" height="10" fill="#0039A6" />
+              <polygon points="5,2 5.9,4.6 8.6,4.6 6.4,6.2 7.2,8.8 5,7.2 2.8,8.8 3.6,6.2 1.4,4.6 4.1,4.6" fill="#FFF" />
+            </svg>
             {{ en ? f.en : f.name }}
+            <span
+              v-if="f.soon"
+              class="ml-1 rounded-full px-2.5 py-1 font-mono not-italic text-[0.6rem] tracking-[0.18em] text-night"
+              :style="{ background: f.color }"
+              >{{ en ? "SOON" : "PRÓXIMAMENTE" }}</span
+            >
           </h3>
-          <p class="mt-2 text-sm font-medium text-white/85">{{ en ? f.poolEn : f.pool }}</p>
-          <p class="mt-2 text-sm text-white/60 leading-relaxed">{{ en ? f.noteEn : f.note }}</p>
+          <p class="relative mt-2 text-sm font-medium text-white/85">{{ en ? f.poolEn : f.pool }}</p>
+          <p class="relative mt-2 text-sm text-white/60 leading-relaxed">{{ en ? f.noteEn : f.note }}</p>
         </li>
       </ul>
     </div>

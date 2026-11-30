@@ -8,7 +8,7 @@ const FAQ_ES = [
   { q: "¿NEOTCG es gratis?", a: "Sí. Es 100 % gratis y sin pagar para ganar. Es un proyecto de fans sin fines de lucro que se mantiene con donaciones." },
   { q: "¿Dónde se juega?", a: "En el navegador en neotcg.cl/play, o descargando el juego para Windows, Mac o Android. La cuenta y los mazos son los mismos en todas las plataformas." },
   { q: "¿Puedo compartir mis mazos?", a: "Sí. En neotcg.cl/mazos publicas un mazo como público (cualquiera lo valora y lo copia) o privado (solo tú lo ves y lo importas al juego con su código NEO-XXXXX)." },
-  { q: "¿Qué formatos hay?", a: "Base-Neo (el principal), Base-Neo Argentina, Base (solo Base Set), Base-Jungla y Base-Jungla-Fósil." },
+  { q: "¿Qué formatos hay?", a: "En el juego: Base-Neo (el principal), Base-Neo Argentina, Base (solo Base Set), Base-Jungla y Base-Jungla-Fósil. También presentamos Base-Neo Chileno (guía Old School Santiago), Rocket On (de Team Rocket a Neo), Rombo Círculo (solo comunes y poco comunes) y Hall of Fame (próximamente)." },
   { q: "¿Qué modos de juego tiene?", a: "Partidas casuales y ranked con temporadas mensuales, torneos (eliminación directa y suizo), Castillo de Batalla contra la COM, líderes de gimnasio, intercambio GTS y el formato Base-Neo con rulings oficiales de WotC." },
   { q: "¿Está afiliado a Nintendo o The Pokémon Company?", a: "No. Es un proyecto de fans no oficial, sin relación con Nintendo, Game Freak, Creatures ni The Pokémon Company." },
 ];

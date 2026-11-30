@@ -36,7 +36,16 @@ const host = (u: string) => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
             <span class="stripes absolute right-0 bottom-0 w-40 h-24 opacity-[0.08]" :style="{ color: p.color }" aria-hidden="true" />
 
             <div class="relative flex items-start gap-5">
+              <img
+                v-if="p.logo"
+                :src="p.logo"
+                :alt="p.name"
+                class="shrink-0 w-32 md:w-36 h-auto object-contain -rotate-2 drop-shadow-[0_8px_18px_rgba(0,0,0,0.5)]"
+                loading="lazy"
+                decoding="async"
+              />
               <span
+                v-else
                 class="grid place-items-center shrink-0 w-16 h-16 rounded-2xl font-display font-black italic text-2xl text-night -rotate-3 shadow-[4px_4px_0_rgba(0,0,0,0.5)]"
                 :style="{ background: p.color }"
                 aria-hidden="true"

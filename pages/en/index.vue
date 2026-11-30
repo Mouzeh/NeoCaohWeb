@@ -37,7 +37,7 @@ const FAQ = [
   },
   {
     q: "Which formats can I play?",
-    a: "Base-Neo (the main format), Base-Neo Argentina, Base Set only, Base-Jungle and Base-Jungle-Fossil. Play them in casual or ranked matches with monthly seasons, tournaments (single elimination and Swiss), the Battle Castle against the computer and Gym Leader challenges.",
+    a: "In the game: Base-Neo (the main format), Base-Neo Argentina, Base Set only, Base-Jungle and Base-Jungle-Fossil. We also feature Base-Neo Chile (Old School Santiago guide), Rocket-On (Team Rocket to Neo), Diamond-Circle (commons and uncommons only) and Hall of Fame (coming soon). Play them in casual or ranked matches with monthly seasons, tournaments (single elimination and Swiss), the Battle Castle against the computer and Gym Leader challenges.",
   },
   {
     q: "Can I share or import decks?",
