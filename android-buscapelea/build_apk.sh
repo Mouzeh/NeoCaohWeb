@@ -1,6 +1,7 @@
 #!/bin/bash
 # Compila y firma ~/Buscapelea.apk (TWA de neotcg.cl/buscapelea).
 # Uso: bash android-buscapelea/build_apk.sh   (sube appVersionCode en twa-manifest.json y app/build.gradle antes)
+# OJO: NO correr `bubblewrap update`: regenera AndroidManifest.xml y borra LaunchGameActivity (botón Jugar → juego).
 set -e
 cd "$(dirname "$0")"
 export JAVA_HOME=${JAVA_HOME:-/usr/local/Cellar/openjdk@17/17.0.20/libexec/openjdk.jdk/Contents/Home}

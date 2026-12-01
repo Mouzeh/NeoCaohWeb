@@ -19,8 +19,8 @@
   "monochromeIconUrl": "http://localhost:3200/buscapelea/icons/badge-96.png",
   "splashScreenFadeOutDuration": 300,
   "signingKey": { "path": "/Users/mouzeh/neotcg-release.keystore", "alias": "neotcg" },
-  "appVersionName": "1.0.0",
-  "appVersionCode": 1,
+  "appVersionName": "1.0.1",
+  "appVersionCode": 2,
   "shortcuts": [],
   "generatorApp": "bubblewrap-cli",
   "webManifestUrl": "https://www.neotcg.cl/buscapelea/manifest.webmanifest",
@@ -40,5 +40,5 @@
   "fileHandlers": [],
   "launchHandlerClientMode": "",
   "displayOverride": [],
-  "appVersion": "1.0.0"
+  "appVersion": "1.0.1"
 }

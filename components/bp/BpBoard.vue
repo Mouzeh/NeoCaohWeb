@@ -47,6 +47,17 @@ function ago(p: FightPost) {
   const m = Math.max(0, Math.round((now.value - p.created_at) / 60));
   return m < 1 ? "recién" : m < 60 ? `hace ${m} min` : `hace ${Math.floor(m / 60)} h`;
 }
+// «Jugar»: en Android abre el juego instalado a través del APK de Buscapelea
+// (LaunchGameActivity, buscapelea://jugar). Sin ese APK, Chrome usa la versión web.
+const isAndroid = ref(false);
+onMounted(() => (isAndroid.value = /Android/i.test(navigator.userAgent)));
+const WEB_GAME = "https://www.neotcg.cl/play";
+const playHref = computed(() =>
+  isAndroid.value
+    ? `intent://jugar#Intent;scheme=buscapelea;package=cl.neotcg.buscapelea;S.browser_fallback_url=${encodeURIComponent(WEB_GAME)};end`
+    : "/play",
+);
+
 const rivalOf = (p: FightPost) =>
   p.user_id === me.value
     ? { id: p.accepted_by!, name: p.accepted_name!, avatar: p.accepted_avatar, inGame: p.rival_in_game }
@@ -133,7 +144,7 @@ watch(
           Abre NEOTCG: te aparece «¡Pelea pactada!» y lo desafías con un toque.
         </p>
         <div class="mt-4 flex gap-2">
-          <a href="/play" target="_blank" rel="noopener" class="bp-btn bp-btn-yellow flex-1 whitespace-nowrap"><BpIcon name="gamepad" :size="18" /> Jugar</a>
+          <a :href="playHref" :target="isAndroid ? undefined : '_blank'" rel="noopener" class="bp-btn bp-btn-yellow flex-1 whitespace-nowrap"><BpIcon name="gamepad" :size="18" /> Jugar</a>
           <button class="bp-btn bp-btn-ghost" @click="emit('dm', rivalOf(p).id)"><BpIcon name="mail" :size="18" /></button>
           <button class="bp-btn bp-btn-ghost" :disabled="busy === p.id" @click="cancelPact(p)">Cancelar</button>
         </div>

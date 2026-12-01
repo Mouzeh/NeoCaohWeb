@@ -24,6 +24,11 @@
 
     
         <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <!-- Android 11+: poder ver y abrir el juego NEOTCG instalado (LaunchGameActivity) -->
+    <queries>
+        <package android:name="com.mouzeh.pokemontcgneo" />
+    </queries>
     
 
     
@@ -75,6 +80,20 @@
                 </intent-filter>
             </activity>
         
+
+        <!-- Botón «Jugar» de la web: buscapelea://jugar abre el juego instalado -->
+        <activity android:name="LaunchGameActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="buscapelea" android:host="jugar" />
+            </intent-filter>
+        </activity>
 
         <activity android:name="LauncherActivity"
             android:alwaysRetainTaskState="true"
