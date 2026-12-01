@@ -30,8 +30,8 @@ export default defineNuxtConfig({
       title: "NEOTCG (NeoCaoh) — Simulador Pokémon TCG gratis en español",
       meta: [
         { charset: "utf-8" },
-        { name: "viewport", content: "width=device-width, initial-scale=1" },
-        { name: "theme-color", content: "#5541D4" },
+        { name: "viewport", content: "width=device-width, initial-scale=1", key: "viewport" },
+        { name: "theme-color", content: "#5541D4", key: "theme-color" },
         {
           name: "description",
           content:
@@ -43,7 +43,7 @@ export default defineNuxtConfig({
         { property: "og:locale", content: "es_CL" },
         { property: "og:locale:alternate", content: "en_US" },
         { name: "application-name", content: "NEOTCG" },
-        { name: "apple-mobile-web-app-title", content: "NEOTCG" },
+        { name: "apple-mobile-web-app-title", content: "NEOTCG", key: "apple-title" },
         { property: "og:title", content: "NEOTCG — Simulador Pokémon TCG gratis" },
         {
           property: "og:description",
@@ -62,8 +62,8 @@ export default defineNuxtConfig({
       link: [
         { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
         { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32.png" },
-        { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
-        { rel: "manifest", href: "/site.webmanifest" },
+        { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png", key: "apple-touch-icon" },
+        { rel: "manifest", href: "/site.webmanifest", key: "manifest" },
         { rel: "alternate", type: "text/plain", href: "/llms.txt", title: "LLMs.txt" },
         { rel: "preconnect", href: "https://fonts.googleapis.com" },
         {
@@ -114,6 +114,11 @@ export default defineNuxtConfig({
     "/llms.txt": { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=86400" } },
     "/llms-full.txt": { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=86400" } },
     "/data/**": { headers: { "cache-control": "public, max-age=3600, stale-while-revalidate=86400" } },
+    // Buscapelea (app móvil): el SW controla /buscapelea (sin "/" final) y se revisa siempre
+    "/buscapelea/sw.js": { headers: { "service-worker-allowed": "/", "cache-control": "no-cache" } },
+    "/buscapelea/manifest.webmanifest": { headers: { "content-type": "application/manifest+json", "cache-control": "public, max-age=3600" } },
+    "/avatars/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
+    "/buscapelea/stickers/**": { headers: { "cache-control": "public, max-age=86400, stale-while-revalidate=604800" } },
   },
 
   // Fecha de compatibilidad

@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cl.neotcg.buscapelea",
+      "sha256_cert_fingerprints": ["58:F9:57:06:D5:06:79:F6:C9:1E:B9:1A:B4:26:B2:16:3B:AB:14:35:01:C5:89:C9:83:97:58:AB:5B:F7:0D:B4"]
+    }
+  }
+]

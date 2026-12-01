@@ -1,0 +1,24 @@
+{
+  "id": "/buscapelea",
+  "name": "Buscapelea — NEOTCG",
+  "short_name": "Buscapelea",
+  "description": "Organiza peleas de NEOTCG desde el celular: busca rival, chat global y avisos al instante.",
+  "lang": "es-CL",
+  "start_url": "/buscapelea?source=pwa",
+  "scope": "/buscapelea",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100D26",
+  "theme_color": "#5B1FE0",
+  "categories": ["games", "social"],
+  "icons": [
+    { "src": "/buscapelea/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/buscapelea/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/buscapelea/icons/full-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/buscapelea/icons/full-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Buscar pelea", "url": "/buscapelea?nueva=1", "icons": [{ "src": "/buscapelea/icons/full-192.png", "sizes": "192x192" }] },
+    { "name": "Chat global", "url": "/buscapelea?tab=chat", "icons": [{ "src": "/buscapelea/icons/full-192.png", "sizes": "192x192" }] }
+  ]
+}

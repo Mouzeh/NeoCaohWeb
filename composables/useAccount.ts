@@ -22,6 +22,7 @@ export type Player = {
 type AuthResponse = { token: string; player: Player };
 
 const TOKEN_KEY = "neotcg_token";
+const PLAYER_KEY = "neotcg_player";
 
 function readToken(): string | null {
   try {
@@ -65,24 +66,40 @@ export function useAccount() {
       body: body ?? {},
       headers: token ? { Authorization: `Bearer ${token}` } : undefined,
     }).catch((e) => {
-      throw new Error(errorMessage(e));
+      const err: any = new Error(errorMessage(e));
+      err.status = e?.response?.status ?? e?.statusCode;
+      throw err;
     });
 
   function signIn(res: AuthResponse) {
     writeToken(res.token);
     player.value = res.player;
+    try {
+      // Copia liviana (sin inventario ni mazos) para abrir sin conexión
+      const { id, username, avatar_id, role, coins, gems, elo, rank, bp_level, bp_xp } = res.player;
+      localStorage.setItem(PLAYER_KEY, JSON.stringify({ id, username, avatar_id, role, coins, gems, elo, rank, bp_level, bp_xp }));
+    } catch {}
   }
 
-  // Restaura la sesión guardada (renueva el token y trae datos frescos)
+  // Restaura la sesión guardada (renueva el token y trae datos frescos).
+  // Sin conexión no se cierra la sesión: se usan los datos guardados (app Buscapelea).
   async function restore() {
     if (ready.value) return;
     const token = readToken();
     if (token) {
       try {
         signIn(await post<AuthResponse>("/refresh", {}, token));
-      } catch {
-        writeToken(null);
-        player.value = null;
+      } catch (e: any) {
+        if (e?.status === 401 || e?.status === 403 || e?.status === 404) {
+          writeToken(null);
+          player.value = null;
+        } else {
+          try {
+            player.value = JSON.parse(localStorage.getItem(PLAYER_KEY) || "null");
+          } catch {
+            player.value = null;
+          }
+        }
       }
     }
     ready.value = true;
@@ -125,6 +142,9 @@ export function useAccount() {
     logout() {
       writeToken(null);
       player.value = null;
+      try {
+        localStorage.removeItem(PLAYER_KEY);
+      } catch {}
     },
   };
 }
