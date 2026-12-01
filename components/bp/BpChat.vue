@@ -101,6 +101,7 @@ const tagUser = (name: string) => {
                 {{ m.username }}
               </button>
               <span v-if="ROLE_TAG[m.role]" class="bp-role" :style="{ background: ROLE_COLOR[m.role] }">{{ ROLE_TAG[m.role] }}</span>
+              <img v-if="m.via === 'bp'" src="/buscapelea/icons/emblem-48.png" alt="Desde Buscapelea" title="Desde Buscapelea" width="18" height="18" class="h-[18px] w-[18px] flex-none self-center" />
               <span class="font-mono text-[0.7rem] text-white/40">{{ time(m.created_at) }}</span>
             </div>
             <div v-if="m.reply" class="bp-quote">

@@ -3,6 +3,7 @@ import gsap from 'gsap'
 
 const { data: posts } = await useAsyncData('latest-posts', () =>
   queryContent('blog')
+    .where({ _path: { $ne: '/blog/buscapelea-llega' } })
     .sort({ date: -1 })
     .limit(3)
     .find()
@@ -48,6 +49,8 @@ useGsap((mm) => {
           <AppIcon name="arrow-right" class="w-4 h-4" />
         </NuxtLink>
       </div>
+
+      <HomeBuscapeleaFeature class="news-item" />
 
       <div class="news-grid grid grid-cols-1 md:grid-cols-3 gap-6">
         <BlogPostCard

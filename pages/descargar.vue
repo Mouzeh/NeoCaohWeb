@@ -377,6 +377,18 @@ useGsap((mm) => {
             </div>
           </article>
         </div>
+
+        <!-- App compañera: Buscapelea (APK + PWA) -->
+        <div id="buscapelea" class="mt-20 scroll-mt-10">
+          <div class="sec-head mb-10">
+            <span class="sec-head-sub text-aqua">
+              <span class="stripes w-8 h-5 text-aqua" />
+              App compañera
+            </span>
+            <h2 class="sec-head-big">buscapelea</h2>
+          </div>
+          <HomeBuscapeleaFeature badge="Android · iPhone · Web" />
+        </div>
       </div>
     </section>
 

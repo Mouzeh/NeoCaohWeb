@@ -34,6 +34,7 @@ export type ChatMsg = {
   reply?: { id: number; username: string; content: string; deleted: boolean } | null;
   title?: { name?: string; color?: string } | null;
   system?: boolean;
+  via?: string | null; // 'bp' = escrito desde Buscapelea
 };
 
 export type DmMsg = { id: number; from_id: string; to_id: string; text: string; created_at: string; from_name?: string };
