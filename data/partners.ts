@@ -35,6 +35,7 @@ export const PARTNERS: Partner[] = [
     url: "https://www.instagram.com/oldschool.tcg.arg/",
     city: "Argentina",
     color: "#74ACDF",
+    logo: "/afiliados/old-school-argentina.webp",
     links: [
       { label: "Instagram", url: "https://www.instagram.com/oldschool.tcg.arg/" },
       { label: "Facebook", url: "https://www.facebook.com/p/Pok%C3%A9mon-Tcg-Old-School-Arg-100067926972876/" },
