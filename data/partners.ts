@@ -27,4 +27,17 @@ export const PARTNERS: Partner[] = [
       { label: "Facebook", url: "https://www.facebook.com/groups/470741058246419" },
     ],
   },
+  {
+    name: "Pokémon TCG Old School Arg",
+    short: "OSA",
+    tag: "Comunidad Pokémon TCG",
+    desc: "La comunidad argentina de Pokémon TCG clásico: torneos, encuentros y novedades del formato Old School en Argentina.",
+    url: "https://www.instagram.com/oldschool.tcg.arg/",
+    city: "Argentina",
+    color: "#74ACDF",
+    links: [
+      { label: "Instagram", url: "https://www.instagram.com/oldschool.tcg.arg/" },
+      { label: "Facebook", url: "https://www.facebook.com/p/Pok%C3%A9mon-Tcg-Old-School-Arg-100067926972876/" },
+    ],
+  },
 ];
