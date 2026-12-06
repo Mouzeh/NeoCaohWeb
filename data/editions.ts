@@ -49,6 +49,7 @@ export const FORMATS: Format[] = [
     noteEn: "Rules from the Old School Santiago guide, Chile's classic Pokémon TCG league.",
     color: "#4D99FF",
     flag: "CL",
+    logo: "/formatos/base-neo-cl.webp",
   },
   {
     id: "base_neo_arg",
@@ -60,6 +61,7 @@ export const FORMATS: Format[] = [
     noteEn: "Old School TCG ARG rules: no bans, one retreat per turn, Poison doesn't shut off powers.",
     color: "#73C7FF",
     flag: "AR",
+    logo: "/formatos/base-neo-arg.webp",
   },
   {
     id: "hall_of_fame",
@@ -94,36 +96,6 @@ export const FORMATS: Format[] = [
     noteEn: "No rares or holos: cheap, creative decks full of surprises.",
     color: "#F2A03D",
     logo: "/formatos/rombo-circulo.webp",
-  },
-  {
-    id: "base",
-    name: "Base",
-    en: "Base Set",
-    pool: "Solo Base Set",
-    poolEn: "Base Set only",
-    note: "Como en 1999: Charizard, Blastoise, Venusaur y el Raindance original.",
-    noteEn: "Like it's 1999: Charizard, Blastoise, Venusaur and the original Rain Dance.",
-    color: "#F27359",
-  },
-  {
-    id: "base_jungle",
-    name: "Base-Jungla",
-    en: "Base-Jungle",
-    pool: "Base Set + Jungla",
-    poolEn: "Base Set + Jungle",
-    note: "Llegan Wigglytuff, Scyther, Electrode y los Haymaker clásicos.",
-    noteEn: "Adds Wigglytuff, Scyther, Electrode and classic Haymaker.",
-    color: "#66CC66",
-  },
-  {
-    id: "base_jungle_fossil",
-    name: "Base-Jungla-Fósil",
-    en: "Base-Jungle-Fossil",
-    pool: "Base Set + Jungla + Fósil",
-    poolEn: "Base Set + Jungle + Fossil",
-    note: "El formato BJF de siempre: Muk, Aerodactyl, Lapras y Gengar.",
-    noteEn: "The classic BJF format: Muk, Aerodactyl, Lapras and Gengar.",
-    color: "#D9B366",
   },
 ];
 
