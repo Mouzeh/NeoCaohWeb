@@ -43,6 +43,10 @@ rm -f "$EXPORT_LOG" "$MARCA"
 echo "  ✓ Exportación lista"
 echo ""
 
+echo "📱 Armando la versión liviana para teléfonos..."
+python3 "$(dirname "$0")/juego-movil.py" "$ORIGEN"
+echo ""
+
 echo "📦 Copiando exportación desde $ORIGEN..."
 cp "$ORIGEN"/NeoTcgMac.* "$DESTINO"/
 
