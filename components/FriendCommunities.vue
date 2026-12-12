@@ -4,7 +4,12 @@ import { PARTNERS } from "~/data/partners";
 // Comunidades amigas (afiliados): franja sobre el pie de página en todo el sitio.
 const route = useRoute();
 const en = computed(() => route.path === "/en" || route.path.startsWith("/en/"));
-const host = (u: string) => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
+// Texto corto del enlace: sin https:// ni www., y las cuentas de Instagram como @usuario
+const host = (u: string) => {
+  const h = u.replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/$/, "");
+  const ig = h.match(/^instagram\.com\/([^/?#]+)$/);
+  return ig ? `@${ig[1]}` : h;
+};
 </script>
 
 <template>
@@ -26,7 +31,7 @@ const host = (u: string) => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
       </div>
 
       <ul class="grid gap-4 md:grid-cols-2">
-        <li v-for="p in PARTNERS" :key="p.url">
+        <li v-for="p in PARTNERS" :key="p.url" class="min-w-0">
           <article
             class="group relative h-full overflow-hidden rounded-[28px] bg-panel ring-1 ring-white/[0.07] p-6 md:p-7 transition-[transform,box-shadow] duration-300 hover:-translate-y-1"
             :style="{ boxShadow: `0 24px 60px -32px ${p.color}66` }"
@@ -35,12 +40,12 @@ const host = (u: string) => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
             <span class="absolute -right-16 -top-16 w-56 h-56 rounded-full blur-3xl opacity-25" :style="{ background: p.color }" aria-hidden="true" />
             <span class="stripes absolute right-0 bottom-0 w-40 h-24 opacity-[0.08]" :style="{ color: p.color }" aria-hidden="true" />
 
-            <div class="relative flex items-start gap-5">
+            <div class="relative flex flex-col sm:flex-row sm:items-start gap-4 sm:gap-5">
               <img
                 v-if="p.logo"
                 :src="p.logo"
                 :alt="p.name"
-                class="shrink-0 w-32 md:w-36 h-auto object-contain -rotate-2 drop-shadow-[0_8px_18px_rgba(0,0,0,0.5)]"
+                class="shrink-0 w-28 sm:w-32 md:w-36 h-auto object-contain -rotate-2 drop-shadow-[0_8px_18px_rgba(0,0,0,0.5)]"
                 loading="lazy"
                 decoding="async"
               />
@@ -55,15 +60,15 @@ const host = (u: string) => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
                 <p class="font-mono text-[0.65rem] uppercase tracking-[0.2em]" :style="{ color: p.color }">
                   {{ p.tag }}<template v-if="p.city"> · {{ p.city }}</template>
                 </p>
-                <h3 class="mt-1 font-display font-black italic uppercase text-3xl leading-none">{{ p.name }}</h3>
+                <h3 class="mt-1 font-display font-black italic uppercase text-2xl sm:text-3xl leading-none break-words">{{ p.name }}</h3>
               </div>
             </div>
 
             <p class="relative mt-5 text-white/70 leading-relaxed">{{ p.desc }}</p>
 
             <div class="relative mt-6 flex flex-wrap items-center gap-2">
-              <a :href="p.url" target="_blank" rel="noopener" class="btn-primary !py-2.5 !px-5">
-                <AppIcon name="globe" class="w-4 h-4" /> {{ host(p.url) }}
+              <a :href="p.url" target="_blank" rel="noopener" class="btn-primary !py-2.5 !px-5 max-w-full min-w-0 !tracking-[0.06em]">
+                <AppIcon name="globe" class="w-4 h-4 shrink-0" /> <span class="truncate">{{ host(p.url) }}</span>
               </a>
               <a
                 v-for="l in p.links ?? []"
@@ -81,7 +86,7 @@ const host = (u: string) => u.replace(/^https?:\/\//, "").replace(/\/$/, "");
         </li>
 
         <!-- Invitación a sumarse -->
-        <li>
+        <li class="min-w-0">
           <NuxtLink
             to="/contacto"
             class="flex h-full min-h-[200px] flex-col justify-center rounded-[28px] border-2 border-dashed border-white/15 p-6 md:p-7 text-white/60 hover:border-aqua hover:text-white transition-colors"
