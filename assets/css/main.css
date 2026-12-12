@@ -40,6 +40,15 @@ body {
   overflow-x: hidden;
 }
 
+/* iPhone Safari ignora overflow-x en body: lo que sobresale (cintas, decoraciones)
+   dejaba arrastrar la página hacia los lados. clip corta sin romper position: sticky. */
+@supports (overflow-x: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+
 ::selection {
   background: var(--aqua);
   color: var(--night);
