@@ -47,10 +47,7 @@ const cols = [
     <div class="relative grid grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr] gap-12 max-w-[1300px] mx-auto">
       <!-- Marca -->
       <div class="col-span-2 md:col-span-1">
-        <span class="flex items-center gap-2 font-display font-black italic text-2xl tracking-[0.04em] mb-4">
-          <span class="sparkle w-5 h-5 bg-aqua" aria-hidden="true" />
-          NEO<span class="text-aqua">CAOH</span>
-        </span>
+        <img src="/brand/neotcg-horizontal-dark.svg" alt="NEOTCG" width="186" height="60" class="h-12 w-auto mb-4" />
         <p class="text-sm text-white/55 leading-relaxed max-w-[300px]">
           El simulador TCG Pokémon de la comunidad hispana. Gratuito,
           competitivo y siempre en evolución.
@@ -90,7 +87,7 @@ const cols = [
       style="font-size: 27vw"
       aria-hidden="true"
     >
-      NEOCAOH
+      NEOTCG
     </div>
 
     <!-- Barra inferior -->

@@ -134,10 +134,10 @@ watch(menuOpen, (open) => {
       <!-- Logo -->
       <NuxtLink
         to="/"
-        class="flex items-center gap-2 font-display font-black italic text-[1.55rem] tracking-[0.02em] no-underline shrink-0"
+        class="flex items-center no-underline shrink-0"
+        aria-label="NEOTCG — inicio"
       >
-        <span class="sparkle w-4 h-4 bg-aqua" aria-hidden="true" />
-        NEO<span class="text-aqua">CAOH</span>
+        <img src="/brand/neotcg-horizontal-dark.svg" alt="NEOTCG" width="149" height="48" class="h-9 w-auto" />
       </NuxtLink>
 
       <!-- Links desktop -->

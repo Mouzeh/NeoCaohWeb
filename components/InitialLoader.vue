@@ -60,9 +60,7 @@ onMounted(() => {
       <!-- Logo and Loading -->
       <div class="absolute inset-0 flex flex-col items-center justify-center z-10">
         <div class="logo-section text-center mb-8">
-          <p class="font-display font-extrabold text-[4rem] md:text-[6rem] tracking-[0.06em] text-white logo-glow">
-            NEO<span class="text-aqua">CAOH</span>
-          </p>
+          <img src="/brand/neotcg-horizontal-dark.svg" alt="NEOTCG" width="497" height="160" class="mx-auto h-24 md:h-36 w-auto logo-glow" />
           <p class="font-mono text-[0.9rem] tracking-[0.3em] uppercase text-gold/80 mt-4 typewriter">
             Pokémon TCG Simulator
           </p>
@@ -143,10 +141,10 @@ onMounted(() => {
 }
 
 .logo-glow {
-  text-shadow:
-    0 0 20px rgba(255, 255, 255, 0.5),
-    0 0 40px rgba(85, 65, 212, 0.4),
-    0 0 60px rgba(95, 227, 210, 0.3);
+  filter:
+    drop-shadow(0 0 20px rgba(255, 255, 255, 0.35))
+    drop-shadow(0 0 40px rgba(85, 65, 212, 0.4))
+    drop-shadow(0 0 60px rgba(95, 227, 210, 0.3));
   animation: logoBreath 3s ease-in-out infinite;
 }
 
@@ -201,16 +199,16 @@ onMounted(() => {
 
 @keyframes logoBreath {
   0%, 100% {
-    text-shadow:
-      0 0 20px rgba(255, 255, 255, 0.5),
-      0 0 40px rgba(85, 65, 212, 0.4),
-      0 0 60px rgba(95, 227, 210, 0.3);
+    filter:
+      drop-shadow(0 0 20px rgba(255, 255, 255, 0.35))
+      drop-shadow(0 0 40px rgba(85, 65, 212, 0.4))
+      drop-shadow(0 0 60px rgba(95, 227, 210, 0.3));
   }
   50% {
-    text-shadow:
-      0 0 30px rgba(255, 255, 255, 0.7),
-      0 0 60px rgba(85, 65, 212, 0.6),
-      0 0 90px rgba(95, 227, 210, 0.5);
+    filter:
+      drop-shadow(0 0 30px rgba(255, 255, 255, 0.5))
+      drop-shadow(0 0 60px rgba(85, 65, 212, 0.6))
+      drop-shadow(0 0 90px rgba(95, 227, 210, 0.5));
   }
 }
 
