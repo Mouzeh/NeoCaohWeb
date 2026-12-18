@@ -19,16 +19,18 @@ export interface Card {
   name: string;
   number: string;
   set: string;
+  kind?: "pokemon" | "trainer" | "energy";
   type: EnergyType;
-  stage: "Básico" | "Fase 1" | "Fase 2";
+  stage: "Básico" | "Fase 1" | "Fase 2" | "Entrenador" | "Energía";
   evolvesFrom?: string;
   hp: number;
-  species: string;
-  level: number;
-  dex: number;
-  rarity: "Común" | "Infrecuente" | "Rara Holo";
-  illustrator: string;
-  flavor: string;
+  // Solo las fichas escritas a mano (Neo Genesis) traen especie, Pokédex e ilustrador
+  species?: string;
+  level?: number;
+  dex?: number;
+  rarity: "Común" | "Infrecuente" | "Rara" | "Rara Holo";
+  illustrator?: string;
+  flavor?: string;
   power?: { name: string; text: string };
   attacks: CardAttack[];
   weakness?: EnergyType;
@@ -367,3 +369,15 @@ export const cards: Card[] = [
     image: img("cyndaquil-neo-genesis-es-56.webp"),
   },
 ];
+
+// Base Set y Jungla: generadas desde los datos del juego
+// (servidor: node tools/export_web_cards.js <neocaoh>/data/classic-cards.json)
+import classic from "./classic-cards.json";
+
+export const allCards: Card[] = [...cards, ...(classic as Card[])];
+
+export const CARD_SETS = [
+  { key: "neo", label: "Neo Genesis", set: "Neo Genesis" },
+  { key: "base", label: "Base Set", set: "Base Set" },
+  { key: "jungla", label: "Jungla", set: "Jungla" },
+] as const;

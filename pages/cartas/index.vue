@@ -2,22 +2,32 @@
 import gsap from "gsap";
 import { Flip } from "gsap/Flip";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { cards, energyMeta, type Card, type EnergyType } from "~/data/cards";
+import { allCards, CARD_SETS, energyMeta, type Card, type EnergyType } from "~/data/cards";
 
 usePageSeo({
-  title: "Cartas Neo Genesis en español — NeoCaoh",
+  title: "Cartas de Neo Genesis, Base Set y Jungla — NeoCaoh",
   description:
-    "Archivo de cartas de NeoCaoh: PS, ataques, debilidades y más de las cartas de Neo Genesis.",
+    "Archivo de cartas de NeoCaoh: PS, ataques, debilidades y más de las cartas de Neo Genesis, Base Set y Jungla.",
 });
 
 const route = useRoute();
 const router = useRouter();
 
+// Set elegido (?set=base|jungla); por defecto el de la carta pedida o Neo Genesis
+const setOfKey = (k?: unknown) => CARD_SETS.find((s) => s.key === k);
 const findCard = (slug?: unknown) =>
-  cards.find((c) => c.slug === slug) ?? cards[0];
+  allCards.find((c) => c.slug === slug) ?? allCards[0];
+const firstCard = findCard(route.query.c);
+const activeSet = ref<string>(
+  route.query.c ? firstCard.set : setOfKey(route.query.set)?.set ?? "Neo Genesis",
+);
+const cards = computed(() => allCards.filter((c) => c.set === activeSet.value));
 
-const current = ref<Card>(findCard(route.query.c));
-const index = computed(() => cards.indexOf(current.value));
+const current = ref<Card>(
+  route.query.c ? firstCard : cards.value[0],
+);
+const index = computed(() => cards.value.indexOf(current.value));
+const isPokemon = computed(() => (current.value.kind ?? "pokemon") === "pokemon");
 const paddedNumber = computed(() =>
   current.value.number.split("/")[0].padStart(3, "0"),
 );
@@ -92,26 +102,53 @@ async function select(slug: string, scrollTop = false) {
 }
 
 const step = (dir: 1 | -1) =>
-  select(cards[(index.value + dir + cards.length) % cards.length].slug);
+  select(cards.value[(index.value + dir + cards.value.length) % cards.value.length].slug);
+
+// ── Cambio de set ──────────────────────────────────────
+async function pickSet(set: string) {
+  if (set === activeSet.value || busy) return;
+  const key = CARD_SETS.find((s) => s.set === set)?.key;
+  if (!reduceMotion()) {
+    await gsap.to(".coll-card, .thumb", { autoAlpha: 0, y: 20, duration: 0.25, stagger: 0.004, ease: "power2.in" });
+  }
+  activeSet.value = set;
+  activeFilter.value = "all";
+  const first = allCards.find((c) => c.set === set)!;
+  router.replace({ query: { set: key, c: first.slug } });
+  await select(first.slug);
+  await nextTick();
+  if (!reduceMotion()) {
+    gsap.fromTo(".thumb", { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.45, stagger: 0.012, ease: "power3.out" });
+    gsap.fromTo(".coll-card", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.6, stagger: 0.015, ease: "power3.out", clearProps: "transform" });
+  }
+}
 
 watch(
   () => route.query.c,
   (slug) => {
-    if (slug && slug !== current.value.slug) select(String(slug));
+    if (!slug || slug === current.value.slug) return;
+    const c = findCard(slug);
+    if (c.set !== activeSet.value) activeSet.value = c.set;
+    select(String(slug));
   },
 );
 
 // ── Filtro de colección (GSAP Flip) ────────────────────
+type FilterKey = EnergyType | "all" | "trainer";
 const filters = computed(() => {
-  const types = [...new Set(cards.map((c) => c.type))];
+  const types = [...new Set(cards.value.filter((c) => c.kind !== "trainer").map((c) => c.type))];
   return [
-    { key: "all" as const, label: "Todas" },
-    ...types.map((t) => ({ key: t, label: energyMeta[t].label })),
+    { key: "all" as FilterKey, label: "Todas" },
+    ...types.map((t) => ({ key: t as FilterKey, label: energyMeta[t].label })),
+    ...(cards.value.some((c) => c.kind === "trainer") ? [{ key: "trainer" as FilterKey, label: "Entrenadores" }] : []),
   ];
 });
-const activeFilter = ref<EnergyType | "all">("all");
+const activeFilter = ref<FilterKey>("all");
+const passes = (c: Card) =>
+  activeFilter.value === "all" ||
+  (activeFilter.value === "trainer" ? c.kind === "trainer" : c.kind !== "trainer" && c.type === activeFilter.value);
 
-function setFilter(key: EnergyType | "all") {
+function setFilter(key: FilterKey) {
   if (key === activeFilter.value) return;
   if (reduceMotion()) {
     activeFilter.value = key;
@@ -147,7 +184,7 @@ const introPending = usePageIntro(heroRef, (tl, q) => {
   ).fromTo(
     q(".thumb"),
     { y: 30, autoAlpha: 0 },
-    { y: 0, autoAlpha: 1, duration: 0.6, stagger: 0.04 },
+    { y: 0, autoAlpha: 1, duration: 0.6, stagger: { amount: 0.6 } },
     "-=0.9",
   );
 });
@@ -237,6 +274,19 @@ const nameSize = computed(() => {
       >
         <!-- Datos -->
         <div class="order-2 lg:order-1">
+          <div class="hx-fade ix-fade flex flex-wrap items-center gap-2 mb-6" role="group" aria-label="Expansión">
+            <button
+              v-for="s in CARD_SETS"
+              :key="s.key"
+              type="button"
+              class="set-pill"
+              :class="activeSet === s.set ? 'is-on' : ''"
+              :aria-pressed="activeSet === s.set"
+              @click="pickSet(s.set)"
+            >
+              {{ s.label }}
+            </button>
+          </div>
           <p class="hx-fade ix-fade eyebrow-wide text-night/45 mb-5">
             {{ current.set }} archives
           </p>
@@ -256,25 +306,26 @@ const nameSize = computed(() => {
             </h1>
           </div>
 
-          <p class="hx-fade ix-fade mt-6 font-display font-bold text-sm tracking-[0.12em] uppercase text-indigo">
+          <p v-if="current.species" class="hx-fade ix-fade mt-6 font-display font-bold text-sm tracking-[0.12em] uppercase text-indigo">
             {{ current.species }}
             <span class="text-night/30 mx-2">/</span>
             Nv. {{ current.level }}
             <span class="text-night/30 mx-2">/</span>
             Nº {{ current.dex }}
           </p>
-          <p class="hx-fade ix-fade mt-4 max-w-[480px] text-night/70 leading-relaxed">
+          <p v-if="current.flavor" class="hx-fade ix-fade mt-4 max-w-[480px] text-night/70 leading-relaxed">
             {{ current.flavor }}
           </p>
 
           <div class="hx-fade ix-fade flex flex-wrap gap-2 mt-7">
             <span
+              v-if="current.kind !== 'trainer'"
               class="inline-flex items-center gap-2 pl-1.5 pr-4 py-1.5 rounded-full bg-white font-display font-bold text-sm"
             >
               <img :src="energyMeta[current.type].icon" alt="" class="w-7 h-7" />
               {{ energyMeta[current.type].label }}
             </span>
-            <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-night text-white font-display font-black italic text-sm">
+            <span v-if="current.hp" class="inline-flex items-center px-4 py-1.5 rounded-full bg-night text-white font-display font-black italic text-sm">
               {{ current.hp }} PS
             </span>
             <span class="inline-flex items-center px-4 py-1.5 rounded-full bg-white font-display font-bold text-sm">
@@ -286,7 +337,7 @@ const nameSize = computed(() => {
           </div>
 
           <div class="hx-fade ix-fade flex flex-wrap items-center gap-3 mt-9">
-            <a href="#ataques" class="btn-dark">Ver ataques</a>
+            <a href="#ataques" class="btn-dark">{{ isPokemon ? "Ver ataques" : "Ver efecto" }}</a>
             <div class="flex gap-2">
               <button
                 type="button"
@@ -362,7 +413,7 @@ const nameSize = computed(() => {
             class="font-display font-black italic leading-none"
             style="font-size: clamp(2.6rem, 6vw, 5rem)"
           >
-            Ataques
+            {{ isPokemon ? "Ataques" : "Efecto" }}
           </h2>
         </div>
 
@@ -381,7 +432,7 @@ const nameSize = computed(() => {
                 class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-scarlet font-display font-black italic text-[0.68rem] tracking-[0.2em] uppercase"
               >
                 <span class="sparkle w-3 h-3 bg-white" aria-hidden="true" />
-                Poder Pokémon
+                {{ isPokemon ? "Poder Pokémon" : current.stage }}
               </span>
             </div>
             <h3 class="font-display font-black italic uppercase text-3xl md:text-[2.2rem] leading-none mt-4">
@@ -426,6 +477,7 @@ const nameSize = computed(() => {
 
         <!-- Datos técnicos -->
         <dl
+          v-if="isPokemon"
           class="atk-stats grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 mt-20 border-t border-white/10"
         >
           <div class="atk-stat pt-6 pr-4">
@@ -471,7 +523,7 @@ const nameSize = computed(() => {
             <dt class="stat-lbl">Número</dt>
             <dd class="stat-val">{{ current.number }}</dd>
           </div>
-          <div class="atk-stat pt-6 pr-4">
+          <div v-if="current.illustrator" class="atk-stat pt-6 pr-4">
             <dt class="stat-lbl">Ilustración</dt>
             <dd class="stat-val">{{ current.illustrator }}</dd>
           </div>
@@ -502,7 +554,7 @@ const nameSize = computed(() => {
               type="button"
               class="inline-flex items-center gap-2 h-11 rounded-full font-display font-bold text-sm transition-colors duration-300"
               :class="[
-                f.key === 'all' ? 'px-5' : 'pl-1.5 pr-4',
+                f.key === 'all' || f.key === 'trainer' ? 'px-5' : 'pl-1.5 pr-4',
                 activeFilter === f.key
                   ? 'bg-white text-night'
                   : 'bg-white/10 text-white hover:bg-white/20',
@@ -511,8 +563,8 @@ const nameSize = computed(() => {
               @click="setFilter(f.key)"
             >
               <img
-                v-if="f.key !== 'all'"
-                :src="energyMeta[f.key].icon"
+                v-if="f.key !== 'all' && f.key !== 'trainer'"
+                :src="energyMeta[f.key as EnergyType].icon"
                 alt=""
                 class="w-8 h-8"
               />
@@ -524,7 +576,7 @@ const nameSize = computed(() => {
         <div class="relative grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-5 gap-y-10">
           <button
             v-for="c in cards"
-            v-show="activeFilter === 'all' || c.type === activeFilter"
+            v-show="passes(c)"
             :key="c.slug"
             :data-flip-id="c.slug"
             type="button"
@@ -546,9 +598,9 @@ const nameSize = computed(() => {
               <span class="font-display font-black italic uppercase tracking-[0.03em] truncate">
                 {{ c.name }}
               </span>
-              <span class="flex items-center gap-1.5 shrink-0 font-display font-bold text-sm text-white/70">
+              <span v-if="c.kind !== 'trainer'" class="flex items-center gap-1.5 shrink-0 font-display font-bold text-sm text-white/70">
                 <img :src="energyMeta[c.type].icon" alt="" class="w-5 h-5" />
-                {{ c.hp }}
+                <template v-if="c.hp">{{ c.hp }}</template>
               </span>
             </span>
             <span class="block font-mono text-[0.65rem] tracking-[0.2em] text-white/45 mt-1">
@@ -580,5 +632,17 @@ const nameSize = computed(() => {
 }
 .thumbs {
   scrollbar-width: thin;
+}
+.set-pill {
+  @apply h-10 px-5 rounded-full border-2 border-night/15 font-display font-black italic uppercase text-sm tracking-[0.04em] text-night/60 transition-all duration-300;
+}
+.set-pill:hover {
+  @apply border-night/40 text-night;
+}
+.set-pill.is-on {
+  @apply bg-night border-night text-white;
+}
+.set-pill:focus-visible {
+  @apply outline-none ring-2 ring-indigo ring-offset-2 ring-offset-paper;
 }
 </style>

@@ -107,6 +107,8 @@ export default defineNuxtConfig({
   // Caché de archivos estáticos (Vercel los servía con max-age=0: el navegador
   // revalidaba cada imagen en cada visita). Si cambias una imagen, cámbiale el nombre.
   routeRules: {
+    // Panel mod: solo en el navegador (los datos llegan con el token, nunca en el HTML)
+    "/mod": { ssr: false, headers: { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store" } },
     "/frames/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/imagenes del juego/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/icons/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },

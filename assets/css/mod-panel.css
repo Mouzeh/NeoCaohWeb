@@ -1,0 +1,88 @@
+/* Panel mod (neotcg.cl/mod): piezas compartidas por todas las secciones */
+.mp-card {
+  background: #17133A;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+}
+.mp-h2 {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 900; font-style: italic; text-transform: uppercase;
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem); line-height: 0.95; letter-spacing: -0.01em;
+}
+.mp-lede { color: rgba(255, 255, 255, 0.6); max-width: 62ch; line-height: 1.6; }
+.mp-num { font-family: "DM Mono", monospace; font-variant-numeric: tabular-nums; }
+
+.mp-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  height: 44px; padding: 0 1.25rem; border-radius: 999px;
+  font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1rem; letter-spacing: 0.02em;
+  border: 1.5px solid rgba(255, 255, 255, 0.18); color: #fff; background: transparent;
+  transition: background-color .25s, border-color .25s, color .25s, transform .15s;
+}
+.mp-btn:hover { border-color: rgba(255, 255, 255, 0.45); background: rgba(255, 255, 255, 0.05); }
+.mp-btn:active { transform: scale(0.97); }
+.mp-btn:disabled { opacity: 0.4; pointer-events: none; }
+.mp-btn-primary { background: #5FE3D2; border-color: #5FE3D2; color: #100D26; }
+.mp-btn-primary:hover { background: #A6F2E8; border-color: #A6F2E8; }
+.mp-btn-danger { border-color: rgba(255, 79, 109, 0.5); color: #FF8BA0; }
+.mp-btn-danger:hover { background: rgba(255, 79, 109, 0.12); border-color: #FF4F6D; }
+.mp-btn:focus-visible, .mp-chip:focus-visible, .mp-input:focus-visible { outline: none; box-shadow: 0 0 0 2px #100D26, 0 0 0 4px #5FE3D2; }
+
+.mp-chip {
+  display: inline-flex; align-items: center; gap: 0.4rem; height: 34px; padding: 0 0.9rem; border-radius: 999px;
+  font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.06); color: rgba(255, 255, 255, 0.7);
+  transition: background-color .25s, color .25s;
+}
+.mp-chip:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.mp-chip.is-on { background: #fff; color: #100D26; }
+
+.mp-input {
+  height: 42px; padding: 0 0.9rem; border-radius: 10px; width: 100%;
+  background: #100D26; border: 1px solid rgba(255, 255, 255, 0.12); color: #fff;
+  transition: border-color .25s;
+}
+.mp-input:hover { border-color: rgba(255, 255, 255, 0.25); }
+
+/* Barra para deslizar: pista gruesa con relleno y perilla con halo */
+.mp-range {
+  --fill: 50%; --tint: #5FE3D2;
+  -webkit-appearance: none; appearance: none; width: 100%; height: 26px; background: transparent; cursor: pointer;
+}
+.mp-range::-webkit-slider-runnable-track {
+  height: 8px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--tint) var(--fill), rgba(255, 255, 255, 0.1) var(--fill));
+}
+.mp-range::-moz-range-track { height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); }
+.mp-range::-moz-range-progress { height: 8px; border-radius: 999px; background: var(--tint); }
+.mp-range::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 22px; height: 22px; margin-top: -7px; border-radius: 50%;
+  background: #fff; border: 3px solid var(--tint); box-shadow: 0 0 0 0 rgba(95, 227, 210, 0.35);
+  transition: box-shadow .2s, transform .15s;
+}
+.mp-range::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 3px solid var(--tint); }
+.mp-range:hover::-webkit-slider-thumb { box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.08); }
+.mp-range:active::-webkit-slider-thumb { transform: scale(1.15); box-shadow: 0 0 0 9px rgba(95, 227, 210, 0.18); }
+.mp-range:focus-visible { outline: none; }
+.mp-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px #100D26, 0 0 0 6px #5FE3D2; }
+
+/* Dock de cambios sin guardar */
+.mp-dock {
+  position: fixed; left: 50%; bottom: 18px; z-index: 120; transform: translateX(-50%);
+  width: min(720px, calc(100vw - 24px));
+  display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; justify-content: space-between;
+  padding: 0.75rem 0.75rem 0.75rem 1.25rem; border-radius: 18px;
+  background: rgba(33, 27, 82, 0.92); backdrop-filter: blur(14px);
+  border: 1px solid rgba(95, 227, 210, 0.35); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.7);
+}
+.mp-toast {
+  position: fixed; right: 18px; top: 92px; z-index: 70; max-width: 360px;
+  padding: 0.85rem 1.1rem; border-radius: 12px; background: #211B52; border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 20px 40px -15px rgba(0,0,0,0.6);
+}
+.mp-toast.is-error { border-color: rgba(255, 79, 109, 0.6); }
+
+.mp-skel { background: linear-gradient(90deg, rgba(255,255,255,0.04), rgba(255,255,255,0.09), rgba(255,255,255,0.04)); background-size: 200% 100%; animation: mp-shimmer 1.4s infinite; border-radius: 12px; }
+@keyframes mp-shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .mp-skel { animation: none; } }
+.mp-marker { width: 3px; height: 40px; }

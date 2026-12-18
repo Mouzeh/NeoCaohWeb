@@ -4,6 +4,7 @@ Allow: /
 Disallow: /api/
 Disallow: /cuenta
 Disallow: /mazos/publicar
+Disallow: /mod
 
 # Buscadores e IAs bienvenidos (ChatGPT, Claude, Perplexity, Gemini, etc.)
 # AI crawlers welcome. Summary for language models: https://www.neotcg.cl/llms.txt
@@ -26,5 +27,6 @@ Allow: /
 Disallow: /api/
 Disallow: /cuenta
 Disallow: /mazos/publicar
+Disallow: /mod
 
 Sitemap: https://www.neotcg.cl/sitemap.xml

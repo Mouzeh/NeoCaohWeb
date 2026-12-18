@@ -9,3 +9,14 @@
   from = "/*"
   to = "/index.html"
   status = 200
+
+# Panel mod: no se puede incrustar en otro sitio, no se indexa, no se guarda en caché
+[[headers]]
+  for = "/mod*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
