@@ -12,9 +12,9 @@ useHead({
 });
 
 const account = useAccount();
-const { call } = useModPanel();
+const { call, powerDraft } = useModPanel();
 
-type Me = { username: string; role: number; can_write: boolean };
+type Me = { username: string; role: number; can_write: boolean; can_write_powers?: boolean };
 const me = ref<Me | null>(null);
 const gate = ref<"loading" | "signin" | "denied" | "ok">("loading");
 const gateMsg = ref("");
@@ -47,6 +47,19 @@ onMounted(async () => {
     else { gate.value = "denied"; gateMsg.value = e.status === 403 ? "Tu cuenta no tiene permisos de moderación." : e.message; }
   }
 });
+
+// El borrador de poderes sobrevive a recargar o cerrar la pestaña
+const DRAFT_KEY = "mod-power-draft";
+if (import.meta.client) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(DRAFT_KEY) ?? "{}");
+    if (!Object.keys(powerDraft.value).length)
+      powerDraft.value = Object.fromEntries(Object.entries(saved).filter(([, v]) => Number.isFinite(v))) as Record<string, number>;
+  } catch { /* borrador dañado: se empieza de cero */ }
+  watch(powerDraft, (d) => {
+    try { localStorage.setItem(DRAFT_KEY, JSON.stringify(d)); } catch { /* sin almacenamiento */ }
+  }, { deep: true });
+}
 
 // ── Movimiento ───────────────────────────────────────────
 const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -117,7 +130,7 @@ const onResize = () => moveMarker(true);
           <h1 class="font-display font-black italic uppercase text-[2.1rem] leading-none tracking-[-0.01em]">Panel mod</h1>
           <p class="mt-2 text-sm text-white/50">
             {{ me?.username }} · {{ ROLE_NAME[me?.role ?? 3] ?? "Moderador" }}
-            <span v-if="!me?.can_write" class="block text-[0.8rem] text-white/40 mt-1">Puedes ver y simular. Guardar lo hace un Admin.</span>
+            <span v-if="!me?.can_write" class="block text-[0.8rem] text-white/40 mt-1">{{ me?.can_write_powers ? "Puedes publicar el poder de cartas. Los sobres los guarda un Admin." : "Puedes ver y simular. Guardar lo hace un Admin." }}</span>
           </p>
         </div>
         <nav class="relative flex lg:flex-col gap-1 overflow-x-auto lg:overflow-visible -mx-4 px-4 lg:mx-0 lg:px-0 pb-1 mp-scroll" aria-label="Secciones">
@@ -141,7 +154,7 @@ const onResize = () => moveMarker(true);
       <!-- Contenido -->
       <main ref="stage" class="min-w-0">
         <ModPacks v-if="active === 'packs'" :can-write="!!me?.can_write" />
-        <ModTiers v-else-if="active === 'tiers'" :can-write="!!me?.can_write" @simulate="go('sim')" />
+        <ModTiers v-else-if="active === 'tiers'" :can-write="!!(me?.can_write_powers ?? me?.can_write)" @simulate="go('sim')" />
         <ModSim v-else-if="active === 'sim'" />
         <ModEconomy v-else />
       </main>

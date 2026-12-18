@@ -99,12 +99,16 @@ watch(impact, async () => {
 
 async function save() {
   saving.value = true;
-  const powers: Record<string, number> = {};
-  for (const c of cards.value) { const p = powerOf(c); if (p !== c.base) powers[c.id] = p; }
+  // Solo lo que cambió esta persona: lo que otro mod guardó mientras tanto se conserva
+  const changes: Record<string, number> = {};
+  for (const c of cards.value) if (powerDraft.value[c.id] != null) changes[c.id] = powerDraft.value[c.id];
   try {
-    const r = await call<{ cards: TierCard[] }>(`/tiers/${setKey.value}`, { method: "PUT", body: { powers } });
+    const r = await call<{ cards: TierCard[] }>(`/tiers/${setKey.value}`, { method: "PUT", body: { changes } });
     cards.value = r.cards;
-    discard();
+    // Lo que se haya movido mientras guardaba sigue en el borrador
+    const next = { ...powerDraft.value };
+    for (const id in changes) if (next[id] === changes[id]) delete next[id];
+    powerDraft.value = next;
     toast.value?.show("Poderes publicados. Los tiers de los mazos ya se calculan con ellos.");
   } catch (e: any) { toast.value?.show(e.message, true); }
   saving.value = false;
