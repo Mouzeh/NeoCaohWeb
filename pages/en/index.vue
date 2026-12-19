@@ -120,7 +120,7 @@ useHead({
       description="Build decks with the classic vintage cards and battle trainers from all over the world — in your browser, on PC, Mac or Android. Free, no pay-to-win."
     >
       <div class="flex flex-wrap gap-3">
-        <NuxtLink to="/play" class="btn-primary"><AppIcon name="play" class="w-4 h-4" /> Play now — free</NuxtLink>
+        <NuxtLink to="/descargar" class="btn-primary"><AppIcon name="play" class="w-4 h-4" /> Play now — free</NuxtLink>
         <NuxtLink to="/registro" class="btn-outline">Create account</NuxtLink>
         <NuxtLink to="/" class="btn-outline" hreflang="es" lang="es"><AppIcon name="language" class="w-4 h-4" /> Español</NuxtLink>
       </div>

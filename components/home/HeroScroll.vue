@@ -201,7 +201,7 @@ useGsap((mm) => {
           <li>Gratis, para siempre</li>
         </ul>
         <div class="hero-fade flex flex-wrap gap-3 mt-9">
-          <NuxtLink to="/play" class="btn-primary"><AppIcon name="play" class="w-4 h-4" /> Jugar ahora</NuxtLink>
+          <NuxtLink to="/descargar" class="btn-primary"><AppIcon name="play" class="w-4 h-4" /> Jugar ahora</NuxtLink>
           <NuxtLink to="/cartas" class="btn-outline">Ver cartas</NuxtLink>
         </div>
       </div>
