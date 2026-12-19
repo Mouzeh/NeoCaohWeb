@@ -116,6 +116,7 @@ const onLoaderComplete = () => {
       <HomeStatsStrip />
       <HomeFeaturesGrid />
       <HomeScreenshotsGallery />
+      <HomeCreatorVideo />
       <HomeStorySection />
       <HomeEditionsFormats />
       <HomeCardsTeaser />
