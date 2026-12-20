@@ -7,6 +7,7 @@ const links = [
   { label: "Cartas", to: "/cartas" },
   { label: "Mazos", to: "/mazos" },
   { label: "Ranking", to: "/ranking" },
+  { label: "Hipódromo", to: "/estadio" },
   { label: "Noticias", to: "/blog" },
   { label: "Descargar", to: "/descargar" },
 ];

@@ -27,6 +27,7 @@ const TYPE: Record<string, string> = {
   BUY_COIN: "Monedas de lanzamiento", BUY_SLEEVE: "Fundas", BUY_PREMIUM_PASS: "Pase premium", BUY_PLAYMAT: "Tapetes", BUY_AVATAR: "Avatares",
   GTS_SALE: "Ventas en el GTS", XMAS_PRIZE: "Premios de Navidad", MAIL_REWARD: "Premios del buzón", MOD_REWARD: "Premios de mods",
   MOD_GIFT: "Regalos de mods", MOD_ADJUST: "Ajustes de mods", OPEN_PACK: "Sobres abiertos", OPEN_DECK: "Mazos abiertos", TOKEN_REDEEM: "Fichas canjeadas",
+  ESTADIO_BET: "Hipódromo: apuestas", ESTADIO_WIN: "Hipódromo: premios", ESTADIO_REFUND: "Hipódromo: devoluciones",
 };
 const tname = (t: string) => TYPE[t] ?? t.toLowerCase().replace(/_/g, " ");
 const n = (v: number) => Math.round(v).toLocaleString("es-CL");
