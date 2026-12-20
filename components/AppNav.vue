@@ -152,11 +152,11 @@ watch(menuOpen, (open) => {
           class="absolute left-0 top-1/2 -translate-y-1/2 h-10 rounded-full bg-white opacity-0 pointer-events-none"
           aria-hidden="true"
         />
-        <li v-for="link in links" :key="link.to" class="relative">
+        <li v-for="link in links" :key="link.to" class="relative" :class="link.to === '/' ? 'hidden lg:block' : ''">
           <NuxtLink
             :to="link.to"
             :data-active="isActive(link.to)"
-            class="nav-link relative z-[1] flex items-center gap-2 h-10 px-5 font-display font-bold uppercase tracking-[0.08em] text-[0.95rem] no-underline transition-colors duration-300"
+            class="nav-link relative z-[1] flex items-center gap-2 h-10 px-2 lg:px-3 xl:px-4 font-display font-bold uppercase tracking-[0.06em] xl:tracking-[0.08em] text-[0.9rem] xl:text-[0.95rem] whitespace-nowrap no-underline transition-colors duration-300"
             @mouseenter="movePill($event.currentTarget as HTMLElement)"
           >
             {{ link.label }}
@@ -189,7 +189,7 @@ watch(menuOpen, (open) => {
         </NuxtLink>
         <NuxtLink
           to="/play"
-          class="hidden sm:inline-flex items-center gap-2 h-10 px-5 rounded-full bg-aqua text-night font-display font-extrabold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:bg-white"
+          class="hidden sm:max-md:inline-flex lg:inline-flex items-center gap-2 h-10 px-5 whitespace-nowrap rounded-full bg-aqua text-night font-display font-extrabold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:bg-white"
         >
           <span class="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-night" aria-hidden="true" />
           Jugar en web

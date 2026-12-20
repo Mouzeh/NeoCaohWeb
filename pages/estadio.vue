@@ -137,6 +137,7 @@ const tipHorse = computed(() => race.value?.field.find((h) => h.id === race.valu
 const tipLine = computed(() => (race.value?.tip && tipHorse.value ? race.value.tip.line.replace("{h}", tipHorse.value.name) : ""));
 const status = computed(() => {
   const r = race.value;
+  if (!state.value) return { big: "--:--:--", small: "Cargando…" };
   if (!r) return { big: "--:--:--", small: "Sin carrera programada" };
   if (r.status === "running") {
     const t = r.start_at ?? 0;
