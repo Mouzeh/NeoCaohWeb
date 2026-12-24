@@ -20,7 +20,34 @@ export type FightPost = {
   pact_until: number | null;
   author_in_game: boolean;
   rival_in_game: boolean;
+  // Reto directo a un jugador
+  target_id?: string | null;
+  target_name?: string | null;
+  target_avatar?: string;
+  // Pelea ya jugada
+  played_at?: number | null;
+  winner_id?: string | null;
 };
+
+export type Person = { id: string; username: string; avatar_id: string };
+export type OnlineUser = { user_id: string; username: string; avatar_id: string; role: number; status?: string; status_msg?: string; via?: string };
+export type PlayerCard = Person & {
+  role: number;
+  in_game: boolean;
+  in_app: boolean;
+  games: { total: number; wins: number };
+  h2h: { total: number; mine: number; theirs: number };
+  bp: { fights: number; wins: number };
+  ranked: { points: number; rank: string; games: number } | null;
+  following: boolean;
+  pact: boolean;
+  blocked: boolean;
+};
+export type Ranked = Person & { fights: number; wins: number };
+export type NewFight = { target?: Person; format?: string };
+
+export const REACTIONS: Record<string, string> = { heart: "❤️", like: "👍", laugh: "😂", angry: "😡", dislike: "👎", poop: "💩" };
+export type Reactions = Record<string, { n: number; ids: string[]; names: string[] }>;
 
 export type ChatMsg = {
   id: number;
@@ -35,6 +62,7 @@ export type ChatMsg = {
   title?: { name?: string; color?: string } | null;
   system?: boolean;
   via?: string | null; // 'bp' = escrito desde Buscapelea
+  reactions?: Reactions;
 };
 
 export type DmMsg = { id: number; from_id: string; to_id: string; text: string; created_at: string; from_name?: string };
@@ -45,7 +73,11 @@ export type Prefs = {
   dm: boolean;
   mention: boolean;
   tourney: boolean;
+  challenge: boolean;
+  reminder: boolean;
   formats: string[];
+  quiet_from: number | null;
+  quiet_to: number | null;
 };
 
 const DEFAULT_AVATAR = "S2_Pokemon_Trainer_Red";
@@ -81,9 +113,9 @@ export function useBuscapelea() {
   const api = (useRuntimeConfig().public.gameApi as string).replace(/\/$/, "");
   const wsUrl = api.replace(/^http/, "ws");
 
-  const board = useState<{ posts: FightPost[]; pacts: FightPost[]; formats: { id: string; name: string }[]; server_time: number }>(
+  const board = useState<{ posts: FightPost[]; pacts: FightPost[]; duels?: FightPost[]; formats: { id: string; name: string }[]; server_time: number }>(
     "bp-board",
-    () => ({ posts: [], pacts: [], formats: [], server_time: 0 }),
+    () => ({ posts: [], pacts: [], duels: [], formats: [], server_time: 0 }),
   );
   const chat = useState<ChatMsg[]>("bp-chat", () => []);
   const online = useState("bp-online", () => 0);
@@ -92,6 +124,12 @@ export function useBuscapelea() {
   const unreadChat = useState("bp-unread-chat", () => 0);
   const unreadDm = useState("bp-unread-dm", () => 0);
   const toast = useState<{ text: string; error?: boolean; at: number } | null>("bp-toast", () => null);
+
+  const people = useState<OnlineUser[]>("bp-people", () => []);
+  // Ventanas que se abren desde cualquier pantalla
+  const playerOpen = useState<string | null>("bp-player", () => null);
+  const newFight = useState<NewFight | null>("bp-new", () => null);
+  const matched = useState<FightPost | null>("bp-matched", () => null);
 
   function notify(text: string, error = false) {
     toast.value = { text, error, at: Date.now() };
@@ -114,8 +152,14 @@ export function useBuscapelea() {
   async function loadBoard() {
     board.value = await call("/board");
   }
-  const createPost = (format: string, play_at: number | null, note: string) =>
-    call<{ post: FightPost }>("/posts", { method: "POST", body: { format, play_at, note } });
+  const createPost = (format: string, play_at: number | null, note: string, target_id?: string) =>
+    call<{ post: FightPost }>("/posts", { method: "POST", body: { format, play_at, note, target_id } });
+  const rejectPost = (id: number) => call(`/posts/${id}/reject`, { method: "POST" });
+  const history = () => call<{ fights: FightPost[] }>("/history").then((x) => x.fights);
+  const ranking = () => call<{ players: Ranked[] }>("/ranking").then((x) => x.players);
+  const playerCard = (id: string) => call<PlayerCard>(`/player/${encodeURIComponent(id)}`);
+  const follow = (id: string, on: boolean) => call<{ following: boolean }>(`/player/${encodeURIComponent(id)}/follow`, { method: "POST", body: { on } });
+  const find = (q: string) => call<{ players: Person[] }>(`/find?q=${encodeURIComponent(q)}`).then((x) => x.players);
   const acceptPost = (id: number) => call<{ post: FightPost }>(`/posts/${id}/accept`, { method: "POST" });
   const cancelPost = (id: number) => call(`/posts/${id}/cancel`, { method: "POST" });
   const cancelPact = (id: number) => call(`/pacts/${id}/cancel`, { method: "POST" });
@@ -270,6 +314,14 @@ export function useBuscapelea() {
       case "CHAT_CLEARALL":
         if ((m.channel || "global") === "global") chat.value = [];
         break;
+      case "CHAT_REACTIONS": {
+        const hit = chat.value.find((x) => x.id === m.message_id);
+        if (hit) hit.reactions = m.reactions || {};
+        break;
+      }
+      case "CHAT_ONLINE_USERS":
+        people.value = m.users || [];
+        break;
       case "CHAT_ONLINE_COUNT":
         online.value = m.count || 0;
         break;
@@ -293,8 +345,15 @@ export function useBuscapelea() {
         loadBoard().catch(() => {});
         break;
       case "BP_PACT":
-        notify(`¡${m.post?.accepted_name} aceptó tu pelea! Abre el juego para desafiarlo.`);
+        if (m.post) celebrate(m.post);
         loadBoard().catch(() => {});
+        break;
+      case "BP_DUEL":
+        notify(`¡${m.post?.username} te retó! Responde en Peleas.`);
+        buzz();
+        break;
+      case "BP_DUEL_REJECTED":
+        notify(`${m.by} no puede pelear ahora`);
         break;
       case "BP_DM": {
         const msg = m.message as DmMsg;
@@ -304,6 +363,19 @@ export function useBuscapelea() {
       }
     }
   }
+
+  const buzz = () => {
+    try {
+      navigator.vibrate?.([80, 50, 140]);
+    } catch {}
+  };
+  // La pelea quedó pactada: cartel a pantalla completa
+  function celebrate(post: FightPost) {
+    matched.value = post;
+    buzz();
+  }
+  const react = (message_id: number, kind: string) => send("CHAT_REACT", { message_id, kind });
+  const refreshPeople = () => send("CHAT_GET_ONLINE_USERS");
 
   function sendChat(content: string, reply_to?: number | null) {
     const text = content.trim();
@@ -337,6 +409,19 @@ export function useBuscapelea() {
     unreadDm,
     toast,
     notify,
+    people,
+    playerOpen,
+    newFight,
+    matched,
+    celebrate,
+    react,
+    refreshPeople,
+    rejectPost,
+    history,
+    ranking,
+    playerCard,
+    follow,
+    find,
     loadBoard,
     createPost,
     acceptPost,
@@ -363,4 +448,66 @@ export function useBuscapelea() {
     sendTyping,
     setChatVisible,
   };
+}
+
+// ── Ayudas de pantalla ─────────────────────────────────────
+export const clockText = (u: number) => new Date(u * 1000).toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+
+export function whenText(p: FightPost, now = Date.now() / 1000) {
+  if (!p.play_at) return "Ahora";
+  const mins = Math.round((p.play_at - now) / 60);
+  if (mins <= 0) return "Ya es la hora";
+  const day = new Date(p.play_at * 1000).getDate() !== new Date().getDate() ? "Mañana" : "Hoy";
+  return mins < 60 ? `En ${mins} min` : `${day} a las ${clockText(p.play_at)}`;
+}
+
+export function agoText(unix: number, now = Date.now() / 1000) {
+  const m = Math.max(0, Math.round((now - unix) / 60));
+  if (m < 1) return "recién";
+  if (m < 60) return `hace ${m} min`;
+  if (m < 1440) return `hace ${Math.floor(m / 60)} h`;
+  const d = Math.floor(m / 1440);
+  return d === 1 ? "ayer" : `hace ${d} días`;
+}
+
+export function rivalOf(p: FightPost, me?: string) {
+  return p.user_id === me
+    ? { id: p.accepted_by!, name: p.accepted_name || "?", avatar: p.accepted_avatar, inGame: p.rival_in_game }
+    : { id: p.user_id, name: p.username, avatar: p.avatar_id, inGame: p.author_in_game };
+}
+
+// «Jugar»: en Android abre el juego instalado a través del APK de Buscapelea
+// (LaunchGameActivity, buscapelea://jugar). Sin ese APK, Chrome usa la versión web.
+export function usePlayLink() {
+  const android = ref(false);
+  onMounted(() => (android.value = /Android/i.test(navigator.userAgent)));
+  const web = "https://www.neotcg.cl/play";
+  return computed(() =>
+    android.value
+      ? { href: `intent://jugar#Intent;scheme=buscapelea;package=cl.neotcg.buscapelea;S.browser_fallback_url=${encodeURIComponent(web)};end` }
+      : { href: "/play", target: "_blank", rel: "noopener" },
+  );
+}
+
+// El botón «atrás» de Android (y Escape) cierra la ventana abierta en vez de salir de la app
+export function useBackClose(open: () => boolean, close: () => void) {
+  let w: any = null;
+  const onKey = (e: KeyboardEvent) => e.key === "Escape" && close();
+  const stop = () => {
+    w?.destroy();
+    w = null;
+    window.removeEventListener("keydown", onKey);
+  };
+  const sync = (v: boolean) => {
+    if (typeof window === "undefined") return;
+    stop();
+    if (!v) return;
+    const CW = (window as any).CloseWatcher;
+    if (CW) {
+      w = new CW();
+      w.onclose = close;
+    } else window.addEventListener("keydown", onKey);
+  };
+  onMounted(() => watch(open, sync, { immediate: true }));
+  onBeforeUnmount(stop);
 }

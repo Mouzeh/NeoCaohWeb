@@ -108,6 +108,8 @@ function logout() {
             <button type="submit" class="btn-primary w-full" :disabled="pwLoading">{{ pwLoading ? "Guardando…" : "Cambiar contraseña" }}</button>
           </form>
         </div>
+
+        <DeleteAccount />
       </div>
     </section>
   </div>

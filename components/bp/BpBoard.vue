@@ -1,20 +1,30 @@
 <script setup lang="ts">
 import type { FightPost } from "~/composables/useBuscapelea";
 
-const props = defineProps<{ highlight?: number | null; openNew?: boolean }>();
-const emit = defineEmits<{ (e: "dm", id: string): void }>();
+const props = defineProps<{ highlight?: number | null }>();
+const emit = defineEmits<{ (e: "dm", id: string): void; (e: "players"): void }>();
 const bp = useBuscapelea();
+const play = usePlayLink();
 const me = computed(() => bp.account.player.value?.id);
 
-const now = ref(Math.floor(Date.now() / 1000));
+const now = ref(Date.now() / 1000);
 let tick: ReturnType<typeof setInterval> | null = null;
-onMounted(() => (tick = setInterval(() => (now.value = Math.floor(Date.now() / 1000)), 15000)));
+onMounted(() => (tick = setInterval(() => (now.value = Date.now() / 1000), 15000)));
 onBeforeUnmount(() => tick && clearInterval(tick));
 
 const posts = computed(() => bp.board.value.posts);
 const pacts = computed(() => bp.board.value.pacts);
+const duelsIn = computed(() => (bp.board.value.duels || []).filter((d) => d.target_id === me.value));
+const duelsOut = computed(() => (bp.board.value.duels || []).filter((d) => d.user_id === me.value));
 const myPost = computed(() => posts.value.find((p) => p.user_id === me.value));
 const others = computed(() => posts.value.filter((p) => p.user_id !== me.value));
+
+// Filtro por formato: sólo los que tienen búsquedas
+const only = ref("");
+const inUse = computed(() => bp.board.value.formats.map((f) => ({ ...f, n: others.value.filter((p) => p.format === f.id).length })).filter((f) => f.n));
+const shown = computed(() => (inUse.value.some((f) => f.id === only.value) ? others.value.filter((p) => p.format === only.value) : others.value));
+
+const online = computed(() => bp.people.value.filter((u) => u.user_id !== me.value).slice(0, 20));
 
 const busy = ref<number | null>(null);
 async function act(id: number, fn: () => Promise<unknown>, ok?: string) {
@@ -30,88 +40,42 @@ async function act(id: number, fn: () => Promise<unknown>, ok?: string) {
     busy.value = null;
   }
 }
-const accept = (p: FightPost) => act(p.id, () => bp.acceptPost(p.id), `¡Pelea pactada con ${p.username}! Abre el juego para jugarla.`);
-const cancel = (p: FightPost) => act(p.id, () => bp.cancelPost(p.id), "Búsqueda cancelada");
+const accept = (p: FightPost) => act(p.id, async () => bp.celebrate((await bp.acceptPost(p.id)).post));
+const reject = (p: FightPost) => act(p.id, () => bp.rejectPost(p.id), "Reto rechazado");
+const cancel = (p: FightPost) => act(p.id, () => bp.cancelPost(p.id), p.target_id ? "Reto cancelado" : "Búsqueda cancelada");
 const cancelPact = (p: FightPost) => act(p.id, () => bp.cancelPact(p.id), "Pelea cancelada");
+const asking = ref<number | null>(null); // confirmar antes de cancelar un pacto
 
-// ── Formato de horas ───────────────────────────────────────
-const hhmm = (u: number) => new Date(u * 1000).toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
-function whenText(p: FightPost) {
-  if (!p.play_at) return "AHORA";
-  const mins = Math.round((p.play_at - now.value) / 60);
-  if (mins <= 0) return "YA";
-  const day = new Date(p.play_at * 1000).getDate() !== new Date().getDate() ? "mañana " : "";
-  return mins < 60 ? `en ${mins} min` : `${day}${hhmm(p.play_at)}`;
-}
-function ago(p: FightPost) {
-  const m = Math.max(0, Math.round((now.value - p.created_at) / 60));
-  return m < 1 ? "recién" : m < 60 ? `hace ${m} min` : `hace ${Math.floor(m / 60)} h`;
-}
-// «Jugar»: en Android abre el juego instalado a través del APK de Buscapelea
-// (LaunchGameActivity, buscapelea://jugar). Sin ese APK, Chrome usa la versión web.
-const isAndroid = ref(false);
-onMounted(() => (isAndroid.value = /Android/i.test(navigator.userAgent)));
-const WEB_GAME = "https://www.neotcg.cl/play";
-const playHref = computed(() =>
-  isAndroid.value
-    ? `intent://jugar#Intent;scheme=buscapelea;package=cl.neotcg.buscapelea;S.browser_fallback_url=${encodeURIComponent(WEB_GAME)};end`
-    : "/play",
-);
+const QUICK = ["¡Ya estoy en el juego!", "Llego en 5 minutos", "¿La dejamos para más tarde?"];
+const quick = (p: FightPost, t: string) => act(p.id, () => bp.dmSend(rivalOf(p, me.value).id, t), `Enviado a ${rivalOf(p, me.value).name}`);
 
-const rivalOf = (p: FightPost) =>
-  p.user_id === me.value
-    ? { id: p.accepted_by!, name: p.accepted_name!, avatar: p.accepted_avatar, inGame: p.rival_in_game }
-    : { id: p.user_id, name: p.username, avatar: p.avatar_id, inGame: p.author_in_game };
-
-// ── Nueva búsqueda ─────────────────────────────────────────
-const sheet = ref(false);
-const fFormat = ref("base_neo");
-const fWhen = ref<"now" | "at">("now");
-const fTime = ref("");
-const fNote = ref("");
-const sending = ref(false);
-
-function openSheet() {
+async function share(p: FightPost) {
+  const url = `https://www.neotcg.cl/buscapelea?post=${p.id}`;
+  const text = `Busco pelea en NEOTCG: ${p.format_name}, ${whenText(p).toLowerCase()}. ¿Quién se atreve?`;
   try {
-    fFormat.value = localStorage.getItem("bp_format") || "base_neo";
+    if (navigator.share) await navigator.share({ title: "Buscapelea", text, url });
+    else {
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      bp.notify("Enlace copiado");
+    }
   } catch {}
-  const d = new Date(Date.now() + 60 * 60 * 1000);
-  fTime.value = `${String(d.getHours()).padStart(2, "0")}:00`;
-  sheet.value = true;
 }
-watch(() => props.openNew, (v) => v && openSheet(), { immediate: true });
 
-// Próxima vez que el reloj marque esa hora (hoy o mañana)
-function nextAt(t: string) {
-  const [h, m] = t.split(":").map(Number);
-  const d = new Date();
-  d.setHours(h, m, 0, 0);
-  if (d.getTime() < Date.now() - 60000) d.setDate(d.getDate() + 1);
-  return Math.floor(d.getTime() / 1000);
-}
-async function publish() {
-  sending.value = true;
-  try {
-    const at = fWhen.value === "at" && fTime.value ? nextAt(fTime.value) : null;
-    await bp.createPost(fFormat.value, at, fNote.value);
-    try {
-      localStorage.setItem("bp_format", fFormat.value);
-    } catch {}
-    fNote.value = "";
-    sheet.value = false;
-    bp.notify("¡Publicado! Te avisamos cuando alguien acepte.");
-    await bp.loadBoard();
-  } catch (e: any) {
-    bp.notify(e.message, true);
-  } finally {
-    sending.value = false;
-  }
-}
+// ── Peleas jugadas ─────────────────────────────────────────
+const past = ref<FightPost[]>([]);
+const loadPast = () => bp.history().then((r) => (past.value = r)).catch(() => {});
+onMounted(loadPast);
+watch(() => pacts.value.length, loadPast);
+const outcome = (p: FightPost) => (!p.winner_id ? null : p.winner_id === me.value);
+const rematch = (p: FightPost) => {
+  const v = rivalOf(p, me.value);
+  bp.newFight.value = { target: { id: v.id, username: v.name, avatar_id: v.avatar }, format: p.format };
+};
 
 // Llegó desde una notificación: se resalta la búsqueda
 const flash = ref<number | null>(null);
 watch(
-  () => [props.highlight, posts.value.length] as const,
+  () => [props.highlight, posts.value.length, bp.board.value.duels?.length] as const,
   async ([id]) => {
     if (!id) return;
     flash.value = id;
@@ -124,115 +88,134 @@ watch(
 </script>
 
 <template>
-  <div class="space-y-6 pb-28">
+  <div class="space-y-7 px-4 pb-8 pt-4">
     <!-- Peleas pactadas -->
-    <section v-if="pacts.length" class="space-y-3">
-      <h2 class="bp-h2">Tus peleas pactadas</h2>
-      <article v-for="p in pacts" :key="p.id" class="bp-pact">
-        <div class="flex items-center gap-3">
-          <BpAvatar :id="rivalOf(p).avatar" :size="52" ring="#FFD43B" />
-          <div class="min-w-0 flex-1">
-            <p class="font-display text-[1.35rem] font-extrabold uppercase leading-none tracking-wide">vs {{ rivalOf(p).name }}</p>
-            <p class="mt-1 text-sm text-white/70">{{ p.format_name }} · {{ whenText(p) }}</p>
+    <article v-for="p in pacts" :key="p.id" class="bp-pact">
+      <BpPoster :post="p" />
+      <div class="p-4">
+        <p class="flex items-center gap-2" :class="rivalOf(p, me).inGame ? 'text-[color:var(--bp-green)]' : 'text-white/75'">
+          <span class="bp-dot" :class="rivalOf(p, me).inGame ? 'bg-[color:var(--bp-green)]' : 'bg-white/40'" />
+          {{ rivalOf(p, me).name }} {{ rivalOf(p, me).inGame ? "ya está en el juego" : "aún no abre el juego" }}
+        </p>
+        <a v-bind="play" class="bp-btn bp-btn-yellow mt-3 w-full !py-3.5 !text-xl">Abrir el juego</a>
+        <div class="bp-hscroll mt-3">
+          <button v-for="t in QUICK" :key="t" class="bp-pill flex-none !text-[0.85rem]" :disabled="busy === p.id" @click="quick(p, t)">{{ t }}</button>
+        </div>
+        <div v-if="asking !== p.id" class="mt-3 grid grid-cols-2 gap-2">
+          <button class="bp-btn bp-btn-ghost" @click="emit('dm', rivalOf(p, me).id)">Escribir</button>
+          <button class="bp-btn bp-btn-ghost" @click="asking = p.id">Cancelar pelea</button>
+        </div>
+        <div v-else class="mt-3">
+          <p class="mb-2 text-sm text-white/75">¿Cancelar la pelea? Le avisaremos a {{ rivalOf(p, me).name }}.</p>
+          <div class="grid grid-cols-2 gap-2">
+            <button class="bp-btn bp-btn-ghost" @click="asking = null">No, mantenerla</button>
+            <button class="bp-btn bp-btn-red" :disabled="busy === p.id" @click="asking = null; cancelPact(p)">Sí, cancelar</button>
           </div>
         </div>
-        <p class="mt-3 flex items-center gap-2 text-[0.9rem]" :class="rivalOf(p).inGame ? 'text-[#5BF08A]' : 'text-white/60'">
-          <span class="bp-dot" :class="rivalOf(p).inGame ? 'bg-[#5BF08A]' : 'bg-white/30'" />
-          {{ rivalOf(p).inGame ? `${rivalOf(p).name} está en el juego ahora` : `${rivalOf(p).name} aún no abre el juego` }}
-        </p>
-        <p class="mt-2 text-[0.85rem] leading-snug text-white/60">
-          Abre NEOTCG: te aparece «¡Pelea pactada!» y lo desafías con un toque.
-        </p>
-        <div class="mt-4 flex gap-2">
-          <a :href="playHref" :target="isAndroid ? undefined : '_blank'" rel="noopener" class="bp-btn bp-btn-yellow flex-1 whitespace-nowrap"><BpIcon name="gamepad" :size="18" /> Jugar</a>
-          <button class="bp-btn bp-btn-ghost" @click="emit('dm', rivalOf(p).id)"><BpIcon name="mail" :size="18" /></button>
-          <button class="bp-btn bp-btn-ghost" :disabled="busy === p.id" @click="cancelPact(p)">Cancelar</button>
-        </div>
-      </article>
-    </section>
+      </div>
+    </article>
 
-    <!-- Mi búsqueda / publicar -->
-    <section>
-      <article v-if="myPost" :id="`post-${myPost.id}`" class="bp-mine">
-        <div class="flex items-center justify-between gap-3">
-          <div>
-            <p class="bp-kicker">Tu búsqueda</p>
-            <p class="font-display text-2xl font-extrabold uppercase leading-none">{{ myPost.format_name }} · {{ whenText(myPost) }}</p>
-            <p v-if="myPost.note" class="mt-1 text-sm text-white/70">“{{ myPost.note }}”</p>
-          </div>
-          <span class="bp-radar" aria-hidden="true" />
+    <!-- Me retaron -->
+    <article v-for="p in duelsIn" :id="`post-${p.id}`" :key="p.id" class="bp-duel" :class="{ 'bp-flash': flash === p.id }">
+      <div class="flex items-center gap-3">
+        <button :aria-label="`Ver a ${p.username}`" @click="bp.playerOpen.value = p.user_id"><BpAvatar :id="p.avatar_id" :size="60" ring="#fff" /></button>
+        <div class="min-w-0 flex-1">
+          <h2 class="bp-title !text-[1.6rem]">{{ p.username }} te reta</h2>
+          <p class="text-white/90">{{ p.format_name }}, {{ whenText(p, now).toLowerCase() }}</p>
         </div>
-        <p class="mt-3 text-sm text-white/70">Esperando rival… Te llega una notificación cuando alguien acepte.</p>
-        <button class="bp-btn bp-btn-ghost mt-4 w-full" :disabled="busy === myPost.id" @click="cancel(myPost)">Cancelar búsqueda</button>
-      </article>
-      <button v-else class="bp-cta" @click="openSheet">
-        <span class="bp-cta-icon"><BpIcon name="swords" :size="30" /></span>
-        <span class="text-left">
-          <span class="block font-display text-[1.9rem] font-black uppercase italic leading-none tracking-wide">Busco pelea</span>
-          <span class="mt-1 block text-[0.9rem] font-medium text-white/80">Avisa a todos que quieres jugar</span>
-        </span>
-      </button>
+      </div>
+      <p v-if="p.note" class="mt-2 break-words">«{{ p.note }}»</p>
+      <div class="mt-3 grid grid-cols-[1fr_2fr] gap-2">
+        <button class="bp-btn bp-btn-ghost" :disabled="busy === p.id" @click="reject(p)">Ahora no</button>
+        <button class="bp-btn bp-btn-yellow" :disabled="busy === p.id" @click="accept(p)">Aceptar reto</button>
+      </div>
+    </article>
+
+    <!-- Mi búsqueda o publicar -->
+    <article v-if="myPost" :id="`post-${myPost.id}`" class="bp-mine">
+      <div class="flex items-center gap-4">
+        <span class="bp-radar" aria-hidden="true" />
+        <div class="min-w-0 flex-1">
+          <h2 class="bp-title !text-[1.6rem]">Buscando rival</h2>
+          <p class="text-white/80">{{ myPost.format_name }}, {{ whenText(myPost, now).toLowerCase() }}</p>
+        </div>
+      </div>
+      <p v-if="myPost.note" class="mt-3 break-words">«{{ myPost.note }}»</p>
+      <p class="mt-3 text-sm text-white/70">Puedes cerrar la app: te llega un aviso cuando alguien acepte.</p>
+      <div class="mt-3 grid grid-cols-2 gap-2">
+        <button class="bp-btn bp-btn-ghost" @click="share(myPost)">Compartir</button>
+        <button class="bp-btn bp-btn-ghost" :disabled="busy === myPost.id" @click="cancel(myPost)">Cancelar</button>
+      </div>
+    </article>
+    <button v-else class="bp-cta" @click="bp.newFight.value = {}">
+      <span><b>Busco pelea</b><small>Publícalo y avisamos a los demás</small></span>
+      <img src="/buscapelea/icons/emblem-256.png" alt="" width="84" height="84" />
+    </button>
+
+    <!-- Retos que envié -->
+    <ul v-if="duelsOut.length" class="bp-rows">
+      <li v-for="p in duelsOut" :key="p.id">
+        <button class="who" @click="bp.playerOpen.value = p.target_id!">
+          <BpAvatar :id="p.target_avatar" :size="44" />
+          <span class="min-w-0"><strong>Retaste a {{ p.target_name }}</strong><small>Esperando respuesta</small></span>
+        </button>
+        <button class="bp-btn bp-btn-ghost" :disabled="busy === p.id" @click="cancel(p)">Cancelar</button>
+      </li>
+    </ul>
+
+    <!-- Conectados -->
+    <section v-if="online.length">
+      <div class="mb-3 flex items-baseline justify-between">
+        <h2 class="bp-h2">Reta a alguien</h2>
+        <button class="text-sm text-[color:var(--bp-yellow)] underline underline-offset-4" @click="emit('players')">Ver a todos</button>
+      </div>
+      <div class="bp-hscroll">
+        <button v-for="u in online" :key="u.user_id" class="bp-face" @click="bp.playerOpen.value = u.user_id">
+          <BpAvatar :id="u.avatar_id" :size="58" :ring="u.via === 'bp' ? 'rgba(255,255,255,.25)' : 'var(--bp-green)'" />
+          <span>{{ u.username }}</span>
+        </button>
+      </div>
     </section>
 
     <!-- Búsquedas abiertas -->
-    <section class="space-y-3">
-      <div class="flex items-baseline justify-between">
-        <h2 class="bp-h2">Buscan pelea</h2>
-        <span class="font-mono text-xs text-white/50">{{ others.length }} abiertas</span>
+    <section>
+      <h2 class="bp-h2 mb-3">Buscan pelea</h2>
+      <div v-if="inUse.length > 1" class="bp-hscroll mb-3">
+        <button class="bp-pill flex-none" :class="{ on: shown.length === others.length }" @click="only = ''">Todos</button>
+        <button v-for="f in inUse" :key="f.id" class="bp-pill flex-none" :class="{ on: only === f.id }" @click="only = f.id">{{ f.name }} ({{ f.n }})</button>
       </div>
-      <p v-if="!others.length" class="bp-empty">
-        Nadie está buscando ahora mismo.<br />Publica la tuya y le llega un aviso a todos.
-      </p>
-      <TransitionGroup name="bp-list" tag="div" class="space-y-3">
-        <article v-for="p in others" :id="`post-${p.id}`" :key="p.id" class="bp-post" :class="{ 'bp-flash': flash === p.id }">
-          <BpAvatar :id="p.avatar_id" :size="48" />
-          <div class="min-w-0 flex-1">
-            <div class="flex items-center gap-2">
-              <p class="truncate font-display text-[1.2rem] font-extrabold leading-none">{{ p.username }}</p>
-              <span v-if="p.author_in_game" class="bp-chip-live">EN JUEGO</span>
-            </div>
-            <p class="mt-1 text-[0.85rem] text-white/70">
-              <span class="font-semibold text-white">{{ p.format_name }}</span> ·
-              <span :class="p.play_at ? '' : 'font-bold text-[#FFD43B]'">{{ whenText(p) }}</span>
-              · {{ ago(p) }}
-            </p>
-            <p v-if="p.note" class="mt-1 break-words text-[0.9rem] text-white/80">“{{ p.note }}”</p>
-          </div>
-          <button class="bp-btn bp-btn-green self-center" :disabled="busy === p.id" @click="accept(p)">
-            {{ busy === p.id ? "…" : "Aceptar" }}
+      <p v-if="!others.length" class="bp-empty">Nadie está buscando ahora. Publica la tuya o reta a alguien conectado.</p>
+      <TransitionGroup name="bp-list" tag="div" class="space-y-2.5">
+        <article v-for="p in shown" :id="`post-${p.id}`" :key="p.id" class="bp-post" :class="{ 'bp-flash': flash === p.id }">
+          <button :aria-label="`Ver a ${p.username}`" @click="bp.playerOpen.value = p.user_id">
+            <BpAvatar :id="p.avatar_id" :size="54" :ring="p.author_in_game ? 'var(--bp-green)' : ''" />
           </button>
+          <div class="min-w-0 flex-1">
+            <p class="truncate font-display text-[1.3rem] font-extrabold leading-tight">{{ p.username }}</p>
+            <p class="text-[0.92rem] text-white/80">{{ p.format_name }}</p>
+            <p class="text-[0.92rem]" :class="p.play_at ? 'text-white/80' : 'font-semibold text-[color:var(--bp-yellow)]'">{{ whenText(p, now) }}</p>
+          </div>
+          <button class="bp-btn bp-btn-green self-center" :disabled="busy === p.id" @click="accept(p)">{{ busy === p.id ? "…" : "Aceptar" }}</button>
+          <p v-if="p.note" class="w-full break-words text-[0.95rem] text-white/85">«{{ p.note }}»</p>
         </article>
       </TransitionGroup>
     </section>
 
-    <!-- Hoja: nueva búsqueda -->
-    <Transition name="bp-sheet">
-      <div v-if="sheet" class="fixed inset-0 z-50 flex items-end bg-black/60" @click.self="sheet = false">
-        <form class="bp-sheet" @submit.prevent="publish">
-          <div class="mb-4 flex items-center justify-between">
-            <h3 class="font-display text-[1.7rem] font-black uppercase italic">Busco pelea</h3>
-            <button type="button" class="p-2 text-white/70" aria-label="Cerrar" @click="sheet = false"><BpIcon name="x" /></button>
-          </div>
-          <p class="bp-label">Formato</p>
-          <div class="flex flex-wrap gap-2">
-            <button v-for="f in bp.board.value.formats" :key="f.id" type="button" class="bp-pill" :class="{ on: fFormat === f.id }" @click="fFormat = f.id">
-              {{ f.name }}
-            </button>
-          </div>
-          <p class="bp-label mt-5">¿Cuándo?</p>
-          <div class="grid grid-cols-2 gap-2">
-            <button type="button" class="bp-pill py-3" :class="{ on: fWhen === 'now' }" @click="fWhen = 'now'">Ahora</button>
-            <button type="button" class="bp-pill py-3" :class="{ on: fWhen === 'at' }" @click="fWhen = 'at'">A una hora</button>
-          </div>
-          <input v-if="fWhen === 'at'" v-model="fTime" type="time" class="bp-input mt-2" required />
-          <p class="bp-label mt-5">Nota <span class="normal-case tracking-normal text-white/40">(opcional)</span></p>
-          <input v-model="fNote" maxlength="120" class="bp-input" placeholder="Ej: mazo de agua, bo3, tranqui…" />
-          <button class="bp-btn bp-btn-yellow mt-6 w-full py-4 text-lg" :disabled="sending">
-            <BpIcon name="swords" :size="20" /> {{ sending ? "Publicando…" : "Publicar y avisar" }}
+    <!-- Peleas jugadas -->
+    <section v-if="past.length">
+      <h2 class="bp-h2 mb-3">Tus últimas peleas</h2>
+      <ul class="bp-rows">
+        <li v-for="p in past" :key="p.id">
+          <button class="who" @click="bp.playerOpen.value = rivalOf(p, me).id">
+            <BpAvatar :id="rivalOf(p, me).avatar" :size="44" />
+            <span class="min-w-0">
+              <strong>{{ outcome(p) === null ? "Contra" : outcome(p) ? "Le ganaste a" : "Perdiste con" }} {{ rivalOf(p, me).name }}</strong>
+              <small>{{ p.format_name }}, {{ agoText(p.played_at!, now) }}</small>
+            </span>
           </button>
-          <p class="mt-3 text-center text-xs text-white/50">Partida casual privada. La búsqueda dura 30 min (o hasta 30 min después de la hora).</p>
-        </form>
-      </div>
-    </Transition>
+          <button class="bp-btn bp-btn-ghost" @click="rematch(p)">Revancha</button>
+        </li>
+      </ul>
+    </section>
   </div>
 </template>

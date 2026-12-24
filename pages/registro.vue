@@ -114,6 +114,7 @@ function resend() {
         ¿Ya tienes cuenta? <NuxtLink to="/entrar" class="auth-link">Entrar</NuxtLink>
       </p>
 
+      <GoogleSignIn class="mt-8" text="signup_with" @done="step = 'done'" />
       <form class="mt-8 space-y-5" @submit.prevent="submitForm">
         <div>
           <label for="reg-user" class="auth-label">Nombre de entrenador</label>
@@ -151,7 +152,7 @@ function resend() {
           {{ loading ? "Enviando código…" : "Crear cuenta" }}
         </button>
         <p class="text-xs text-white/45 text-center">
-          Al crear la cuenta aceptas los <NuxtLink to="/terminos" class="underline underline-offset-2 hover:text-white">términos de uso</NuxtLink>.
+          Al crear la cuenta aceptas los <NuxtLink to="/terminos" class="underline underline-offset-2 hover:text-white">términos de uso</NuxtLink> y la <NuxtLink to="/privacidad" class="underline underline-offset-2 hover:text-white">política de privacidad</NuxtLink>.
         </p>
       </form>
     </template>

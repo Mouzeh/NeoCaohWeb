@@ -18,6 +18,7 @@ const STATIC_PAGES: { path: string; priority: string; changefreq: string }[] = [
   { path: "/donar", priority: "0.4", changefreq: "monthly" },
   { path: "/contacto", priority: "0.4", changefreq: "monthly" },
   { path: "/terminos", priority: "0.2", changefreq: "yearly" },
+  { path: "/privacidad", priority: "0.2", changefreq: "yearly" },
   { path: "/cookies", priority: "0.2", changefreq: "yearly" },
 ];
 

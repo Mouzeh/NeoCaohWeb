@@ -64,8 +64,8 @@ const resend = () =>
   <div class="bp-app">
     <main class="bp-main flex flex-col items-center justify-center px-6 py-10">
       <img src="/buscapelea/icons/icon-512.png" alt="Buscapelea" width="132" height="132" class="bp-logo-hero" />
-      <h1 class="mt-5 font-display text-[2.6rem] font-black uppercase italic leading-none tracking-wide">Buscapelea</h1>
-      <p class="mt-2 max-w-xs text-center text-[0.95rem] text-white/70">
+      <h1 class="mt-5 text-center font-display text-[2.8rem] font-black italic leading-none">Buscapelea</h1>
+      <p class="mt-2 text-center text-[0.95rem] text-white/70">
         Organiza tus peleas de NEOTCG sin abrir el juego. Te avisamos al celular cuando alguien quiera jugar.
       </p>
 
@@ -74,6 +74,8 @@ const resend = () =>
           <button class="bp-seg" :class="{ on: mode === 'login' }" @click="mode = 'login'; error = ''">Entrar</button>
           <button class="bp-seg" :class="{ on: mode === 'register' }" @click="mode = 'register'; error = ''">Crear cuenta</button>
         </div>
+
+        <GoogleSignIn v-if="mode !== 'code'" class="mb-5" :text="mode === 'login' ? 'signin_with' : 'signup_with'" @done="back" />
 
         <form v-if="mode === 'login'" class="space-y-3" @submit.prevent="login">
           <input v-model="username" class="bp-input" autocomplete="username" placeholder="Usuario" required />

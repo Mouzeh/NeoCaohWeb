@@ -19,7 +19,9 @@ export type Player = {
   medals?: unknown[];
 };
 
+export type Deletion = { pending: boolean; delete_at: string | null; grace_days: number; google: boolean };
 type AuthResponse = { token: string; player: Player };
+type GoogleResponse = AuthResponse | { needs_username: true; signup_token: string; email: string };
 
 const TOKEN_KEY = "neotcg_token";
 const PLAYER_KEY = "neotcg_player";
@@ -126,6 +128,25 @@ export function useAccount() {
       return post("/resend-code", { email: email.trim() });
     },
 
+    // ── Google: sin contraseña ni correo de activación ──
+    googleConfig() {
+      return $fetch<{ enabled: boolean; client_id: string | null }>(`${api}/api/auth/google/config`);
+    },
+    /** Entra; si la cuenta no existe todavía devuelve el permiso para elegir nombre. */
+    async google(credential: string) {
+      const res = await post<GoogleResponse>("/google", { credential });
+      if ("needs_username" in res) return res;
+      signIn(res);
+      return null;
+    },
+    async googleSignup(signup_token: string, username: string, referral_code = "") {
+      signIn(await post<AuthResponse>("/google/signup", { signup_token, username: username.trim(), referral_code: referral_code.trim() }));
+    },
+    /** Deja entrar al juego que está mostrando ese código. */
+    googleGameConfirm(code: string) {
+      return post("/google/game/confirm", { code }, readToken());
+    },
+
     forgotPassword(email: string) {
       return post("/forgot-password", { email: email.trim() });
     },
@@ -134,6 +155,17 @@ export function useAccount() {
     },
     changePassword(currentPassword: string, newPassword: string) {
       return post("/change-password", { currentPassword, newPassword }, readToken());
+    },
+
+    // ── Eliminar la cuenta (7 días para arrepentirse) ──
+    deletion(path = "", body?: object) {
+      return $fetch<Deletion>(`${api}/api/account/delete${path}`, {
+        method: body ? "POST" : "GET",
+        body,
+        headers: { Authorization: `Bearer ${readToken()}` },
+      }).catch((e) => {
+        throw new Error(errorMessage(e));
+      });
     },
 
     /** Token de la sesión (para las APIs que piden cuenta, p. ej. mazos). */

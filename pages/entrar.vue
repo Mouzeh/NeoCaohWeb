@@ -87,6 +87,7 @@ function submitReset() {
       <p class="auth-lead">
         ¿Primera vez? <NuxtLink to="/registro" class="auth-link">Crea una cuenta gratis</NuxtLink>
       </p>
+      <GoogleSignIn class="mt-8" text="signin_with" />
       <form class="mt-8 space-y-5" @submit.prevent="submitLogin">
         <div>
           <label for="login-user" class="auth-label">Nombre de entrenador</label>

@@ -13,7 +13,8 @@
     "preview": "nuxt preview",
     "start": "node .output/server/index.mjs",
     "subir-juego": "bash scripts/subir-juego.sh",
-    "subir-cartas": "node scripts/subir-cartas.mjs"
+    "subir-cartas": "node scripts/subir-cartas.mjs",
+    "cartas-jugador": "python3 scripts/cartas-jugador.py"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1045.0",

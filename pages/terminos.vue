@@ -79,7 +79,7 @@ const content = computed(() => ({
           "Estadísticas de partidas para rankings",
           "Datos técnicos para mejorar la experiencia"
         ],
-        note: "No vendemos ni compartimos datos personales con terceros."
+        note: "No vendemos datos personales. El detalle está en nuestra política de privacidad: www.neotcg.cl/privacidad"
       },
       modifications: {
         title: "7. Modificaciones y Terminación",
@@ -179,7 +179,7 @@ const content = computed(() => ({
           "Match statistics for rankings",
           "Technical data to improve experience"
         ],
-        note: "We do not sell or share personal data with third parties."
+        note: "We do not sell personal data. Details are in our privacy policy (in Spanish): www.neotcg.cl/privacidad"
       },
       modifications: {
         title: "7. Modifications and Termination",

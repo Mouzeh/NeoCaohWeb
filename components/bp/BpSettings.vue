@@ -34,8 +34,10 @@ async function togglePush() {
 }
 
 const KINDS: { key: keyof Prefs; label: string; hint: string }[] = [
-  { key: "new_posts", label: "Alguien busca pelea", hint: "Cada vez que se publica una búsqueda" },
-  { key: "accepted", label: "Aceptaron mi pelea", hint: "Y cuando tu rival entra al juego" },
+  { key: "new_posts", label: "Alguien busca pelea", hint: "Cada búsqueda nueva. A quienes sigues, siempre" },
+  { key: "challenge", label: "Me retaron", hint: "Un jugador te reta directamente a ti" },
+  { key: "accepted", label: "Respuestas a mis peleas", hint: "Cuando aceptan, rechazan o tu rival entra al juego" },
+  { key: "reminder", label: "Recordatorio de pelea", hint: "10 minutos antes de una pelea con hora" },
   { key: "dm", label: "Mensajes privados", hint: "Si no estás dentro del juego" },
   { key: "mention", label: "Menciones en el chat", hint: "Cuando alguien escribe @tunombre" },
   { key: "tourney", label: "Torneos", hint: "Ronda armada, rival que te espera, chat de mesa" },
@@ -47,6 +49,10 @@ async function save(p: Partial<Prefs>) {
     bp.notify(e.message, true);
   }
 }
+const tz = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
+const quiet = (from: number | null, to: number | null) => save({ quiet_from: from, quiet_to: to, tz: tz() } as Partial<Prefs>);
+const HOURS = Array.from({ length: 24 }, (_, h) => h);
+const hour = (e: Event) => Number((e.target as HTMLSelectElement).value);
 function toggleFormat(id: string) {
   if (!prefs.value) return;
   const all = bp.board.value.formats.map((f) => f.id);
@@ -61,7 +67,7 @@ const formatOn = (id: string) => !prefs.value?.formats.length || prefs.value.for
   <div class="space-y-6 px-4 pb-28 pt-4">
     <!-- Cuenta -->
     <section class="bp-card flex items-center gap-3">
-      <BpAvatar :id="bp.account.player.value?.avatar_id" :size="56" ring="#7A3BFF" />
+      <button aria-label="Ver mi ficha" @click="bp.playerOpen.value = bp.account.player.value?.id || null"><BpAvatar :id="bp.account.player.value?.avatar_id" :size="56" ring="var(--bp-blue)" /></button>
       <div class="min-w-0 flex-1">
         <p class="truncate font-display text-2xl font-extrabold leading-none">{{ bp.account.player.value?.username }}</p>
         <p class="mt-1 text-sm text-white/60">La misma cuenta del juego</p>
@@ -74,7 +80,7 @@ const formatOn = (id: string) => !prefs.value?.formats.length || prefs.value.for
       <div class="flex items-center gap-3">
         <span class="bp-cta-icon !h-11 !w-11"><BpIcon name="bell" /></span>
         <div class="flex-1">
-          <p class="font-display text-xl font-bold uppercase">Notificaciones</p>
+          <p class="font-display text-xl font-extrabold">Notificaciones</p>
           <p class="text-sm text-white/60">
             <template v-if="push === 'on'">Activas en este aparato</template>
             <template v-else-if="push === 'denied'">Bloqueadas: actívalas en los ajustes del navegador</template>
@@ -110,9 +116,28 @@ const formatOn = (id: string) => !prefs.value?.formats.length || prefs.value.for
       </div>
     </section>
 
+    <!-- Horas de silencio -->
+    <section v-if="prefs && 'challenge' in prefs" class="bp-card">
+      <label class="flex items-center gap-3">
+        <span class="flex-1">
+          <span class="block font-display text-xl font-extrabold">Horas de silencio</span>
+          <span class="block text-sm text-white/65">Sólo te avisamos de tus peleas pactadas y torneos</span>
+        </span>
+        <input type="checkbox" class="bp-switch" :checked="prefs.quiet_from !== null" @change="($event.target as HTMLInputElement).checked ? quiet(23, 8) : quiet(null, null)" />
+      </label>
+      <div v-if="prefs.quiet_from !== null" class="mt-3 grid grid-cols-2 gap-3">
+        <label><span class="bp-label">Desde</span>
+          <select class="bp-input" :value="prefs.quiet_from" @change="quiet(hour($event), prefs!.quiet_to)"><option v-for="h in HOURS" :key="h" :value="h" :disabled="h === prefs.quiet_to">{{ h }}:00</option></select>
+        </label>
+        <label><span class="bp-label">Hasta</span>
+          <select class="bp-input" :value="prefs.quiet_to" @change="quiet(prefs!.quiet_from, hour($event))"><option v-for="h in HOURS" :key="h" :value="h" :disabled="h === prefs.quiet_from">{{ h }}:00</option></select>
+        </label>
+      </div>
+    </section>
+
     <!-- Instalar -->
     <section v-if="!bp.isStandalone()" class="bp-card">
-      <p class="font-display text-xl font-bold uppercase">Instalar la app</p>
+      <p class="font-display text-xl font-extrabold">Instalar la app</p>
       <template v-if="props.canInstall">
         <p class="mt-1 text-sm text-white/60">Queda en tu pantalla de inicio como una app más.</p>
         <button class="bp-btn bp-btn-yellow mt-4 w-full" @click="emit('install')"><BpIcon name="download" :size="18" /> Instalar Buscapelea</button>

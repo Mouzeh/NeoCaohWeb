@@ -36,6 +36,7 @@ const cols = [
       { label: 'Donar',     to: '/donar' },
       { label: 'Contacto',  to: '/contacto' },
       { label: 'Términos',  to: '/terminos' },
+      { label: 'Privacidad', to: '/privacidad' },
       { label: 'Cookies',   to: '/cookies' },
     ],
   },

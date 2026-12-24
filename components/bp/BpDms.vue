@@ -68,7 +68,14 @@ onMounted(() => {
   });
 });
 onBeforeUnmount(() => off?.());
-watch(() => props.openId, (id) => id && other.value?.id !== id && open(id), { immediate: true });
+watch(
+  () => props.openId,
+  (id) => {
+    if (id && other.value?.id !== id) open(id);
+    else if (!id && other.value) back();
+  },
+  { immediate: true },
+);
 
 const time = (s: string) => {
   const d = parseDate(s);
@@ -84,8 +91,11 @@ const time = (s: string) => {
   <div v-if="other" class="flex min-h-0 flex-1 flex-col">
     <div class="flex items-center gap-3 border-b border-white/10 px-3 py-2">
       <button class="bp-icon-btn" aria-label="Volver" @click="back"><BpIcon name="back" /></button>
-      <BpAvatar :id="other.avatar_id" :size="36" />
-      <p class="font-display text-xl font-bold">{{ other.username }}</p>
+      <button class="flex min-w-0 flex-1 items-center gap-3 text-left" @click="bp.playerOpen.value = other.id">
+        <BpAvatar :id="other.avatar_id" :size="40" />
+        <span class="truncate font-display text-[1.35rem] font-extrabold">{{ other.username }}</span>
+      </button>
+      <button class="bp-btn bp-btn-red" @click="bp.newFight.value = { target: other }">Retar</button>
     </div>
     <div ref="list" class="bp-scroll flex-1 space-y-2 overflow-y-auto px-3 py-3">
       <p v-if="!msgs.length" class="bp-empty mt-8">Escríbele para coordinar la pelea.</p>
@@ -107,7 +117,7 @@ const time = (s: string) => {
     <h2 class="bp-h2 mb-3">Mensajes</h2>
     <p v-if="loading" class="bp-empty">Cargando…</p>
     <p v-else-if="!convos.length" class="bp-empty">
-      Sin mensajes todavía.<br />Toca el avatar de alguien en el chat para escribirle.
+      Sin mensajes todavía. Toca el avatar de cualquier jugador y elige «Escribir».
     </p>
     <button v-for="c in convos" :key="c.id" class="bp-convo" @click="open(c.id)">
       <BpAvatar :id="c.avatar_id" :size="46" />

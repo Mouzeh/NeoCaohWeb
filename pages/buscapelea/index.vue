@@ -4,14 +4,13 @@ import "~/assets/css/buscapelea.css";
 definePageMeta({ layout: false });
 useBpHead("Buscapelea — NEOTCG");
 
-type Tab = "peleas" | "chat" | "dm" | "ajustes";
+type Tab = "peleas" | "jugadores" | "chat" | "dm" | "ajustes";
 const bp = useBuscapelea();
 const route = useRoute();
 const router = useRouter();
 
 const tab = ref<Tab>("peleas");
 const highlight = ref<number | null>(null);
-const openNew = ref(false);
 const dmOpen = ref<string | null>(null);
 const ready = ref(false);
 
@@ -29,7 +28,7 @@ function applyQuery(q: Record<string, any>) {
   if (q.tab === "chat") tab.value = "chat";
   if (q.nueva) {
     tab.value = "peleas";
-    openNew.value = true;
+    bp.newFight.value = {};
   }
   if (Object.keys(q).some((k) => k !== "source")) router.replace({ query: {} });
 }
@@ -111,8 +110,8 @@ function goDm(id: string) {
   dmOpen.value = id;
   tab.value = "dm";
 }
+useBackClose(() => tab.value === "dm" && !!dmOpen.value, () => (dmOpen.value = null));
 watch(tab, (t) => {
-  if (t !== "peleas") openNew.value = false;
   if (t !== "dm") dmOpen.value = null;
 });
 
@@ -135,23 +134,29 @@ watch(bp.toast, (t) => {
 
 const TABS: { id: Tab; label: string; icon: string }[] = [
   { id: "peleas", label: "Peleas", icon: "swords" },
+  { id: "jugadores", label: "Jugadores", icon: "users" },
   { id: "chat", label: "Chat", icon: "chat" },
   { id: "dm", label: "Mensajes", icon: "mail" },
-  { id: "ajustes", label: "Ajustes", icon: "gear" },
 ];
 const badge = (t: Tab) =>
-  t === "chat" ? bp.unreadChat.value : t === "dm" ? bp.unreadDm.value : t === "peleas" ? bp.board.value.pacts.length : 0;
+  t === "chat" ? bp.unreadChat.value : t === "dm" ? bp.unreadDm.value : t === "peleas" ? bp.board.value.pacts.length + (bp.board.value.duels || []).filter((d) => d.target_id === bp.account.player.value?.id).length : 0;
 </script>
 
 <template>
   <div class="bp-app">
     <header class="bp-header">
       <img src="/buscapelea/icons/logo-96.png" alt="" width="36" height="36" class="h-9 w-9" />
-      <h1 class="font-display text-[1.6rem] font-black uppercase italic leading-none tracking-wide">Buscapelea</h1>
-      <span class="ml-auto flex items-center gap-1.5 rounded-full bg-white/5 px-3 py-1 font-mono text-xs" :title="bp.connected.value ? 'Conectado' : 'Reconectando'">
-        <span class="bp-dot" :class="bp.connected.value ? 'bg-[#5BF08A]' : 'animate-pulse bg-[#FF4F6D]'" />
-        {{ bp.connected.value ? `${bp.online.value} en línea` : "conectando" }}
-      </span>
+      <div>
+        <h1 class="font-display text-[1.75rem] font-black italic leading-[0.9]">Buscapelea</h1>
+        <p class="flex items-center gap-1.5 text-[0.8rem] text-white/75" role="status">
+          <span class="bp-dot" :class="bp.connected.value ? 'bg-[color:var(--bp-green)]' : 'animate-pulse bg-[color:var(--bp-red)]'" />
+          {{ bp.connected.value ? `${bp.online.value} en línea` : "Conectando…" }}
+        </p>
+      </div>
+      <button v-if="ready" class="bp-me ml-auto" :class="{ on: tab === 'ajustes' }" aria-label="Tu cuenta y ajustes" @click="tab = tab === 'ajustes' ? 'peleas' : 'ajustes'">
+        <BpAvatar :id="bp.account.player.value?.avatar_id" :size="40" />
+        <BpIcon name="gear" :size="16" />
+      </button>
     </header>
 
     <div v-if="pushBanner && ready" class="bp-push-banner">
@@ -163,8 +168,9 @@ const badge = (t: Tab) =>
 
     <main class="bp-main" :class="{ 'is-fill': tab === 'chat' || (tab === 'dm' && dmOpen) }">
       <template v-if="ready">
-        <div v-show="tab === 'peleas'" class="px-4 pt-4"><BpBoard :highlight="highlight" :open-new="openNew" @dm="goDm" /></div>
-        <BpChat v-if="tab === 'chat'" @dm="goDm" />
+        <BpBoard v-show="tab === 'peleas'" :highlight="highlight" @dm="goDm" @players="tab = 'jugadores'" />
+        <BpPlayers v-if="tab === 'jugadores'" />
+        <BpChat v-if="tab === 'chat'" />
         <BpDms v-if="tab === 'dm'" :open-id="dmOpen" @open-thread="dmOpen = $event" @close-thread="dmOpen = null" />
         <BpSettings v-if="tab === 'ajustes'" :can-install="!!installEvt" @install="install" @logout="logout" />
       </template>
@@ -172,7 +178,7 @@ const badge = (t: Tab) =>
     </main>
 
     <nav v-if="!(tab === 'dm' && dmOpen)" class="bp-tabs">
-      <button v-for="t in TABS" :key="t.id" :class="{ on: tab === t.id }" @click="tab = t.id">
+      <button v-for="t in TABS" :key="t.id" :class="{ on: tab === t.id }" :aria-current="tab === t.id ? 'page' : undefined" @click="tab = t.id">
         <span class="relative">
           <BpIcon :name="t.icon" :size="24" />
           <span v-if="badge(t.id) && tab !== t.id" class="bp-badge">{{ badge(t.id) > 9 ? "9+" : badge(t.id) }}</span>
@@ -180,6 +186,12 @@ const badge = (t: Tab) =>
         <span>{{ t.label }}</span>
       </button>
     </nav>
+
+    <template v-if="ready">
+      <BpPlayerSheet @dm="goDm" />
+      <BpNewFight />
+      <BpMatched @dm="goDm" />
+    </template>
 
     <Transition name="bp-toast">
       <div v-if="toastShown" class="bp-toast" :class="{ error: toastShown.error }" role="status">{{ toastShown.text }}</div>
