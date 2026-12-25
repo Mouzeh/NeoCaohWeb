@@ -4,6 +4,7 @@ description: "We checked over a thousand cards from Base Set to Neo Destiny for 
 date: "2026-12-24"
 order: 4.6
 topic: top
+keywords: ["strongest Pokémon TCG attacks", "Blaine's Arcanine", "Base Set Charizard", "highest damage Pokémon cards"]
 alt: /blog/top-5-ataques-mas-fuertes-cartas-pokemon-clasicas
 cover:
   tone: "scarlet"

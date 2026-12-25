@@ -4,6 +4,7 @@ description: "Charizard, Dragonair, Gyarados, Pikachu and Ninetales: our ranking
 date: "2026-12-24"
 order: 4.2
 topic: top
+keywords: ["Base Set artwork", "Mitsuhiro Arita", "Base Set Charizard", "most beautiful Pokémon cards"]
 alt: /blog/top-5-ilustraciones-base-set
 cover:
   tone: "scarlet"

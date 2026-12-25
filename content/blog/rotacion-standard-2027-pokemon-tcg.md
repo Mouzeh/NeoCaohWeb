@@ -4,6 +4,7 @@ description: "Todavía no hay anuncio oficial de la rotación 2027 de Pokémon T
 date: "2026-12-24"
 order: 4
 topic: tcg
+keywords: ["rotación Standard 2027", "formato Standard Pokémon TCG", "cartas que rotan Pokémon"]
 alt: /en/blog/pokemon-tcg-standard-rotation-2027
 cover:
   art: ["/frames/blog/computer-search.webp", "/frames/blog/professor-oak.webp"]

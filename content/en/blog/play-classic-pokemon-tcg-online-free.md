@@ -4,6 +4,7 @@ description: "Play Base Set through Neo Destiny for free in your browser or on P
 date: "2026-12-24"
 order: 7
 topic: guias
+keywords: ["play Pokémon TCG online free", "Pokémon TCG simulator", "classic Pokémon TCG online", "free Pokémon card game"]
 alt: /blog/jugar-pokemon-tcg-clasico-online-gratis
 cover:
   tone: "aqua"

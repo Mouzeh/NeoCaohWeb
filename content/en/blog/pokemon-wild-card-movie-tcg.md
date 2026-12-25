@@ -4,6 +4,7 @@ description: "Mikiya, a Mimikyu card and duels across Japan: meet the animated P
 date: "2026-12-24"
 order: 1.2
 topic: juegos
+keywords: ["Pokémon Wild Card", "Pokémon TCG movie", "new Pokémon movie"]
 alt: /blog/pokemon-wild-card-pelicula-tcg
 cover:
   tone: "scarlet"

@@ -4,6 +4,7 @@ description: "Sneasel was the first card banned for power level, and a translati
 date: "2026-12-24"
 order: 11
 topic: guias
+keywords: ["banned Pokémon cards", "Neo Genesis Sneasel", "Neo Genesis Slowking", "Pokémon TCG ban list"]
 alt: /blog/sneasel-y-slowking-cartas-prohibidas
 cover:
   art: ["/frames/blog/slowking.webp", "/frames/blog/sneasel.webp"]

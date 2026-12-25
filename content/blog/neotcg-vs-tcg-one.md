@@ -4,6 +4,7 @@ description: "Comparación honesta entre NEOTCG y TCG ONE: formatos, cartas, idi
 date: "2026-12-24"
 order: 6
 topic: guias
+keywords: ["TCG ONE", "alternativa a TCG ONE", "NEOTCG", "simulador Pokémon TCG"]
 alt: /en/blog/neotcg-vs-tcg-one
 cover:
   art: ["/frames/blog/blastoise.webp", "/frames/blog/charizard.webp"]

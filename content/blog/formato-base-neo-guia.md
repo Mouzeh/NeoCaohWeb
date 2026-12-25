@@ -4,6 +4,7 @@ description: "Qué expansiones entran en Base-Neo, por qué dominan Sneasel y Sl
 date: "2026-12-24"
 order: 8
 topic: guias
+keywords: ["formato Base-Neo", "mazos Base-Neo", "Pokémon TCG retro", "formatos Pokémon clásicos"]
 alt: /en/blog/base-neo-format-guide
 cover:
   tone: "indigo"

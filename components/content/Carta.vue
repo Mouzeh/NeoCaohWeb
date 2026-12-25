@@ -9,7 +9,7 @@ defineProps<{ img: string; name: string; by?: string }>();
 <template>
   <div class="carta not-prose">
     <figure>
-      <img :src="`/frames/blog/${img}.webp`" :alt="by ? `${name} — ${by}` : name" width="320" height="452" loading="lazy" decoding="async" />
+      <img :src="`/frames/blog/${img}.webp`" :alt="by ? `${name} — ${by}` : name" v-bind="img.startsWith('pack-') ? { width: 400, height: 600, class: 'pack' } : { width: 320, height: 452 }" loading="lazy" decoding="async" />
       <figcaption v-if="by">Illus. {{ by }}</figcaption>
     </figure>
     <div class="carta-text"><slot /></div>
@@ -32,6 +32,11 @@ img {
   border-radius: 12px;
   box-shadow: 0 24px 48px -16px rgba(0, 0, 0, 0.7);
   transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pack {
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 20px 24px rgba(0, 0, 0, 0.6));
 }
 figcaption {
   margin-top: 0.75rem;

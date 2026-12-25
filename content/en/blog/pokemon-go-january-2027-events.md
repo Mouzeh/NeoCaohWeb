@@ -4,6 +4,7 @@ description: "Treecko and Charcadet Community Days, Shiny Clobbopus, Mega Raids 
 date: "2026-12-24"
 order: 2.4
 topic: juegos
+keywords: ["Pokémon GO January 2027", "Pokémon GO events", "January Community Day"]
 alt: /blog/pokemon-go-enero-2027-eventos
 cover:
   tone: "aqua"

@@ -4,6 +4,7 @@ description: "Del 13 al 15 de agosto de 2027, Singapur recibe por primera vez el
 date: "2026-12-24"
 order: 3.8
 topic: tcg
+keywords: ["Mundial Pokémon 2027", "Pokémon Worlds Singapur", "campeonato mundial Pokémon"]
 alt: /en/blog/pokemon-world-championships-2027-singapore
 cover:
   tone: "scarlet"

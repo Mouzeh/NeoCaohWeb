@@ -4,6 +4,7 @@ description: "La última expansión de 2026 de Pokémon TCG Pocket suma 132 cart
 date: "2026-12-24"
 order: 2
 topic: juegos
+keywords: ["Legend of the Silver Ocean", "Pokémon TCG Pocket", "Lugia ex Pocket", "sobres Pokémon Pocket"]
 alt: /en/blog/pokemon-tcg-pocket-legend-of-the-silver-ocean
 cover:
   art: ["/frames/blog/lugia.webp"]

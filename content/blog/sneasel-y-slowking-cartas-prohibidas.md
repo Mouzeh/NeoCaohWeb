@@ -4,6 +4,7 @@ description: "Sneasel fue la primera carta prohibida por su fuerza y Slowking se
 date: "2026-12-24"
 order: 11
 topic: guias
+keywords: ["cartas prohibidas Pokémon", "Sneasel Neo Genesis", "Slowking Neo Genesis", "Pokémon TCG prohibidas"]
 alt: /en/blog/sneasel-and-slowking-banned-cards
 cover:
   art: ["/frames/blog/slowking.webp", "/frames/blog/sneasel.webp"]

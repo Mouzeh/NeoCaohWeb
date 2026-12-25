@@ -4,6 +4,7 @@ description: "From Flowing Fists in February to Worlds in Singapore in August: t
 date: "2026-12-24"
 order: 3.6
 topic: tcg
+keywords: ["Pokémon TCG 2027 release dates", "upcoming Pokémon TCG sets", "Pokémon TCG calendar"]
 alt: /blog/calendario-pokemon-tcg-2027
 cover:
   tone: "indigo"

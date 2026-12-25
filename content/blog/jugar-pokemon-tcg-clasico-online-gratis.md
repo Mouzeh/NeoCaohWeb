@@ -4,6 +4,7 @@ description: "Juega gratis con las cartas de Base Set a Neo Destiny en el navega
 date: "2026-12-24"
 order: 7
 topic: guias
+keywords: ["jugar Pokémon TCG online gratis", "simulador Pokémon TCG", "Pokémon TCG clásico online", "juego de cartas Pokémon gratis"]
 alt: /en/blog/play-classic-pokemon-tcg-online-free
 cover:
   tone: "aqua"

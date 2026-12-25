@@ -4,6 +4,7 @@ description: "The 2027 Pokémon TCG rotation is not official yet. Here is how th
 date: "2026-12-24"
 order: 4
 topic: tcg
+keywords: ["Standard rotation 2027", "Pokémon TCG Standard format", "Pokémon cards rotating"]
 alt: /blog/rotacion-standard-2027-pokemon-tcg
 cover:
   art: ["/frames/blog/computer-search.webp", "/frames/blog/professor-oak.webp"]

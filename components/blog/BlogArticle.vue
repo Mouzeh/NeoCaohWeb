@@ -8,8 +8,8 @@ import type { NewsCard } from "~/composables/useNews";
 const props = defineProps<{ lang: Lang }>();
 const en = props.lang === "en";
 const T = en
-  ? { back: "All news", toc: "In this article", min: "min read", sources: "Sources", more: "Keep reading", by: "By", other: "Leer en español", ctaT: "Play the classic TCG, free", ctaP: "Base Set to Neo Destiny in your browser, on Windows, Mac or Android. No pay-to-win.", play: "Play now", missing: "Article not found" }
-  : { back: "Todas las noticias", toc: "En esta nota", min: "min de lectura", sources: "Fuentes", more: "Sigue leyendo", by: "Por", other: "Read in English", ctaT: "Juega el TCG clásico, gratis", ctaP: "De Base Set a Neo Destiny en tu navegador, en Windows, Mac o Android. Sin pagar para ganar.", play: "Jugar ahora", missing: "Post no encontrado" };
+  ? { back: "All news", toc: "In this article", min: "min read", sources: "Sources", faq: "Frequently asked questions", more: "Keep reading", by: "By", other: "Leer en español", ctaT: "Play the classic TCG, free", ctaP: "Base Set to Neo Destiny in your browser, on Windows, Mac or Android. No pay-to-win.", play: "Play now", missing: "Article not found" }
+  : { back: "Todas las noticias", toc: "En esta nota", min: "min de lectura", sources: "Fuentes", faq: "Preguntas frecuentes", more: "Sigue leyendo", by: "Por", other: "Read in English", ctaT: "Juega el TCG clásico, gratis", ctaP: "De Base Set a Neo Destiny en tu navegador, en Windows, Mac o Android. Sin pagar para ganar.", play: "Jugar ahora", missing: "Post no encontrado" };
 
 const route = useRoute();
 const slug = String(route.params.slug);
@@ -19,6 +19,7 @@ const photos = (useAppConfig().newsPhotos ?? {}) as Record<string, string>;
 type Article = NewsCard & {
   local: any | null; html: string; toc: { id: string; text: string }[]; minutes: number;
   alt?: string; video?: string; sources?: { t: string; u: string }[]; updated?: string;
+  keywords?: string[]; faq?: { q: string; a: string }[];
 };
 const words = (n: any): number =>
   typeof n?.value === "string" ? n.value.split(/\s+/).filter(Boolean).length : (n?.children ?? []).reduce((a: number, c: any) => a + words(c), 0);
@@ -80,6 +81,7 @@ useHead({
           "@type": ["guias", "top"].includes(a.topic ?? "") ? "BlogPosting" : "NewsArticle",
           headline: a.title, description: a.description, image: ogImage,
           datePublished: a.date, dateModified: a.updated ?? a.date, inLanguage: props.lang, mainEntityOfPage: url,
+          ...(a.keywords?.length ? { keywords: a.keywords.join(", ") } : {}),
           author: a.author ? { "@type": "Person", name: a.author } : { "@type": "Organization", name: "NEOTCG", url: SITE.url },
           publisher: { "@type": "Organization", name: "NEOTCG", logo: { "@type": "ImageObject", url: `${SITE.url}/icon-512.png` } },
         },
@@ -90,6 +92,12 @@ useHead({
             { "@type": "ListItem", position: 2, name: a.title, item: url },
           ],
         },
+        ...(a.faq?.length
+          ? [{
+              "@type": "FAQPage",
+              mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            }]
+          : []),
       ],
     }).replace(/</g, "\\u003c"),
   }],
@@ -188,6 +196,19 @@ onBeforeUnmount(() => spy?.disconnect());
             <div v-else v-html="a.html" />
           </div>
 
+          <section v-if="a.faq?.length" class="mt-14">
+            <h2 class="font-display font-extrabold text-3xl md:text-4xl">{{ T.faq }}</h2>
+            <div class="mt-5 grid gap-3">
+              <details v-for="f in a.faq" :key="f.q" class="faq group rounded-[18px] bg-white/[0.06] open:bg-white/[0.09] transition-colors">
+                <summary class="flex min-h-[56px] cursor-pointer items-center justify-between gap-4 px-5 py-4 text-lg font-medium text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua rounded-[18px]">
+                  {{ f.q }}
+                  <AppIcon name="arrow-right" class="w-4 h-4 flex-none text-aqua rotate-90 transition-transform group-open:-rotate-90" />
+                </summary>
+                <p class="px-5 pb-5 text-white/75 text-lg leading-relaxed">{{ f.a }}</p>
+              </details>
+            </div>
+          </section>
+
           <section v-if="a.sources?.length" class="mt-12 border-t border-white/10 pt-6">
             <h2 class="font-display font-bold text-xl">{{ T.sources }}</h2>
             <ul class="mt-3 space-y-2 list-none">
@@ -216,3 +237,12 @@ onBeforeUnmount(() => spy?.disconnect());
     </section>
   </article>
 </template>
+
+<style scoped>
+.faq summary {
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+</style>

@@ -4,6 +4,7 @@ description: "From Team Rocket to Legendary Collection: why Rocket-On was create
 date: "2026-12-24"
 order: 10
 topic: guias
+keywords: ["Rocket-On format", "Rocket-On decks", "retro Pokémon TCG"]
 alt: /blog/formato-rocket-on-guia
 cover:
   tone: "sea"

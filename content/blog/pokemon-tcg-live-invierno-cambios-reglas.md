@@ -4,6 +4,7 @@ description: "Nuevo desempate por Premios, la opción de elegir cero, créditos 
 date: "2026-12-24"
 order: 3.4
 topic: tcg
+keywords: ["Pokémon TCG Live", "cambios de reglas Pokémon TCG", "actualización Pokémon TCG Live"]
 alt: /en/blog/pokemon-tcg-live-winter-update-rule-changes
 cover:
   tone: "sea"

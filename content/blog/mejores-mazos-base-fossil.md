@@ -4,6 +4,7 @@ description: "Wigglytuff, Haymaker, Lickitung, Damage Swap y más: los mazos fue
 date: "2026-12-24"
 order: 9
 topic: guias
+keywords: ["mejores mazos Base-Fossil", "Haymaker", "Rain Dance", "mazos Pokémon clásicos"]
 alt: /en/blog/best-base-fossil-decks
 cover:
   tone: "scarlet"

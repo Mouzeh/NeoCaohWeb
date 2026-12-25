@@ -4,6 +4,7 @@ description: "Gust of Wind aparece en 9 de cada 10 mazos. Las cinco cartas más 
 date: "2026-12-24"
 order: 4.8
 topic: top
+keywords: ["cartas más usadas Pokémon TCG", "Gust of Wind", "Professor Oak", "mazos Pokémon retro"]
 alt: /en/blog/top-5-most-played-cards-retro-pokemon-decks
 cover:
   tone: "aqua"

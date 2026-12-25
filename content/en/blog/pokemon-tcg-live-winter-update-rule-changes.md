@@ -4,6 +4,7 @@ description: "A new Prize tiebreaker, the option to choose zero, credits for spe
 date: "2026-12-24"
 order: 3.4
 topic: tcg
+keywords: ["Pokémon TCG Live", "Pokémon TCG rule changes", "Pokémon TCG Live update"]
 alt: /blog/pokemon-tcg-live-invierno-cambios-reglas
 cover:
   tone: "sea"

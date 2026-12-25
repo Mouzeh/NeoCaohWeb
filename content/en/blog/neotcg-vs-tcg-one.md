@@ -4,6 +4,7 @@ description: "An honest comparison of NEOTCG and TCG ONE: formats, cards, langua
 date: "2026-12-24"
 order: 6
 topic: guias
+keywords: ["TCG ONE", "TCG ONE alternative", "NEOTCG", "Pokémon TCG simulator"]
 alt: /blog/neotcg-vs-tcg-one
 cover:
   art: ["/frames/blog/blastoise.webp", "/frames/blog/charizard.webp"]

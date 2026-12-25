@@ -4,6 +4,7 @@ description: "Three sets on one day, six decks and a return to Johto: what we kn
 date: "2026-12-24"
 order: 0
 topic: tcg
+keywords: ["Pokémon ex Star", "Pokémon TCG 2027 series", "Entei Raikou Suicune", "Johto TCG"]
 alt: /blog/pokemon-ex-star-serie-mayo-2027-johto
 cover:
   tone: "gold"

@@ -4,6 +4,7 @@ description: "Heatran, Latios, los Regis y cuatro Megaevoluciones entran a Poké
 date: "2026-12-24"
 order: 2.2
 topic: juegos
+keywords: ["Pokémon Champions", "Regulación M-D", "Mega Evoluciones Pokémon Champions"]
 alt: /en/blog/pokemon-champions-regulation-m-d-changes
 cover:
   tone: "indigo"

@@ -4,6 +4,7 @@ description: "Mikiya, una carta de Mimikyu y duelos por todo Japón: así es la 
 date: "2026-12-24"
 order: 1.2
 topic: juegos
+keywords: ["Pokémon Wild Card", "película Pokémon TCG", "nueva película Pokémon"]
 alt: /en/blog/pokemon-wild-card-movie-tcg
 cover:
   tone: "scarlet"

@@ -4,6 +4,7 @@ description: "Dark Gengar, Shining Gyarados, Dark Charizard y más: nuestras ilu
 date: "2026-12-24"
 order: 4.4
 topic: top
+keywords: ["Shining Gyarados", "Dark Charizard", "Dark Gengar", "cartas Shining Pokémon"]
 alt: /en/blog/top-5-team-rocket-to-neo-destiny-illustrations
 cover:
   tone: "indigo"

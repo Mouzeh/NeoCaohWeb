@@ -4,6 +4,7 @@ description: "Singapore hosts the Pokémon World Championships for the first tim
 date: "2026-12-24"
 order: 3.8
 topic: tcg
+keywords: ["Pokémon Worlds 2027", "Pokémon World Championships Singapore", "Pokémon Worlds dates"]
 alt: /blog/mundial-pokemon-2027-singapur
 cover:
   tone: "scarlet"

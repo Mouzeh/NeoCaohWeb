@@ -4,6 +4,7 @@ description: "Charizard de Base Set, Sneasel de Neo Genesis, Misty de Gym Heroes
 date: "2026-12-24"
 order: 5
 topic: tcg
+keywords: ["30th Celebration Pokémon", "30 años Pokémon TCG", "reimpresión Charizard Base Set"]
 alt: /en/blog/30th-celebration-classic-reprints
 cover:
   art: ["/frames/blog/pikachu.webp", "/frames/blog/charizard.webp"]

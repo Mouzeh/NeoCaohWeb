@@ -4,6 +4,7 @@ description: "De Flowing Fists en febrero al Mundial de Singapur en agosto: las 
 date: "2026-12-24"
 order: 3.6
 topic: tcg
+keywords: ["calendario Pokémon TCG 2027", "próximas expansiones Pokémon", "lanzamientos Pokémon TCG 2027"]
 alt: /en/blog/pokemon-tcg-2027-release-calendar
 cover:
   tone: "indigo"

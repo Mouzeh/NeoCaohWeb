@@ -62,4 +62,7 @@
 - [News and guides in English](https://www.neotcg.cl/en/blog)
 - [NEOTCG vs TCG ONE](https://www.neotcg.cl/en/blog/neotcg-vs-tcg-one) · [en español](https://www.neotcg.cl/blog/neotcg-vs-tcg-one)
 - [Base-Neo format guide](https://www.neotcg.cl/en/blog/base-neo-format-guide) · [en español](https://www.neotcg.cl/blog/formato-base-neo-guia)
+- [Base Set booster packs](https://www.neotcg.cl/en/blog/base-set-booster-packs) · [en español](https://www.neotcg.cl/blog/sobres-base-set)
+- [Neo Genesis booster packs](https://www.neotcg.cl/en/blog/neo-genesis-booster-packs) · [en español](https://www.neotcg.cl/blog/sobres-neo-genesis)
+- [Every classic booster pack](https://www.neotcg.cl/en/blog/every-classic-pokemon-booster-pack-base-to-neo) · [en español](https://www.neotcg.cl/blog/todos-los-sobres-pokemon-clasicos-base-a-neo)
 - [Best Base-Fossil decks](https://www.neotcg.cl/en/blog/best-base-fossil-decks) · [en español](https://www.neotcg.cl/blog/mejores-mazos-base-fossil)

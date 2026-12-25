@@ -4,6 +4,7 @@ description: "Días de la Comunidad de Treecko y Charcadet, Clobbopus variocolor
 date: "2026-12-24"
 order: 2.4
 topic: juegos
+keywords: ["Pokémon GO enero 2027", "eventos Pokémon GO", "Día de la Comunidad enero"]
 alt: /en/blog/pokemon-go-january-2027-events
 cover:
   tone: "aqua"

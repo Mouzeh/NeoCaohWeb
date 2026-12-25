@@ -4,6 +4,7 @@ description: "The longest attack name, cards with impossible numbers, Alakazam's
 date: "2026-12-24"
 order: 4.1
 topic: top
+keywords: ["Pokémon card facts", "Pokémon TCG trivia", "secret rare Pokémon cards", "Dark Raichu 83/82"]
 alt: /blog/10-curiosidades-cartas-pokemon-clasicas
 cover:
   tone: "gold"

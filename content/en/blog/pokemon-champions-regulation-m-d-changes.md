@@ -4,6 +4,7 @@ description: "Heatran, Latios, the Regis and four Mega Evolutions join Pokémon 
 date: "2026-12-24"
 order: 2.2
 topic: juegos
+keywords: ["Pokémon Champions", "Regulation M-D", "Pokémon Champions Mega Evolutions"]
 alt: /blog/pokemon-champions-regulacion-m-d-cambios
 cover:
   tone: "indigo"

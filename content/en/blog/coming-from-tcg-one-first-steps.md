@@ -4,6 +4,7 @@ description: "Matching formats, rebuilding your deck, different rulings and find
 date: "2026-12-24"
 order: 12
 topic: guias
+keywords: ["TCG ONE", "getting started NEOTCG", "play retro Pokémon TCG"]
 alt: /blog/vienes-de-tcg-one-primeros-pasos
 cover:
   tone: "aqua"

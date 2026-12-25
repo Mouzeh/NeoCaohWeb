@@ -4,6 +4,7 @@ description: "Gust of Wind shows up in 9 out of 10 decks. The five most played c
 date: "2026-12-24"
 order: 4.8
 topic: top
+keywords: ["most played Pokémon cards", "Gust of Wind", "Professor Oak", "retro Pokémon decks"]
 alt: /blog/top-5-cartas-mas-usadas-mazos-pokemon-retro
 cover:
   tone: "aqua"

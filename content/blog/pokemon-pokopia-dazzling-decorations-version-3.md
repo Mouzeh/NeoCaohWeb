@@ -4,6 +4,7 @@ description: "Galcremie, accesorios para tus Pokémon, dron para fotos y buscado
 date: "2026-12-24"
 order: 3.2
 topic: juegos
+keywords: ["Pokémon Pokopia", "Dazzling Decorations", "Pokopia versión 3"]
 alt: /en/blog/pokemon-pokopia-dazzling-decorations-version-3
 cover:
   tone: "gold"

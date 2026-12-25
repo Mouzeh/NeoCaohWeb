@@ -4,6 +4,7 @@ description: "Generation 10 arrives in 2027 on Nintendo Switch 2. Starters, regi
 date: "2026-12-24"
 order: 3
 topic: juegos
+keywords: ["Pokémon Winds and Waves", "Pokémon Gen 10", "Pokémon Nintendo Switch 2"]
 alt: /blog/pokemon-winds-y-waves-todo-lo-confirmado
 cover:
   art: ["/frames/blog/pidgeot.webp", "/frames/blog/lapras.webp"]

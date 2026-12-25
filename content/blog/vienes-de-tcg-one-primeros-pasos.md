@@ -4,6 +4,7 @@ description: "Equivalencia de formatos, cómo rehacer tu mazo, rulings distintos
 date: "2026-12-24"
 order: 12
 topic: guias
+keywords: ["TCG ONE", "primeros pasos NEOTCG", "jugar Pokémon TCG retro"]
 alt: /en/blog/coming-from-tcg-one-first-steps
 cover:
   tone: "aqua"

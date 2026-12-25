@@ -4,6 +4,7 @@ description: "Wigglytuff, Haymaker, Lickitung, Damage Swap and more: the strong 
 date: "2026-12-24"
 order: 9
 topic: guias
+keywords: ["best Base-Fossil decks", "Haymaker deck", "Rain Dance deck", "classic Pokémon decks"]
 alt: /blog/mejores-mazos-base-fossil
 cover:
   tone: "scarlet"

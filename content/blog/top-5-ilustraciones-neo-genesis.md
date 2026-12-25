@@ -4,6 +4,7 @@ description: "Lugia, Sneasel, Murkrow, Typhlosion y Bellossom: nuestro ranking d
 date: "2026-12-24"
 order: 0.5
 topic: top
+keywords: ["ilustraciones Neo Genesis", "Lugia Neo Genesis", "cartas Pokémon más bonitas", "Hironobu Yoshida"]
 alt: /en/blog/top-5-neo-genesis-illustrations
 cover:
   tone: "indigo"

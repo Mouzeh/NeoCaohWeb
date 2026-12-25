@@ -56,8 +56,8 @@ const size = computed(() => {
         :key="src"
         :src="src"
         alt=""
-        class="absolute top-1/2 h-[76%] w-auto -translate-y-1/2 rounded-[2cqw] shadow-[0_3cqw_6cqw_-1cqw_rgba(16,13,38,0.8)] transition-transform duration-700 group-hover:scale-[1.04]"
-        :class="arts.length === 1 ? 'right-[7%] rotate-6 group-hover:rotate-3' : i === 0 ? 'right-[21%] -rotate-[8deg] group-hover:-rotate-[12deg]' : 'right-[5%] rotate-[8deg] group-hover:rotate-[12deg]'"
+        class="absolute top-1/2 h-[76%] w-auto -translate-y-1/2 transition-transform duration-700 group-hover:scale-[1.04]"
+        :class="[src.includes('/pack-') ? 'drop-shadow-[0_2cqw_3cqw_rgba(16,13,38,0.7)]' : 'rounded-[2cqw] shadow-[0_3cqw_6cqw_-1cqw_rgba(16,13,38,0.8)]', arts.length === 1 ? 'right-[7%] rotate-6 group-hover:rotate-3' : i === 0 ? 'right-[21%] -rotate-[8deg] group-hover:-rotate-[12deg]' : 'right-[5%] rotate-[8deg] group-hover:rotate-[12deg]']"
         :loading="eager ? 'eager' : 'lazy'"
         decoding="async"
       />

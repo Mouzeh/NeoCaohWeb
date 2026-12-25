@@ -4,6 +4,7 @@ description: "Pokémon TCG Pocket's last expansion of 2026 adds 132 cards. Key c
 date: "2026-12-24"
 order: 2
 topic: juegos
+keywords: ["Legend of the Silver Ocean", "Pokémon TCG Pocket", "Lugia ex Pocket", "Pokémon Pocket packs"]
 alt: /blog/legend-of-the-silver-ocean-pokemon-tcg-pocket
 cover:
   art: ["/frames/blog/lugia.webp"]

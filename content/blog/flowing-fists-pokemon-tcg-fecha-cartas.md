@@ -4,6 +4,7 @@ description: "Mega Evolution—Flowing Fists llega el 6 de febrero de 2027 con m
 date: "2026-12-24"
 order: 1
 topic: tcg
+keywords: ["Flowing Fists", "Mega Lucario Z ex", "nueva expansión Pokémon TCG", "Mega Evolution Flowing Fists"]
 alt: /en/blog/flowing-fists-pokemon-tcg-release-date-cards
 cover:
   art: ["/frames/blog/machamp.webp", "/frames/blog/hitmonchan.webp"]

@@ -4,6 +4,7 @@ description: "La décima generación llega en 2027 a Nintendo Switch 2. Iniciale
 date: "2026-12-24"
 order: 3
 topic: juegos
+keywords: ["Pokémon Winds y Waves", "décima generación Pokémon", "Pokémon Nintendo Switch 2"]
 alt: /en/blog/pokemon-winds-and-waves-everything-confirmed
 cover:
   art: ["/frames/blog/pidgeot.webp", "/frames/blog/lapras.webp"]

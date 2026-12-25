@@ -4,6 +4,7 @@ description: "Which sets are in Base-Neo, why Sneasel and Slowking dominate, how
 date: "2026-12-24"
 order: 8
 topic: guias
+keywords: ["Base-Neo format", "Base-Neo decks", "retro Pokémon TCG", "classic Pokémon formats"]
 alt: /blog/formato-base-neo-guia
 cover:
   tone: "indigo"

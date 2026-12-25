@@ -4,6 +4,7 @@ description: "El ataque con el nombre más largo, cartas con números imposibles
 date: "2026-12-24"
 order: 4.1
 topic: top
+keywords: ["curiosidades cartas Pokémon", "datos curiosos Pokémon TCG", "cartas secretas Pokémon", "Dark Raichu 83/82"]
 alt: /en/blog/10-classic-pokemon-card-facts
 cover:
   tone: "gold"

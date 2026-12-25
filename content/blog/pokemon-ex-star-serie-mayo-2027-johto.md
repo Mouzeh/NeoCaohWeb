@@ -4,6 +4,7 @@ description: "Tres expansiones el mismo día, seis mazos y regreso a Johto: lo q
 date: "2026-12-24"
 order: 0
 topic: tcg
+keywords: ["Pokémon ex Star", "serie Pokémon TCG 2027", "Entei Raikou Suicune", "Johto TCG"]
 alt: /en/blog/pokemon-ex-star-series-may-2027-johto
 cover:
   tone: "gold"

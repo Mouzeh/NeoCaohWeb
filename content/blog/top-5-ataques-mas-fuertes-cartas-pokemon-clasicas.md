@@ -4,6 +4,7 @@ description: "Revisamos más de mil cartas, de Base Set a Neo Destiny, para enco
 date: "2026-12-24"
 order: 4.6
 topic: top
+keywords: ["ataques más fuertes Pokémon TCG", "Blaine's Arcanine", "Charizard Base Set", "cartas Pokémon con más daño"]
 alt: /en/blog/top-5-strongest-attacks-classic-pokemon-cards
 cover:
   tone: "scarlet"
