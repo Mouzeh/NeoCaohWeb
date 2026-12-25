@@ -71,7 +71,7 @@ function logout() {
       <div v-else class="max-w-[1000px] mx-auto grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <!-- Perfil -->
         <div class="rounded-[28px] bg-panel p-7 md:p-10">
-          <span class="sec-head-sub text-aqua text-sm"><span class="stripes w-8 h-5 text-aqua" />Entrenador</span>
+          <span class="sec-head-sub text-aqua text-sm"><span class="stripes w-8 h-5 text-aqua" />{{ player.reporter ? "Reportero" : "Entrenador" }}</span>
           <h2 class="mt-3 font-display font-black italic uppercase text-5xl md:text-6xl leading-none break-words">
             {{ player.username }}
           </h2>
@@ -85,6 +85,7 @@ function logout() {
 
           <div class="mt-8 flex flex-wrap gap-3">
             <NuxtLink to="/play" class="btn-primary"><AppIcon name="play" class="w-4 h-4" /> Jugar</NuxtLink>
+            <NuxtLink v-if="player.reporter || (player.role ?? 0) >= 6" to="/redaccion" class="btn-outline"><AppIcon name="edit" class="w-4 h-4" /> Escribir noticias</NuxtLink>
             <NuxtLink to="/canjear" class="btn-outline">Canjear código</NuxtLink>
             <button type="button" class="btn-outline" @click="logout">Cerrar sesión</button>
           </div>

@@ -55,3 +55,11 @@
 ## Opcional / Optional
 
 - [Sitemap](https://www.neotcg.cl/sitemap.xml): todas las páginas, noticias y mazos públicos
+
+## Noticias y guías / News and guides
+
+- [Noticias y guías en español](https://www.neotcg.cl/blog)
+- [News and guides in English](https://www.neotcg.cl/en/blog)
+- [NEOTCG vs TCG ONE](https://www.neotcg.cl/en/blog/neotcg-vs-tcg-one) · [en español](https://www.neotcg.cl/blog/neotcg-vs-tcg-one)
+- [Base-Neo format guide](https://www.neotcg.cl/en/blog/base-neo-format-guide) · [en español](https://www.neotcg.cl/blog/formato-base-neo-guia)
+- [Best Base-Fossil decks](https://www.neotcg.cl/en/blog/best-base-fossil-decks) · [en español](https://www.neotcg.cl/blog/mejores-mazos-base-fossil)

@@ -1,12 +1,9 @@
 <script setup lang="ts">
 import gsap from 'gsap'
 
-const { data: posts } = await useAsyncData('latest-posts', () =>
-  queryContent('blog')
-    .where({ _path: { $ne: '/blog/buscapelea-llega' } })
-    .sort({ date: -1 })
-    .limit(3)
-    .find()
+const { list } = useNews()
+const { data: posts } = await useAsyncData('latest-posts', async () =>
+  (await list('es')).filter((p) => p._path !== '/blog/buscapelea-llega').slice(0, 3)
 )
 
 const root = ref<HTMLElement | null>(null)
@@ -21,14 +18,7 @@ useGsap((mm) => {
       ease: 'power4.out',
       scrollTrigger: { trigger: root.value, start: 'top 75%' },
     })
-    gsap.from('.news-item', {
-      y: 80,
-      autoAlpha: 0,
-      duration: 1,
-      stagger: 0.12,
-      ease: 'power4.out',
-      scrollTrigger: { trigger: '.news-grid', start: 'top 85%' },
-    })
+    revealOnScroll('.news-item')
   })
 }, root)
 </script>

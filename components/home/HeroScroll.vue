@@ -2,21 +2,24 @@
 import gsap from "gsap";
 
 const scrollContainer = ref<HTMLElement | null>(null);
-const canvasVisible = ref(false);
-// La página indica cuándo arrancar la entrada (tras el loader de primera visita)
-const introReady = useState("hero-intro-ready", () => false);
-const introPending = ref(true);
 
-const { canvasRef, init } = useScrollFrames({
+// Frames sin canal alfa: d = 1280 px (todos), m = 800 px (uno de cada dos, para móvil)
+const FIRST_D = "/frames/hero/d/0077.webp";
+const FIRST_M = "/frames/hero/m/0077.webp";
+const { canvasRef, isReady, init } = useScrollFrames({
   startFrame: 77,
   endFrame: 192,
   videoWidth: 1280,
   videoHeight: 720,
   scrollContainer,
-  framePath: (n) => `/frames/png/frame_${n}.webp`,
-  onReady: () => {
-    canvasVisible.value = true;
-  },
+  framePath: (n, mobile) => `/frames/hero/${mobile ? "m" : "d"}/${n}.webp`,
+});
+// El primer frame se pide desde el HTML y se ve como fondo del canvas antes de que cargue el JS
+useHead({
+  link: [
+    { rel: "preload", as: "image", href: FIRST_D, media: "(min-width: 768px)", fetchpriority: "high" },
+    { rel: "preload", as: "image", href: FIRST_M, media: "(max-width: 767px)", fetchpriority: "high" },
+  ],
 });
 
 const titleLines = ["Un nuevo", "Comienzo"];
@@ -30,38 +33,11 @@ const sparkles = [
 
 onMounted(() => init());
 
-// Entrada: los estados iniciales vienen ocultos por CSS desde el servidor
-// (clase .intro-pending), así no hay parpadeo de "visible → oculto → animado".
-function playIntro() {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    introPending.value = false;
-    return;
-  }
-  const root = scrollContainer.value!;
-  const q = gsap.utils.selector(root);
-  root.classList.remove("intro-pending");
-  gsap.set(q(".hero-panels"), { clipPath: "inset(0% 100% 0% 0%)" });
-  gsap.set(q(".hero-line > span"), { yPercent: 105 });
-  gsap.set(q(".hero-fade"), { autoAlpha: 0, y: 18 });
-  gsap.set(q(".hero-sparkle"), { scale: 0 });
-  introPending.value = false;
-
-  gsap
-    .timeline({ delay: 0.15, defaults: { ease: "power3.out" } })
-    .to(q(".hero-panels"), {
-      clipPath: "inset(0% 0% 0% 0%)",
-      duration: 1.6,
-      ease: "expo.inOut",
-    })
-    .to(q(".hero-line > span"), { yPercent: 0, duration: 1.3, stagger: 0.14 }, "-=0.7")
-    .to(q(".hero-fade"), { autoAlpha: 1, y: 0, duration: 1.1, stagger: 0.1 }, "-=0.9")
-    .to(
-      q(".hero-sparkle"),
-      { scale: 1, duration: 1, stagger: 0.1, ease: "back.out(1.6)" },
-      "-=1",
-    )
-    .add(() => {
-      gsap.to(q(".hero-sparkle"), {
+// La entrada del texto es CSS puro (abajo): arranca con el HTML, sin esperar al JS.
+useGsap((mm) => {
+  mm.add(MOTION_OK, () => {
+    playInView(
+      gsap.to(".hero-sparkle", {
         scale: 0.6,
         opacity: 0.5,
         rotate: 45,
@@ -70,24 +46,10 @@ function playIntro() {
         yoyo: true,
         repeat: -1,
         stagger: { each: 0.35, from: "random" },
-      });
-    });
-}
+      }),
+      scrollContainer.value!,
+    );
 
-onMounted(() => {
-  if (introReady.value) playIntro();
-  else {
-    const stop = watch(introReady, (ready) => {
-      if (ready) {
-        stop();
-        playIntro();
-      }
-    });
-  }
-});
-
-useGsap((mm) => {
-  mm.add(MOTION_OK, () => {
     // Scroll: el texto se aleja y el panel índigo se repliega
     gsap
       .timeline({
@@ -116,15 +78,36 @@ useGsap((mm) => {
       .to(".hero-panels", { xPercent: -42, ease: "none" }, 0.35)
       .to(".hero-canvas-wrap", { xPercent: -22, scale: 1.08, ease: "none" }, 0.35);
   });
+
+  // Profundidad: el Pokémon y los destellos responden al cursor
+  mm.add(`(hover: hover) and (pointer: fine) and (min-width: 768px) and ${MOTION_OK}`, () => {
+    const layers = [
+      { el: canvasRef.value!, depth: -14 },
+      ...gsap.utils.toArray<HTMLElement>(".hero-sparkle").map((el, i) => ({ el, depth: 16 + i * 7 })),
+    ].map(({ el, depth }) => ({
+      depth,
+      x: gsap.quickTo(el, "x", { duration: 0.9, ease: "power3.out" }),
+      y: gsap.quickTo(el, "y", { duration: 0.9, ease: "power3.out" }),
+    }));
+    const onMove = (e: PointerEvent) => {
+      const px = e.clientX / window.innerWidth - 0.5;
+      const py = e.clientY / window.innerHeight - 0.5;
+      layers.forEach((l) => {
+        l.x(px * l.depth * 2);
+        l.y(py * l.depth * 2);
+      });
+    };
+    const box = scrollContainer.value!;
+    box.addEventListener("pointermove", onMove, { passive: true });
+    return () => box.removeEventListener("pointermove", onMove);
+  });
 }, scrollContainer);
 </script>
 
 <template>
   <div
     ref="scrollContainer"
-    class="relative bg-white"
-    :class="{ 'intro-pending': introPending }"
-    style="height: 300vh"
+    class="relative bg-white h-[220vh] md:h-[300vh]"
   >
     <div class="sticky top-0 h-[100svh] overflow-hidden">
       <!-- Texto fantasma -->
@@ -140,8 +123,10 @@ useGsap((mm) => {
       >
         <canvas
           ref="canvasRef"
-          class="hero-canvas block w-[115%] max-w-none md:w-[68vw] md:max-w-[1100px] h-auto mix-blend-multiply transition-opacity duration-[1400ms] ease-out"
-          :class="canvasVisible ? 'opacity-100' : 'opacity-0'"
+          width="1280"
+          height="720"
+          class="hero-canvas block w-[115%] max-w-none md:w-[68vw] md:max-w-[1100px] h-auto mix-blend-multiply bg-cover"
+          :class="{ 'hero-poster': !isReady }"
         />
       </div>
 
@@ -185,7 +170,7 @@ useGsap((mm) => {
             class="hero-line block overflow-hidden pr-[0.08em]"
             :class="i === 1 ? 'text-aqua' : ''"
           >
-            <span class="block">{{ line }}</span>
+            <span class="block" :style="{ animationDelay: `${i * 0.08}s` }">{{ line }}</span>
           </span>
         </h1>
         <p
@@ -194,7 +179,7 @@ useGsap((mm) => {
           <span class="block skew-x-12">El simulador de la comunidad hispana</span>
         </p>
         <ul
-          class="hero-fade mt-5 space-y-1.5 font-display font-semibold text-[0.8rem] tracking-[0.22em] uppercase text-white/75 list-none"
+          class="hero-list hero-fade mt-5 space-y-1.5 font-display font-semibold text-[0.8rem] tracking-[0.22em] uppercase text-white/75 list-none"
         >
           <li>Construye tu mazo</li>
           <li>Desafía a entrenadores de todo el mundo</li>
@@ -202,7 +187,7 @@ useGsap((mm) => {
         </ul>
         <div class="hero-fade flex flex-wrap gap-3 mt-9">
           <NuxtLink to="/descargar" class="btn-primary"><AppIcon name="play" class="w-4 h-4" /> Jugar ahora</NuxtLink>
-          <NuxtLink to="/cartas" class="btn-outline">Ver cartas</NuxtLink>
+          <NuxtLink to="/cartas" class="btn-outline max-md:!bg-night max-md:!border-night">Ver cartas</NuxtLink>
         </div>
       </div>
 
@@ -224,20 +209,35 @@ useGsap((mm) => {
 </template>
 
 <style scoped>
-/* Estado previo a la entrada (renderizado ya en el servidor) */
+/* Entrada del texto: solo CSS, visible sin esperar a la hidratación */
 @media (prefers-reduced-motion: no-preference) {
-  .intro-pending .hero-panels {
-    clip-path: inset(0% 100% 0% 0%);
+  .hero-line > span {
+    animation: hero-rise 0.8s var(--ease-out) backwards;
   }
-  .intro-pending .hero-line > span {
+  .hero-fade {
+    animation: hero-fade 0.6s 0.2s var(--ease-out) backwards;
+  }
+}
+@keyframes hero-rise {
+  from {
     transform: translateY(105%);
   }
-  .intro-pending .hero-fade {
+}
+/* `translate` y no `transform`: la etiqueta usa skew */
+@keyframes hero-fade {
+  from {
     opacity: 0;
-    visibility: hidden;
+    translate: 0 18px;
   }
-  .intro-pending .hero-sparkle {
-    transform: scale(0);
+}
+
+/* Móviles bajos: panel más corto y sin la lista, para que se vea el Pokémon */
+@media (max-width: 767px) and (max-height: 740px) {
+  .hero-list {
+    display: none;
+  }
+  .hero-copy {
+    padding-top: 6rem;
   }
 }
 
@@ -257,10 +257,28 @@ useGsap((mm) => {
   }
 }
 
+@media (max-width: 767px) and (max-height: 740px) {
+  .hero-indigo {
+    clip-path: polygon(0 0, 100% 0, 100% 48%, 0 68%);
+  }
+  .hero-aqua {
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 0 70%);
+  }
+}
+
 /* Difumina los bordes del frame (fondo no del todo blanco + marca de agua) */
 .hero-canvas {
   -webkit-mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 70%, transparent 100%);
   mask-image: radial-gradient(ellipse 46% 50% at 50% 50%, #000 70%, transparent 100%);
+}
+
+.hero-poster {
+  background-image: url("/frames/hero/d/0077.webp");
+}
+@media (max-width: 767px) {
+  .hero-poster {
+    background-image: url("/frames/hero/m/0077.webp");
+  }
 }
 
 .scroll-needle {

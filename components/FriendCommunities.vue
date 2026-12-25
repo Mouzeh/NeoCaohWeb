@@ -33,7 +33,7 @@ const host = (u: string) => {
       <ul class="grid gap-4 md:grid-cols-2">
         <li v-for="p in PARTNERS" :key="p.url" class="min-w-0">
           <article
-            class="group relative h-full overflow-hidden rounded-[28px] bg-panel ring-1 ring-white/[0.07] p-6 md:p-7 transition-[transform,box-shadow] duration-300 hover:-translate-y-1"
+            class="spot group relative h-full overflow-hidden rounded-[28px] bg-panel ring-1 ring-white/[0.07] p-6 md:p-7 transition-[transform,box-shadow] duration-300 hover:-translate-y-1"
             :style="{ boxShadow: `0 24px 60px -32px ${p.color}66` }"
           >
             <!-- Brillo y franjas del color de la comunidad -->

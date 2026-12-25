@@ -25,6 +25,7 @@ useGsap((mm) => {
       duration: 1.1,
       stagger: 0.12,
       ease: "power4.out",
+      clearProps: "transform",
       scrollTrigger: { trigger: ".teaser-grid", start: "top 80%" },
     });
   });

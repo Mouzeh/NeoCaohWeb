@@ -9,14 +9,24 @@ const shine = ref<HTMLElement | null>(null);
 let rx: gsap.QuickToFunc | undefined;
 let ry: gsap.QuickToFunc | undefined;
 
-onMounted(() => {
-  if (!el.value) return;
+// Los tweens se crean en el primer hover, no al montar cada carta
+function ensure() {
+  if (rx || !el.value) return;
+  gsap.set(el.value, { transformPerspective: 900 });
   rx = gsap.quickTo(el.value, "rotationX", { duration: 0.5, ease: "power3.out" });
   ry = gsap.quickTo(el.value, "rotationY", { duration: 0.5, ease: "power3.out" });
-});
+}
+
+const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function onEnter(e: PointerEvent) {
+  if (e.pointerType !== "mouse" || reduced()) return;
+  ensure();
+  gsap.to(el.value, { scale: 1.03, duration: 0.4, ease: "back.out(2)", overwrite: "auto" });
+}
 
 function onMove(e: PointerEvent) {
-  if (e.pointerType !== "mouse" || !el.value) return;
+  if (e.pointerType !== "mouse" || !el.value || !rx) return;
   const r = el.value.getBoundingClientRect();
   const px = (e.clientX - r.left) / r.width;
   const py = (e.clientY - r.top) / r.height;
@@ -29,6 +39,8 @@ function onMove(e: PointerEvent) {
 }
 
 function onLeave() {
+  if (!rx) return;
+  gsap.to(el.value, { scale: 1, duration: 0.4, ease: "power3.out", overwrite: "auto" });
   rx?.(0);
   ry?.(0);
   if (shine.value) shine.value.style.opacity = "0";
@@ -36,8 +48,8 @@ function onLeave() {
 </script>
 
 <template>
-  <div class="[perspective:900px]" @pointermove="onMove" @pointerleave="onLeave">
-    <div ref="el" class="relative [transform-style:preserve-3d] will-change-transform">
+  <div @pointerenter="onEnter" @pointermove="onMove" @pointerleave="onLeave">
+    <div ref="el" class="relative rounded-[inherit]">
       <slot />
       <span
         ref="shine"

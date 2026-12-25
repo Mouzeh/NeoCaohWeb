@@ -1,57 +1,93 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
+/**
+ * Secuencia de imágenes en un canvas controlada por el scroll.
+ * Carga progresiva: primero solo el frame inicial; el resto espera a que la
+ * página termine de cargar y llega de grueso a fino (1 de cada 8, de 4, de 2…),
+ * así el scroll funciona enseguida y se afina solo. En móvil se queda en la
+ * mitad de los frames, y con ahorro de datos o movimiento reducido, en el primero.
+ */
 export function useScrollFrames(opts: {
   startFrame: number;
   endFrame: number;
-  framePath: (n: string) => string;
+  framePath: (n: string, mobile: boolean) => string;
   videoWidth: number;
   videoHeight: number;
   scrollContainer: Ref<HTMLElement | null>;
-  onReady?: () => void;
-  onProgress?: (pct: number) => void;
 }) {
+  const { startFrame, endFrame, framePath, videoWidth, videoHeight, scrollContainer } = opts;
   const canvasRef = ref<HTMLCanvasElement | null>(null);
-  const progress = ref(0);
   const isReady = ref(false);
 
-  const {
-    startFrame,
-    endFrame,
-    framePath,
-    videoWidth,
-    videoHeight,
-    scrollContainer,
-    onReady,
-    onProgress,
-  } = opts;
   const frameCount = endFrame - startFrame + 1;
-  const images: HTMLImageElement[] = [];
+  const images: (HTMLImageElement | undefined)[] = [];
   const playhead = { frame: 0 };
-  let loaded = 0,
-    currentIdx = -1,
-    tween: gsap.core.Tween | undefined;
+  const PARALLEL = 6;
+  let mobile = false;
+  let currentIdx = -1;
+  let disposed = false;
+  let tween: gsap.core.Tween | undefined;
 
-  function drawFrame(idx: number) {
-    const canvas = canvasRef.value;
-    if (!canvas || idx === currentIdx) return;
-    const img = images[idx];
-    if (!img || !img.complete || !img.naturalWidth) return;
-    const ctx = canvas.getContext("2d")!;
+  // Frame cargado más cercano al pedido
+  function nearest(idx: number) {
+    for (let d = 0; d < frameCount; d++) {
+      if (images[idx - d]) return idx - d;
+      if (images[idx + d]) return idx + d;
+    }
+    return -1;
+  }
+
+  function draw() {
+    const idx = nearest(Math.round(playhead.frame));
+    const ctx = canvasRef.value?.getContext("2d");
+    if (!ctx || idx < 0 || idx === currentIdx) return;
     ctx.clearRect(0, 0, videoWidth, videoHeight);
-    ctx.drawImage(img, 0, 0, videoWidth, videoHeight);
+    ctx.drawImage(images[idx]!, 0, 0, videoWidth, videoHeight);
     currentIdx = idx;
   }
 
-  function activate() {
-    if (isReady.value) return;
+  async function load(idx: number) {
+    if (images[idx]) return;
+    const img = new Image();
+    img.src = framePath(String(startFrame + idx).padStart(4, "0"), mobile);
+    try {
+      await img.decode(); // decodifica fuera del hilo principal
+    } catch {
+      return; // un frame que falla se reemplaza por el más cercano
+    }
+    if (disposed) return;
+    images[idx] = img;
+    draw();
+  }
+
+  async function loadRest(finest: number) {
+    const queue: number[] = [];
+    const seen = new Set([0]);
+    for (let step = 8; step >= finest; step /= 2)
+      for (let i = 0; i < frameCount; i += step)
+        if (!seen.has(i)) {
+          seen.add(i);
+          queue.push(i);
+        }
+    const worker = async () => {
+      while (queue.length && !disposed) await load(queue.shift()!);
+    };
+    await Promise.all(Array.from({ length: PARALLEL }, worker));
+  }
+
+  async function init() {
+    mobile = window.matchMedia("(max-width: 767px)").matches;
+    await load(0);
+    if (disposed) return;
     isReady.value = true;
-    drawFrame(0);
+
+    const saveData = (navigator as any).connection?.saveData;
+    if (saveData || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
     gsap.registerPlugin(ScrollTrigger);
-    // El scroll del contenedor controla el frame con un scrub suavizado
     tween = gsap.to(playhead, {
       frame: frameCount - 1,
-      snap: "frame",
       ease: "none",
       scrollTrigger: {
         trigger: scrollContainer.value,
@@ -59,50 +95,19 @@ export function useScrollFrames(opts: {
         end: "bottom bottom",
         scrub: 0.6,
       },
-      onUpdate: () => drawFrame(playhead.frame),
+      onUpdate: draw,
     });
-    onReady?.();
-  }
 
-  function init() {
-    const canvas = canvasRef.value;
-    if (!canvas) return;
-    const dpr = window.devicePixelRatio || 1;
-    canvas.width = videoWidth * dpr;
-    canvas.height = videoHeight * dpr;
-    canvas.getContext("2d")!.scale(dpr, dpr);
-    const priorityCount = Math.min(10, frameCount);
-    const fallbackTimer = setTimeout(() => {
-      if (!isReady.value) activate();
-    }, 100);
-    for (let i = startFrame; i <= endFrame; i++) {
-      const img = new Image();
-      img.src = framePath(String(i).padStart(4, "0"));
-      img.onload = img.onerror = () => {
-        loaded++;
-        progress.value = Math.round((loaded / frameCount) * 100);
-        onProgress?.(progress.value);
-        // Si el frame actual acaba de cargar, píntalo
-        if (images[playhead.frame] === img) {
-          currentIdx = -1;
-          drawFrame(playhead.frame);
-        }
-        if (loaded === priorityCount && !isReady.value) {
-          clearTimeout(fallbackTimer);
-          activate();
-        }
-        if (loaded === frameCount) {
-          clearTimeout(fallbackTimer);
-          activate();
-        }
-      };
-      images.push(img);
-    }
+    const start = () => !disposed && loadRest(mobile ? 2 : 1);
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
   }
 
   onUnmounted(() => {
+    disposed = true;
     tween?.scrollTrigger?.kill();
     tween?.kill();
   });
-  return { canvasRef, progress, isReady, init };
+
+  return { canvasRef, isReady, init };
 }

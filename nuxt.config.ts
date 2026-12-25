@@ -1,4 +1,13 @@
+import { existsSync, readdirSync } from "node:fs";
+// Fotos de portada de public/noticias: { slug: "/noticias/slug.webp" }
+const newsPhotos = Object.fromEntries(
+  (existsSync("public/noticias") ? readdirSync("public/noticias") : [])
+    .filter((f) => /\.(webp|jpe?g|png)$/i.test(f))
+    .map((f) => [f.replace(/\.\w+$/, ""), `/noticias/${f}`]),
+);
+
 export default defineNuxtConfig({
+  appConfig: { newsPhotos },
   // Habilita las herramientas de desarrollo
   devtools: { enabled: true },
 
@@ -66,6 +75,7 @@ export default defineNuxtConfig({
         { rel: "manifest", href: "/site.webmanifest", key: "manifest" },
         { rel: "alternate", type: "text/plain", href: "/llms.txt", title: "LLMs.txt" },
         { rel: "preconnect", href: "https://fonts.googleapis.com" },
+        { rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: "" },
         {
           rel: "stylesheet",
           href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap",
@@ -109,6 +119,7 @@ export default defineNuxtConfig({
   routeRules: {
     // Panel mod: solo en el navegador (los datos llegan con el token, nunca en el HTML)
     "/mod": { ssr: false, headers: { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store" } },
+    "/redaccion": { ssr: false, headers: { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store" } },
     "/frames/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/imagenes del juego/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/icons/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },

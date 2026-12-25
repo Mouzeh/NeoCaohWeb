@@ -12,10 +12,18 @@ const eras = computed(() =>
     sets: EDITIONS.filter((e) => e.era === era),
   })),
 );
+
+const root = ref<HTMLElement | null>(null);
+useGsap((mm) => {
+  mm.add(MOTION_OK, () => {
+    revealOnScroll(".sec-head", { y: 30 });
+    revealOnScroll(".ed-card");
+  });
+}, root);
 </script>
 
 <template>
-  <section class="relative bg-night text-white px-6 md:px-[6vw] py-24 overflow-hidden">
+  <section ref="root" class="relative bg-night text-white px-6 md:px-[6vw] py-24 overflow-hidden">
     <div class="max-w-[1300px] mx-auto">
       <div class="sec-head mb-10">
         <span class="sec-head-sub text-aqua">
@@ -36,7 +44,7 @@ const eras = computed(() =>
       </p>
 
       <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div v-for="g in eras" :key="g.era" class="rounded-[24px] bg-panel p-6 ring-1 ring-white/[0.06]">
+        <div v-for="g in eras" :key="g.era" class="ed-card spot relative rounded-[24px] bg-panel p-6 ring-1 ring-white/[0.06]">
           <h3 class="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-aqua">{{ g.label }}</h3>
           <ul class="mt-4 space-y-2.5">
             <li v-for="s in g.sets" :key="s.name" class="flex items-baseline gap-2">
@@ -59,7 +67,7 @@ const eras = computed(() =>
         <li
           v-for="f in FORMATS"
           :key="f.id"
-          class="relative rounded-[24px] bg-panel p-6 pl-7 ring-1 ring-white/[0.06] overflow-hidden"
+          class="ed-card spot relative rounded-[24px] bg-panel p-6 pl-7 ring-1 ring-white/[0.06] overflow-hidden"
         >
           <span class="absolute left-0 top-0 bottom-0 w-1.5" :style="{ background: f.color }" aria-hidden="true" />
           <span

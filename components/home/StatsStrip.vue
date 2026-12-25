@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import gsap from "gsap";
-import { cards, energyMeta } from "~/data/cards";
+import { energyMeta } from "~/data/cards";
 import { SITE } from "~/data/site";
 
 // Cifras en vivo del servidor del juego + ranking y cartas más usadas
@@ -65,7 +65,10 @@ watch(
 useGsap((mm) => {
   mm.add(MOTION_OK, () => {
     // La cinta corre sin fin: el contenido va duplicado y se mueve media pista
-    gsap.to(track.value, { xPercent: -50, duration: 40, ease: "none", repeat: -1 });
+    playInView(
+      gsap.to(track.value, { xPercent: -50, duration: 40, ease: "none", repeat: -1 }),
+      root.value!,
+    );
     gsap.from(".live-ribbon", {
       scaleX: 0,
       transformOrigin: "left center",
@@ -118,7 +121,7 @@ useGsap((mm) => {
       <div
         v-for="s in stats"
         :key="s.key"
-        class="stat-cell relative overflow-hidden rounded-[22px] p-5 md:p-6"
+        class="stat-cell spot relative overflow-hidden rounded-[22px] p-5 md:p-6"
         :class="s.dot ? 'bg-indigo' : 'bg-panel'"
       >
         <div class="flex items-start justify-between gap-3">

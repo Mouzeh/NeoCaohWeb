@@ -1,72 +1,84 @@
 <script setup lang="ts">
-defineProps<{
-  post: {
-    _path: string
-    title: string
-    description?: string
-    date: string
-    tag?: string
-    image?: string
-  }
-  featured?: boolean
-}>()
+import type { NewsCard } from "~/composables/useNews";
+import { topicColor, type Lang } from "~/data/topics";
 
-// Fecha "YYYY-MM-DD" a mediodía local para evitar el desfase por zona horaria
-const formatDate = (d: string) =>
-  new Date(`${d}T12:00:00`).toLocaleDateString('es-CL', { day: '2-digit', month: 'short', year: 'numeric' })
+const props = defineProps<{ post: NewsCard; featured?: boolean; lang?: Lang }>();
+const lang = computed<Lang>(() => props.lang ?? (props.post._path.startsWith("/en/") ? "en" : "es"));
+const date = computed(() => formatNewsDate(props.post.date, lang.value, true));
 </script>
 
 <template>
   <NuxtLink
     :to="post._path"
-    class="group grid no-underline rounded-[26px] overflow-hidden bg-panel transition-transform duration-500 hover:-translate-y-2"
-    :class="featured ? 'lg:grid-cols-[1.35fr_1fr]' : ''"
+    class="card group flex flex-col no-underline rounded-[26px] p-2.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua"
+    :class="featured ? 'lg:grid lg:grid-cols-[1.3fr_1fr]' : ''"
+    :style="{ '--c': topicColor(post.topic) }"
   >
-    <!-- Portada -->
-    <div
-      class="relative overflow-hidden bg-indigo"
-      :class="featured ? 'aspect-[16/10] lg:aspect-auto lg:min-h-[420px]' : 'aspect-[16/10]'"
-    >
-      <span class="stripes absolute inset-y-0 left-0 w-1/3 text-white/[0.06]" aria-hidden="true" />
-      <img
-        v-if="post.image"
-        :src="post.image"
-        :alt="post.title"
-        class="absolute inset-0 w-full h-full object-contain p-6 transition-transform duration-700 group-hover:scale-[1.06]"
-        :class="post.image.includes('imagenes del juego') ? '!object-cover !p-0' : ''"
-        loading="lazy"
-      />
-      <span v-else class="absolute inset-0 grid place-items-center text-white/40">
-        <AppIcon name="news" class="w-14 h-14" />
-      </span>
-      <span
-        v-if="post.tag"
-        class="absolute top-4 left-4 px-3 py-1 rounded-full bg-night text-white font-display font-bold uppercase tracking-[0.18em] text-[0.7rem]"
-      >
-        {{ post.tag }}
-      </span>
-    </div>
-
-    <!-- Texto -->
-    <div class="flex flex-col p-6 md:p-8" :class="featured ? 'lg:justify-center lg:p-12' : ''">
-      <p class="font-mono text-[0.68rem] tracking-[0.2em] uppercase text-aqua">
-        {{ formatDate(post.date) }}
-      </p>
-      <h3
-        class="font-display font-black italic uppercase leading-[0.95] text-white mt-3 transition-colors group-hover:text-aqua"
-        :class="featured ? 'text-[2.4rem] md:text-[3.2rem]' : 'text-[1.7rem]'"
+    <BlogPostCover
+      :title="post.title"
+      :image="post.image"
+      :cover="post.cover"
+      :topic="post.topic"
+      :eager="featured"
+      class="w-full aspect-[16/10] rounded-[18px]"
+      :class="featured ? 'lg:aspect-auto lg:min-h-[430px]' : ''"
+    />
+    <div class="flex flex-1 flex-col px-4 pt-5 pb-3" :class="featured ? 'lg:px-10 lg:pt-9 lg:pb-6' : ''">
+      <BlogTopicTag :topic="post.topic" :label="post.tag" :lang="lang" class="self-start" />
+      <component
+        :is="featured ? 'h2' : 'h3'"
+        class="font-display font-extrabold leading-[1.08] text-white mt-4 [text-wrap:pretty]"
+        :class="featured ? 'text-[2.1rem] md:text-[2.9rem] lg:mt-6' : 'text-[1.7rem]'"
       >
         {{ post.title }}
-      </h3>
-      <p v-if="post.description" class="mt-4 text-white/60 leading-relaxed" :class="featured ? '' : 'text-sm line-clamp-2'">
+      </component>
+      <p v-if="post.description" class="mt-3 text-white/70 leading-relaxed" :class="featured ? 'text-lg' : 'line-clamp-2'">
         {{ post.description }}
       </p>
-      <span
-        class="inline-flex items-center gap-2 mt-6 font-display font-bold uppercase tracking-[0.15em] text-sm text-white/80 group-hover:text-aqua transition-colors"
-      >
-        Leer más
-        <AppIcon name="arrow-right" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-      </span>
+      <div class="mt-auto pt-6 flex items-center justify-between gap-4">
+        <p class="text-[0.9rem] leading-snug text-white/65">
+          <time :datetime="post.date">{{ date }}</time>
+          <span v-if="post.author" class="block text-white/85">{{ lang === "en" ? "By" : "Por" }} {{ post.author }}</span>
+        </p>
+        <span class="go" aria-hidden="true"><AppIcon name="arrow-right" class="w-4 h-4" /></span>
+      </div>
     </div>
   </NuxtLink>
 </template>
+
+<style scoped>
+.card {
+  background: #1b1644;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.07);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s, box-shadow 0.35s;
+}
+.go {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.09);
+  transition: background-color 0.3s, color 0.3s, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (hover: hover) {
+  .card:hover {
+    background: #231d58;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 45%, transparent);
+  }
+  .card:hover .go {
+    background: var(--c);
+    color: #100d26;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover {
+    transform: translateY(-6px);
+  }
+  .card:hover .go {
+    transform: translateX(3px);
+  }
+}
+</style>

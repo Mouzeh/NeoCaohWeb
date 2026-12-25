@@ -25,7 +25,10 @@ useGsap((mm) => {
       ),
     );
     // Arranca "lejos" del inicio para poder invertir sin topar con el tiempo 0
-    tweens.forEach((t) => t.totalTime(t.duration() * 200));
+    tweens.forEach((t) => {
+      t.totalTime(t.duration() * 200);
+      playInView(t, root.value!);
+    });
 
     // La velocidad del scroll acelera (o invierte) la marquesina
     ScrollTrigger.create({

@@ -2,18 +2,20 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const links = [
+const allLinks = [
   { label: "Inicio", to: "/" },
   { label: "Cartas", to: "/cartas" },
   { label: "Mazos", to: "/mazos" },
   { label: "Ranking", to: "/ranking" },
-  { label: "Hipódromo", to: "/estadio" },
+  { label: "Hipódromo", to: "/estadio", auth: true },
   { label: "Noticias", to: "/blog" },
   { label: "Descargar", to: "/descargar" },
 ];
 
 const route = useRoute();
 const { player } = useAccount();
+// El Hipódromo solo se muestra con sesión iniciada
+const links = computed(() => allLinks.filter((l) => !l.auth || player.value));
 const navRef = ref<HTMLElement | null>(null);
 const listRef = ref<HTMLElement | null>(null);
 const pillRef = ref<HTMLElement | null>(null);
@@ -47,11 +49,17 @@ function movePill(target?: HTMLElement | null, instant = false) {
 }
 
 let hideTrigger: ScrollTrigger | undefined;
+let navHidden = false;
+
+function onKey(e: KeyboardEvent) {
+  if (e.key === "Escape") menuOpen.value = false;
+}
 
 onMounted(() => {
   nextTick(() => movePill(null, true));
   document.fonts?.ready.then(() => movePill(null, true));
   window.addEventListener("resize", onResize);
+  window.addEventListener("keydown", onKey);
 
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -63,8 +71,10 @@ onMounted(() => {
       scrolled.value = self.scroll() > 40;
       if (menuOpen.value) return;
       const hide = self.direction === 1 && self.scroll() > 240;
+      if (hide === navHidden) return; // sin crear un tween por cada evento de scroll
+      navHidden = hide;
       gsap.to(navRef.value, {
-        yPercent: hide ? -160 : 0,
+        yPercent: hide ? -240 : 0,
         duration: 0.45,
         ease: "power3.out",
         overwrite: "auto",
@@ -76,6 +86,8 @@ onMounted(() => {
 onBeforeUnmount(() => {
   hideTrigger?.kill();
   window.removeEventListener("resize", onResize);
+  window.removeEventListener("keydown", onKey);
+  document.documentElement.style.overflow = "";
 });
 
 function onResize() {
@@ -90,11 +102,15 @@ watch(
   },
 );
 
+// Al entrar o salir de la cuenta cambia el ancho de la lista
+watch(player, () => nextTick(() => movePill(null, true)));
+
 // Menú móvil
 watch(menuOpen, (open) => {
   const menu = menuRef.value;
   if (!menu) return;
   document.documentElement.style.overflow = open ? "hidden" : "";
+  gsap.killTweensOf([menu, ...menu.querySelectorAll(".m-link")]);
   if (open) {
     gsap.set(menu, { display: "flex" });
     gsap
@@ -104,14 +120,15 @@ watch(menuOpen, (open) => {
         { clipPath: "polygon(0 0, 100% 0, 100% 0, 0 0)" },
         {
           clipPath: "polygon(0 0, 100% 0, 100% 100%, 0 100%)",
-          duration: 0.6,
+          duration: 0.45,
           ease: "power4.inOut",
         },
       )
-      .from(
+      .fromTo(
         menu.querySelectorAll(".m-link"),
-        { yPercent: 110, duration: 0.6, stagger: 0.07, ease: "power3.out" },
-        "-=0.2",
+        { yPercent: 110 },
+        { yPercent: 0, duration: 0.5, stagger: 0.04, ease: "power3.out" },
+        "-=0.25",
       );
   } else {
     gsap.to(menu, {
@@ -156,7 +173,8 @@ watch(menuOpen, (open) => {
           <NuxtLink
             :to="link.to"
             :data-active="isActive(link.to)"
-            class="nav-link relative z-[1] flex items-center gap-2 h-10 px-2 lg:px-3 xl:px-4 font-display font-bold uppercase tracking-[0.06em] xl:tracking-[0.08em] text-[0.9rem] xl:text-[0.95rem] whitespace-nowrap no-underline transition-colors duration-300"
+            :class="player ? 'px-1.5 lg:px-2 xl:px-3' : 'px-2 lg:px-3 xl:px-4'"
+            class="nav-link relative z-[1] flex items-center gap-2 h-10 font-display font-bold uppercase tracking-[0.06em] xl:tracking-[0.08em] text-[0.9rem] xl:text-[0.95rem] whitespace-nowrap no-underline transition-colors duration-300"
             @mouseenter="movePill($event.currentTarget as HTMLElement)"
           >
             {{ link.label }}
@@ -174,21 +192,25 @@ watch(menuOpen, (open) => {
       <div class="flex items-center gap-2">
         <NuxtLink
           to="/donar"
-          class="hidden lg:inline-flex items-center gap-2 h-10 px-4 rounded-full border border-white/15 text-white font-display font-bold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:border-[#FF6B8B] hover:text-[#FF6B8B]"
-          :class="isActive('/donar') ? '!border-[#FF6B8B] !text-[#FF6B8B]' : ''"
+          data-magnetic
+          class="items-center gap-2 h-10 px-4 rounded-full border border-white/15 text-white font-display font-bold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:border-[#FF6B8B] hover:text-[#FF6B8B]"
+          :class="[player ? 'hidden min-[1100px]:inline-flex' : 'hidden lg:inline-flex', isActive('/donar') ? '!border-[#FF6B8B] !text-[#FF6B8B]' : '']"
         >
           <AppIcon name="heart" class="w-4 h-4" />
-          Donar
+          <!-- Con sesión hay un enlace más y el nombre: aquí queda sólo el corazón -->
+          <span :class="player ? 'sr-only' : ''">Donar</span>
         </NuxtLink>
         <NuxtLink
           :to="player ? '/cuenta' : '/entrar'"
-          class="hidden md:inline-flex items-center h-10 px-4 max-w-[160px] rounded-full border border-white/15 text-white font-display font-bold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:border-aqua hover:text-aqua"
+          data-magnetic
+          class="hidden md:inline-flex items-center h-10 px-4 max-w-[110px] xl:max-w-[150px] rounded-full border border-white/15 text-white font-display font-bold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:border-aqua hover:text-aqua"
           :class="isActive('/cuenta') || isActive('/entrar') || isActive('/registro') ? '!border-aqua !text-aqua' : ''"
         >
           <span class="truncate">{{ player ? player.username : "Entrar" }}</span>
         </NuxtLink>
         <NuxtLink
           to="/play"
+          data-magnetic
           class="hidden sm:max-md:inline-flex lg:inline-flex items-center gap-2 h-10 px-5 whitespace-nowrap rounded-full bg-aqua text-night font-display font-extrabold text-[0.9rem] tracking-[0.1em] uppercase no-underline transition-colors hover:bg-white"
         >
           <span class="w-0 h-0 border-y-[5px] border-y-transparent border-l-[8px] border-l-night" aria-hidden="true" />
@@ -199,7 +221,8 @@ watch(menuOpen, (open) => {
           type="button"
           class="md:hidden w-11 h-11 rounded-full bg-white/10 grid place-items-center"
           :aria-expanded="menuOpen"
-          aria-label="Abrir menú"
+          :aria-label="menuOpen ? 'Cerrar menú' : 'Abrir menú'"
+          data-magnetic
           @click="menuOpen = !menuOpen"
         >
           <span class="relative block w-5 h-3">
@@ -220,14 +243,14 @@ watch(menuOpen, (open) => {
   <!-- Menú móvil -->
   <div
     ref="menuRef"
-    class="fixed inset-0 z-[790] bg-indigo hidden flex-col justify-between px-6 pt-28 pb-10 md:hidden"
+    class="fixed inset-0 z-[790] bg-indigo hidden flex-col justify-between gap-6 overflow-y-auto px-6 pt-28 pb-10 md:hidden"
   >
     <span class="stripes absolute right-0 top-0 w-1/3 h-full text-white/[0.06]" aria-hidden="true" />
     <ul class="relative list-none space-y-2">
       <li v-for="(link, i) in links" :key="link.to" class="overflow-hidden">
         <NuxtLink
           :to="link.to"
-          class="m-link flex items-baseline gap-4 font-display font-black italic text-[2.8rem] leading-[1.1] uppercase text-white no-underline"
+          class="m-link flex items-baseline gap-4 font-display font-black italic text-[min(2.8rem,6svh)] leading-[1.1] uppercase text-white no-underline"
           :class="isActive(link.to) ? 'text-aqua' : ''"
         >
           <span class="font-mono text-xs font-normal text-white/50">0{{ i + 1 }}</span>

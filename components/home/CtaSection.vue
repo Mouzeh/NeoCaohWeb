@@ -27,12 +27,10 @@ useGsap((mm) => {
       ease: "power3.out",
       scrollTrigger: { trigger: root.value, start: "top 55%" },
     });
-    gsap.to(".cta-sparkle", {
-      rotate: 360,
-      duration: 12,
-      ease: "none",
-      repeat: -1,
-    });
+    playInView(
+      gsap.to(".cta-sparkle", { rotate: 360, duration: 12, ease: "none", repeat: -1 }),
+      root.value!,
+    );
   });
 }, root);
 </script>

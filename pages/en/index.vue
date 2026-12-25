@@ -63,6 +63,7 @@ const LINKS = [
   { to: "/descargar", label: "Download", sub: "Windows · Mac · Android" },
   { to: "/cartas", label: "Card database", sub: "HP, attacks, weaknesses" },
   { to: "/mazos", label: "Community decks", sub: "Rate & copy decks" },
+  { to: "/en/blog", label: "News & guides", sub: "TCG, games, retro decks" },
   { to: "/ranking", label: "Leaderboard", sub: "Top players live" },
   { to: "/jugadores", label: "Players", sub: "Newest trainers" },
 ];

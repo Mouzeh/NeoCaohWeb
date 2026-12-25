@@ -12,7 +12,8 @@ export type Player = {
   tier?: string;
   bp_level: number;
   bp_xp: number;
-  role?: string;
+  role?: number;
+  reporter?: boolean; // rango Reportero: puede escribir noticias en /redaccion
   inventory?: Record<string, number>;
   decks?: { slot: number; name: string; cards: string[] }[];
   deck_slots?: number;
@@ -78,8 +79,8 @@ export function useAccount() {
     player.value = res.player;
     try {
       // Copia liviana (sin inventario ni mazos) para abrir sin conexión
-      const { id, username, avatar_id, role, coins, gems, elo, rank, bp_level, bp_xp } = res.player;
-      localStorage.setItem(PLAYER_KEY, JSON.stringify({ id, username, avatar_id, role, coins, gems, elo, rank, bp_level, bp_xp }));
+      const { id, username, avatar_id, role, reporter, coins, gems, elo, rank, bp_level, bp_xp } = res.player;
+      localStorage.setItem(PLAYER_KEY, JSON.stringify({ id, username, avatar_id, role, reporter, coins, gems, elo, rank, bp_level, bp_xp }));
     } catch {}
   }
 

@@ -32,12 +32,12 @@ export function usePageIntro(
     pending.value = false;
 
     tl = gsap
-      .timeline({ delay: 0.1, defaults: { ease: "power3.out" } })
-      .to(q(".ix-line > span"), { yPercent: 0, duration: 1.1, stagger: 0.1 })
+      .timeline({ defaults: { ease: "power3.out" } })
+      .to(q(".ix-line > span"), { yPercent: 0, duration: 0.8, stagger: 0.07 })
       .to(
         q(".ix-fade"),
-        { autoAlpha: 1, y: 0, duration: 0.9, stagger: 0.07 },
-        "-=0.75",
+        { autoAlpha: 1, y: 0, duration: 0.6, stagger: 0.05 },
+        "-=0.6",
       );
     extra?.(tl, q);
   });

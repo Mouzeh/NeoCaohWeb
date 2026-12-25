@@ -11,9 +11,9 @@ const STATIC_PAGES: { path: string; priority: string; changefreq: string }[] = [
   { path: "/cartas", priority: "0.8", changefreq: "weekly" },
   { path: "/mazos", priority: "0.8", changefreq: "daily" },
   { path: "/ranking", priority: "0.7", changefreq: "daily" },
-  { path: "/estadio", priority: "0.7", changefreq: "daily" },
   { path: "/jugadores", priority: "0.6", changefreq: "daily" },
-  { path: "/blog", priority: "0.7", changefreq: "weekly" },
+  { path: "/blog", priority: "0.8", changefreq: "daily" },
+  { path: "/en/blog", priority: "0.8", changefreq: "daily" },
   { path: "/registro", priority: "0.6", changefreq: "monthly" },
   { path: "/donar", priority: "0.4", changefreq: "monthly" },
   { path: "/contacto", priority: "0.4", changefreq: "monthly" },
@@ -26,6 +26,8 @@ const STATIC_PAGES: { path: string; priority: string; changefreq: string }[] = [
 const ALTERNATES: Record<string, { es: string; en: string }> = {
   "/": { es: "/", en: "/en" },
   "/en": { es: "/", en: "/en" },
+  "/blog": { es: "/blog", en: "/en/blog" },
+  "/en/blog": { es: "/blog", en: "/en/blog" },
 };
 
 type Url = { loc: string; lastmod?: string; priority?: string; changefreq?: string; alt?: { es: string; en: string } };
@@ -37,7 +39,9 @@ const isoDate = (s?: string) => {
 };
 
 export default defineEventHandler(async (event) => {
-  const posts = await serverQueryContent(event, "blog").only(["_path", "date"]).find();
+  const posts = (
+    await Promise.all([serverQueryContent(event, "blog"), serverQueryContent(event, "en", "blog")].map((q) => q.only(["_path", "date", "alt"]).find()))
+  ).flat() as { _path: string; date: string; alt?: string }[];
 
   const api = useRuntimeConfig().public.gameApi as string;
   const decks = await $fetch<{ decks: { code: string; updated_at: string }[] }>(`${api}/api/community-decks/sitemap`, {
@@ -46,9 +50,18 @@ export default defineEventHandler(async (event) => {
     .then((r) => r.decks)
     .catch(() => []);
 
+  // Notas de los Reporteros
+  const news = await $fetch<{ posts: { slug: string; lang: string; updated_at: string }[] }>(`${api}/api/news`, { timeout: 5000 })
+    .then((r) => r.posts ?? [])
+    .catch(() => []);
+
+  const altOf = (p: { _path: string; alt?: string }) =>
+    p.alt ? (p._path.startsWith("/en/") ? { es: p.alt, en: p._path } : { es: p._path, en: p.alt }) : undefined;
+
   const urls: Url[] = [
     ...STATIC_PAGES.map((p) => ({ loc: SITE.url + p.path, priority: p.priority, changefreq: p.changefreq, alt: ALTERNATES[p.path] })),
-    ...posts.map((p) => ({ loc: SITE.url + p._path, lastmod: isoDate(p.date), priority: "0.6", changefreq: "monthly" })),
+    ...posts.map((p) => ({ loc: SITE.url + p._path, lastmod: isoDate(p.date), priority: "0.6", changefreq: "monthly", alt: altOf(p) })),
+    ...news.map((p) => ({ loc: `${SITE.url}${p.lang === "en" ? "/en/blog" : "/blog"}/${p.slug}`, lastmod: isoDate(p.updated_at), priority: "0.6", changefreq: "monthly" })),
     ...decks.map((d) => ({ loc: `${SITE.url}/mazos/${d.code}`, lastmod: isoDate(d.updated_at), priority: "0.5", changefreq: "weekly" })),
   ];
 

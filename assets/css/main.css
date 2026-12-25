@@ -64,10 +64,10 @@ body {
     @apply relative inline-flex items-center justify-center gap-3 overflow-hidden
            font-display font-extrabold text-[0.95rem] tracking-[0.12em] uppercase
            px-8 py-4 rounded-full no-underline
-           transition-[transform,background-color,color,border-color] duration-300
+           transition-[background-color,color,border-color] duration-300
            focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua focus-visible:ring-offset-2 focus-visible:ring-offset-night;
   }
-  .btn-base:hover { transform: translateY(-2px); }
+  /* El movimiento (imán y pulsación) lo pone GSAP en plugins/micro.client.ts */
 
   .btn-primary {
     @apply btn-base bg-aqua text-night hover:bg-white;
@@ -178,7 +178,6 @@ body {
   }
   .btn-base:disabled {
     @apply opacity-60 cursor-not-allowed;
-    transform: none;
   }
   .auth-link {
     @apply font-medium text-sm text-aqua underline-offset-4 decoration-aqua/50 hover:underline
@@ -198,18 +197,25 @@ body {
 }
 
 /* ── Contenido de posts (Markdown) ─────────────────── */
+.post-body { color: rgba(255, 255, 255, 0.86); font-size: 1.125rem; line-height: 1.75; }
 .post-body h2,
 .post-body h3 {
   font-family: 'Barlow Condensed', sans-serif;
-  font-style: italic;
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: 0.01em;
-  line-height: 1;
+  font-weight: 800;
+  line-height: 1.1;
+  text-wrap: balance;
+  scroll-margin-top: 6.5rem;
 }
-.post-body h2 { font-size: 2.4em; }
-.post-body h3 { font-size: 1.6em; color: var(--aqua); }
-.post-body a { color: var(--aqua); text-underline-offset: 3px; }
+.post-body h2 { font-size: 2.1em; margin-top: 1.4em; margin-bottom: 0.5em; }
+.post-body h3 { font-size: 1.5em; margin-top: 1.6em; }
+.post-body > :first-child > :first-child { margin-top: 0; }
+.post-body h2 a, .post-body h3 a { color: inherit; text-decoration: none; }
+.post-body a { color: var(--aqua); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.post-body li { margin: 0.45em 0; }
+/* Tablas anchas: se desplazan solas en el teléfono */
+.post-body table { display: block; overflow-x: auto; font-size: 0.92em; line-height: 1.5; }
+.post-body th { font-weight: 600; color: #fff; }
+.post-body th, .post-body td { min-width: 8.5rem; padding: 0.7em 1em 0.7em 0; vertical-align: top; }
 .post-body blockquote {
   border-left: 4px solid var(--aqua);
   background: rgba(255, 255, 255, 0.04);
@@ -265,17 +271,19 @@ body {
   }
 }
 
-/* ── Reveal (animado con GSAP en useReveal) ────────── */
-.reveal {
-  opacity: 0;
-  transform: translateY(32px);
-}
-.reveal.is-visible {
-  opacity: 1;
-  transform: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; }
+/* ── Luz que sigue al cursor (plugins/micro.client.ts) ─ */
+@media (hover: hover) and (pointer: fine) {
+  .spot::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(260px circle at var(--sx, 50%) var(--sy, 50%), rgba(95, 227, 210, 0.16), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .spot:hover::after { opacity: 1; }
 }
 
 /* ── Scrollbar ─────────────────────────────────────── */

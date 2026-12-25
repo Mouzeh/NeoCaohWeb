@@ -66,7 +66,7 @@ useGsap((mm) => {
       scrollTrigger: {
         trigger: root.value,
         start: "top top",
-        end: () => "+=" + distance(),
+        end: () => "+=" + distance() * 0.75,
         pin: true,
         scrub: 0.8,
         invalidateOnRefresh: true,
@@ -79,7 +79,7 @@ useGsap((mm) => {
       scrollTrigger: {
         trigger: root.value,
         start: "top top",
-        end: () => "+=" + distance(),
+        end: () => "+=" + distance() * 0.75,
         scrub: true,
       },
     });
@@ -135,7 +135,7 @@ useGsap((mm) => {
             <span class="stripes w-8 h-5 text-indigo" />
             Características
           </span>
-          <h2 class="sec-head-big text-night">features</h2>
+          <h2 class="sec-head-big lg:!text-[min(8vw,8rem)] text-night">features</h2>
         </div>
         <p class="mt-8 max-w-[380px] text-night/70 leading-relaxed">
           Todo lo que necesitas para jugar el TCG retro como en los viejos
@@ -153,7 +153,7 @@ useGsap((mm) => {
       <article
         v-for="f in features"
         :key="f.n"
-        class="feat-panel group relative shrink-0 lg:w-[min(64vw,880px)]"
+        class="feat-panel group relative shrink-0 lg:w-[min(64vw,880px,calc((100svh-260px)*1.78))]"
       >
         <div class="flex items-end gap-4 mb-5">
           <span
@@ -195,7 +195,7 @@ useGsap((mm) => {
 
     <!-- Barra de progreso -->
     <div
-      class="hidden lg:block absolute left-[6vw] right-[6vw] bottom-[calc(6vw+1.5rem)] h-[3px] bg-night/10 rounded-full overflow-hidden"
+      class="hidden lg:block absolute left-[6vw] right-[6vw] bottom-7 h-[3px] bg-night/10 rounded-full overflow-hidden"
       aria-hidden="true"
     >
       <div class="feat-progress h-full bg-indigo origin-left scale-x-0" />
