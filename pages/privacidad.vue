@@ -13,6 +13,7 @@ const sections = [
       'Tu nombre de entrenador, que es público.',
       'Tu correo, que no mostramos a otros jugadores.',
       'Tu contraseña cifrada: no podemos leerla.',
+      'Tu cumpleaños, si decides ponerlo: sólo el día y el mes, sin el año. No lo mostramos a otros jugadores y puedes quitarlo cuando quieras. Lo usa la carta «_____’s Pikachu», así que si la juegas ese día, tu rival puede notarlo.',
     ],
   },
   {
