@@ -1,156 +1,156 @@
 #42
-- Sólo reduce el daño de ataques: no sirve para borrar contadores movidos con Damage Swap. {1}
-- Contra Stare, primero se reduce el daño y después se apaga el poder. {2}
+- Reduce a la mitad sólo el daño de ataques. Pasarle contadores a Kabuto con Damage Swap no los reduce. {1}
+- Si lo ataca Stare, primero se reduce el daño y después se le apaga el poder. {2}
 #43
-- Mientras está Activo, Energy Removal no puede quitarle Energías. {1}
-- No evita los costos: si pagas Super Energy Removal o Lightning Cube con sus Energías, las descartas igual. {2,8}
-- PlusPower, Defender o Sabrina's ESP en el otro Pokémon funcionan, porque afectan a ese Pokémon y no al legendario. Goop Gas Attack no le hace nada mientras está Activo. {3,4}
-- Con Double Gust cambia el Activo rival, pero el tuyo se queda. {5}
-- Descarta los Entrenadores que tenga unidos sólo cuando está Activo. Un Ditto con Gold Berry que lo copia también la pierde. {6,7}
+- Mientras el Pokémon con Legendary Body está Activo, Energy Removal no puede quitarle Energías. {1}
+- No te libra de pagar costos. Si juegas Super Energy Removal o usas Lightning Cube y pagas con las Energías de este Pokémon, las descartas igual. {2,8}
+- PlusPower, Defender o Sabrina's ESP unidos al otro Activo funcionan, porque actúan sobre ese Pokémon y no sobre el legendario. Goop Gas Attack no le apaga el poder al legendario mientras está Activo. {3,4}
+- Si juegas Double Gust con este Pokémon como Activo, el rival cambia el suyo pero el tuyo se queda. {5}
+- Los Entrenadores que tenga unidos se descartan sólo mientras está Activo. Si un Ditto con Gold Berry copia a este Pokémon, también pierde la Gold Berry. {6,7}
 #44
 - Hay que unir una Energía Rayo desde la mano. Rainbow Energy no lo activa, porque sólo cuenta como Rayo cuando ya está en juego. {1}
 - No es opcional: se activa al unir la Energía. {2}
 #45
-- Es obligatorio mover la Energía Fuego, también cuando el cambio lo causa Switch o Double Gust. {1}
+- Cuando Magcargo pasa de Activo a la Banca, tienes que mover una de sus Energías Fuego al nuevo Activo. Es obligatorio también si lo cambian Switch o Double Gust. {1}
 #46
 - Para usar un ataque copiado hay que pagar su costo, con los mismos tipos de Energía. {1}
 #47
-- Se lanza una moneda por cada Slowking en juego. {1}
+- En NEOTCG, Slowking funciona sólo mientras está Activo, así que se lanza una sola moneda por Entrenador. El compendium habla de una moneda por cada Slowking en juego, también los de la Banca. {1}
 - El costo del Entrenador se paga antes de la moneda (los descartes de Computer Search o Item Finder). Lo que es efecto, como barajar la mano, no se hace si falla. {2,3}
 - Si sale cara, el Entrenador falla y va arriba del mazo de su dueño. {6}
-- Con Chaos Gym también en juego, primero se resuelven los efectos del jugador en turno. Si los dos efectos son del mismo jugador, él elige el orden. {4,5}
-- Si Chaos Gym le pasa tu Entrenador al rival, él paga el costo completo y no repite la moneda de Chaos Gym, pero tu Slowking todavía puede frenarlo. {6,7}
+- Si también está Chaos Gym, primero se lanza la moneda del efecto que controla el jugador en turno y después la del rival. Si los dos efectos son del mismo jugador, él elige el orden. {4,5}
+- Si un Entrenador tuyo falla por Chaos Gym y tu rival quiere usarlo, él paga el costo completo y no lanza otra vez por Chaos Gym. Si tu Slowking está Activo, todavía puede frenárselo. {6,7}
 #48
 - Mientras Light Dragonite está Activo, las Energías Especiales en juego dan sólo Incolora y pierden sus demás efectos. Una Double Colorless o un Electrode con Buzzap siguen dando 2. {1,2}
-- No cambia las cartas que están en el descarte. {14}
-- Lo que una Energía hace al jugarse desde la mano sí ocurre: curan Potion y Full Heal, y Rainbow hace su daño. {3,4,5}
-- Miracle Energy y Boost Energy no se descartan al final del turno si el poder está activo en ese momento, de cualquier lado de la mesa. {6,9}
-- Boost Energy se queda aunque el poder se apague en un turno posterior. También sirve para pagar la Retirada mientras el poder está activo. {7,8}
-- Si Light Dragonite queda KO, su Recycle Energy va al descarte. Si el KO es otro Activo y Light Dragonite entra después, Recycle vuelve a la mano. {10,11,12}
-- Ecogym no protege esas Energías, porque ahora son Incoloras. {13}
+- A las cartas que están en el descarte no las cambia: conservan su tipo. {14}
+- El efecto que una Energía hace en el momento de jugarla desde la mano sí ocurre: Potion Energy y Full Heal Energy curan, y Rainbow Energy hace su daño. {3,4,5}
+- Miracle Energy y Boost Energy no se descartan al final del turno si Light Dragonite está Activo en ese momento, sea tuyo o del rival. {6,9}
+- Si Boost Energy se salvó así, se queda aunque el poder se apague en un turno posterior. Y mientras el poder está activo, también sirve para pagar la Retirada. {7,8}
+- Si Light Dragonite queda KO, la Recycle Energy que tenía va al descarte. Si queda KO otro Activo y Light Dragonite entra a reemplazarlo, la Recycle Energy del que cayó vuelve a la mano, porque el poder aún no estaba activo. {10,11,12}
+- Ecogym no devuelve a la mano esas Energías Especiales, porque con este poder son Incoloras y Ecogym no protege Incoloras. {13}
 - Energy Burn no puede cambiar una Energía Especial mientras este poder está activo, pero sí una básica. {15}
-- Contra Photosynthesis manda el último en aplicarse, y primero va el del jugador en turno. En el turno de Oddish la Energía queda Incolora; en el turno rival, Planta. {16}
-- Si Drag Off lo trae como Activo, las Energías Oscuras del atacante ya no suman daño. {17}
+- En NEOTCG, las Energías de Erika's Oddish siguen siendo Planta por Photosynthesis aunque Light Dragonite esté Activo. El compendium da dos respuestas: una dice lo mismo y otra dice que en el turno de Oddish quedan Incoloras y en el turno rival, Planta. {16}
+- Si Dark Machoke lo trae como Activo con Drag Off, las Energías Oscuras de Dark Machoke dejan de sumar daño en ese mismo ataque. {17}
 #49
-- Traer un Pokémon de la Banca al lugar del Activo cuenta como afectar al Activo. Por eso Pull In no funciona contra este Mew, ni contra Suicune con Crystal Body ni contra uno con Agility. {1}
-- Un Rapid Spin de un Pokémon evolucionado tampoco lo cambia. Si Mew está en la Banca, puedes elegirlo y así no hay cambio. {5,6}
-- No protege a la Banca. {2}
-- Feint Attack y Swift le hacen daño igual. {3,4}
+- Neutral Shield también impide que un ataque de un Pokémon evolucionado cambie a Mew por otro de la Banca. Por eso Pull In no puede cambiarlo, como tampoco a Suicune con Crystal Body ni a un Pokémon bajo Agility. {1}
+- Rapid Spin de un Pokémon evolucionado tampoco lo cambia. Y si tienes a Mew en la Banca cuando te atacan con Rapid Spin, puedes elegirlo a él: como no puede ser movido, tu Activo se queda. {5,6}
+- Protege sólo a Mew. Si el ataque daña a tu Banca, ese daño se hace igual. {2}
+- Feint Attack y Swift atraviesan este poder y le hacen daño igual. {3,4}
 #50
 - Si Mankey sale de juego y vuelve, puede usar Peek otra vez. {1}
-- Dos Mankey miran dos veces la misma carta, no las dos primeras del mazo. {2}
+- Si tienes dos Mankey y usas los dos Peek para mirar un mazo, ves dos veces la misma carta de arriba, no las dos primeras. {2}
 #51
-- El efecto termina al evolucionar. {1}
-- Una Double Colorless unida a él cuenta como Planta y puede moverse con Energy Trans, pero vuelve a ser Incolora al llegar. {2}
-- Rainbow, Potion y Full Heal conservan sus efectos, igual que la Energía Oscura con su daño: sólo cambia el tipo que dan. {3,5}
-- Un ruling dice que gana a Miraculous Wind, como Dark Aura. Otro más detallado dice que depende de quién tenga el turno: mira ese poder. {4}
+- Cuando Oddish evoluciona, el poder termina y las Energías vuelven a su tipo. {1}
+- Una Double Colorless unida a Oddish cuenta como Planta, así que Energy Trans puede moverla. Al llegar al otro Pokémon vuelve a ser Incolora. {2}
+- Sólo cambia el tipo que dan las Energías, no sus otros efectos: Rainbow, Potion y Full Heal hacen lo suyo, y la Energía Oscura sigue poniéndole su contador entre turnos. {3,5}
+- En NEOTCG, si Light Dragonite está Activo con Miraculous Wind, las Energías de Oddish siguen siendo Planta. Un ruling dice lo mismo y otro dice que depende de quién tenga el turno: mira Miraculous Wind. {4}
 #52
-- No es un ataque, así que no se lanza por Agility ni por la regla del Bebé. Aun así ocupa tu ataque y termina el turno, por lo que sólo un Elekid puede usarlo. {1,2}
-- La Energía Oscura no le suma daño, pero la Metal sí le resta 10. {3,4}
+- No es un ataque, así que no se lanza moneda por Agility ni por la regla del Bebé. Aun así reemplaza a tu ataque y termina el turno: aunque tengas varios Elekid, sólo uno puede usarlo. {1,2}
+- Si Elekid tiene una Energía Oscura, no suma daño, porque sólo suma a ataques. Si tiene una Energía Metal, sí resta 10, porque reduce cualquier daño que haga. {3,4}
 #53
-- Este poder sigue el mismo orden que Flee y Teleport Blast: primero el daño, luego el poder y al final los demás efectos. {1}
-- La moneda se lanza aunque el mismo ataque la mande a la Banca o le apague el poder con Sputter. {2,4}
-- También se activa con daño de contraataques como Crosscounter. {3}
-- El veneno no lo apaga, porque la carta no menciona condiciones. {5}
+- Orden cuando atacan a Vileplume: primero recibe el daño, después se lanza la moneda de este poder y al final van los demás efectos del ataque. {1}
+- Por eso la moneda se lanza aunque ese mismo ataque mande a Vileplume a la Banca o le apague el poder, como Sputter. {2,4}
+- También se activa si Vileplume ataca y recibe daño de un contraataque como Crosscounter. {3}
+- Que Vileplume esté Envenenado no apaga el poder, porque la carta no menciona condiciones que lo apaguen. {5}
 #54
-- Sabrina's Alakazam no puede usar los ataques de las etapas anteriores de otro Pokémon a través de este poder. {1}
+- Este poder no se combina con Psylink: Sabrina's Alakazam no puede usar los ataques de las etapas anteriores de tus otros Pokémon Psíquicos. {1}
 #55
 - Es un poder siempre activo: no puedes decidir no usarlo. {1}
-- Impide jugar cualquier Evolución, incluso otro Aerodactyl o con Pokémon Breeder, mientras no tenga una Condición Especial. {2,4}
-- Poner un Básico sobre su Bebé es evolucionar y no se permite. Bajarlo directo a la Banca sí. {3}
+- Mientras Aerodactyl no tenga una Condición Especial, nadie puede jugar cartas de Evolución. Eso incluye a otro Aerodactyl y a las que se juegan con Pokémon Breeder. {2,4}
+- Poner un Básico sobre su Bebé, como Pikachu sobre Pichu, es evolucionar y no se permite. Bajar ese mismo Básico directo a la Banca sí. {3}
 - No frena las evoluciones que salen del mazo, como Chain Reaction o Rapid Evolution. {5}
 #56
-- Dos ataques son iguales sólo si coinciden en costo, nombre, daño y efecto. Alakazam no repite los iguales, pero sí tiene por separado un Mind Shock de 30 y otro de 40. Amnesia debe elegir uno de los dos. {1}
-- Puede copiar a un Venomoth que cambió a Psíquico. {2}
-- Cuando un ataque copiado nombra a su Pokémon, se lee «Sabrina's Alakazam». Con Fade Out vuelve él al mazo, Juxtapose cambia sus contadores y Synchronize cuenta sus Energías. {3,5,6}
-- No copia a un Pokémon oculto por Lt. Surge's Secret Plan: para mostrar el ataque habría que revelarlo y descartarlo. {4}
+- Alakazam no repite un ataque si dos de tus Pokémon tienen el mismo. Para que cuente como el mismo tienen que coincidir costo, nombre, daño y efecto: un Mind Shock de 30 y uno de 40 son ataques distintos, y Amnesia sólo puede bloquear uno. {1}
+- Puede usar los ataques de tu Venomoth si este cambió su tipo a Psíquico con Shift. {2}
+- Si el ataque copiado nombra a su Pokémon, léelo como «Sabrina's Alakazam». Con Fade Out vuelve a la mano Alakazam y no Gastly, Juxtapose intercambia los contadores de Alakazam y Synchronize cuenta las Energías de Alakazam. {3,5,6}
+- No puede usar los ataques de un Pokémon puesto boca abajo con Lt. Surge's Secret Plan. Para mostrar el ataque habría que voltear la carta, y si no es un Básico se descarta. {4}
 #57
 - Puedes unir todas las Energías Agua que quieras, mientras Blastoise no tenga una Condición Especial. {1}
-- Sirve sobre un Venomoth que ahora sea Agua. {2}
+- Puedes unirle Energías Agua a un Venomoth si en ese momento es de tipo Agua por Shift. {2}
 - Rainbow Energy no se puede unir así, porque en la mano no es Agua. {3}
-- Cada unión activa Conductivity y Trigger Poison. {4}
+- Cada Energía que unes así cuenta como unida desde la mano: activa Conductivity y Trigger Poison del rival. {4}
 #58
-- La carta no dice que el poder se apague, así que Envenenado no lo apaga. {1}
+- Que Gyarados esté Envenenado no apaga este poder, porque la carta no menciona condiciones que lo apaguen. {1}
 #59
 - Se puede usar Pokémon Breeder sobre Buried Fossil. {1}
 - Buried Fossil puede atacar, por ejemplo tras una involución. {2}
 #60
-- Sólo se activa si ya estaba Dormido cuando recibió el ataque. {1}
-- Envenenarlo no apaga el poder. {2}
-- Va antes que los demás efectos: antes del cambio de Baton Pass y antes de la Parálisis de Thundershock, que lo despierta. {3,4}
+- Snorlax tiene que estar Dormido desde antes del ataque. Si ese mismo ataque es el que lo duerme, el poder no se activa. {1}
+- Que esté Envenenado no apaga el poder, porque la carta no menciona condiciones que lo apaguen. {2}
+- Se activa apenas Snorlax recibe el daño, antes de los demás efectos del ataque. Por eso le pega a Ledian antes de que cambie con Baton Pass, y funciona aunque Thundershock lo Paralice y deje de estar Dormido. {3,4}
 #61
 - Se acumula: con dos Dodrio en la Banca, Clefable se retira gratis. {1,2}
-- No cambia el Costo de Retirada de la carta, sólo lo que pagas tú. Un Ditto rival no lo aprovecha. {3}
+- El descuento es para ti, no cambia el Costo de Retirada impreso en la carta. Por eso un Ditto rival que copia a tu Activo no se retira más barato. {3}
 #62
-- El Pokémon que entra así cuenta como Básico, por ejemplo para Strange Barrier. {1}
+- El Pokémon que entra con este poder cuenta como Básico. Por ejemplo, si ataca a Erika's Dratini, Strange Barrier limita su daño a 10. {1}
 #63
-- Impide atacar a los Bebés mientras Dark Feraligatr es el Defensor. Desde la Banca no. {2}
-- La moneda de la regla del Bebé se sigue lanzando, porque no es un Pokémon Power. {1,3}
+- Los Bebés no pueden atacar mientras Dark Feraligatr es el Defensor. Si está en la Banca, atacan con normalidad. {2}
+- Si Dark Feraligatr ataca a un Bebé, igual tiene que lanzar la moneda de la regla del Bebé: esa regla no es un Pokémon Power y Scare no la apaga. {1,3}
 #64
 - Puede usarse el mismo turno en que evolucionas a Ninetales. {1}
 - Unir una carta con Shapeshift no es evolucionar: Prehistoric Power no lo impide, y Devolution Beam y Hyper Devolution Spray no la quitan. {8,12,20}
-- Tampoco puedes usar Pokémon Breeder sobre Brock's Vulpix para otra línea. {7}
-- No puede usar los Poké-Bodies de la carta unida. Para Zzzap, Ninetales sigue teniendo un Pokémon Power. {2,3}
-- Si se apaga su poder (Condición Especial, Goop Gas Attack…), se descartan todas las cartas unidas. Miracle Berry no llega a tiempo, porque actúa entre turnos. {5,9,22}
-- Un Muk unido no apaga a Shapeshift. {11}
-- Envenenado sigue Envenenado al cambiar de forma. Desde 2002, además, el veneno impide usar el poder. {4}
-- El contador de color de Paint se mantiene. {6}
-- Puedes unir varias cartas, una por turno, pero sólo cuenta la última. Si la descartas, vuelve a ser Ninetales, no la anterior. {13,14}
-- Las demás cartas no cuentan, aunque Prehistoric Memory permite usar sus ataques. Con Mr. Fuji vuelven todas al mazo. {15,16,17}
-- Cuenta como el Pokémon que copia para Mass Explosion, Night Spirits o Boyfriends. {10,18}
-- Pewter City Gym no le sirve si copió a Sabrina's Alakazam. {19}
-- Si Focus Band lo salva, conserva la carta unida: un Wigglytuff queda con 70 de daño. {21}
+- Pokémon Breeder no sirve para poner sobre Brock's Vulpix una Fase 2 de otra línea, aunque Ninetales pueda copiarla. {7}
+- Con Shapeshift, Ninetales no puede usar los Poké-Bodies de la carta unida. Y como sigue teniendo un Pokémon Power, Zzzap le hace daño. {2,3}
+- Si se le apaga el poder, por una Condición Especial o por Goop Gas Attack, se descartan todas las cartas unidas con Shapeshift. Miracle Berry no lo salva, porque actúa entre turnos y para entonces ya se descartaron. {5,9,22}
+- Si la carta unida es Muk, Toxic Gas no apaga a Shapeshift. {11}
+- Ninetales sigue Envenenado aunque cambie de forma. Además, desde 2002 un Ninetales Envenenado no puede usar el poder. {4}
+- Si Smeargle le puso un contador de color con Paint, lo conserva al cambiar de forma. {6}
+- Puedes unirle una carta por turno, pero sólo cuenta la última. Si descartas esa última, vuelve a ser Ninetales y no la forma anterior. {13,14}
+- Las cartas unidas antes no cuentan, salvo que Prehistoric Memory permita usar sus ataques. Si juegas Mr. Fuji sobre Ninetales, todas vuelven al mazo con él. {15,16,17}
+- Los ataques que cuentan Pokémon por su nombre, como Mass Explosion, Night Spirits o Boyfriends, lo cuentan con el nombre del Pokémon que copia. {10,18}
+- Si copia a Sabrina's Alakazam, deja de contar como Pokémon de Brock y Pewter City Gym no lo ayuda. {19}
+- Si Focus Band lo salva de un KO, conserva la carta unida y queda con 10 PS en esa forma. Por ejemplo, como Wigglytuff queda con 70 de daño. {21}
 #65
 - Cambia sólo el tipo de Venomoth, a uno que haya en juego en ese momento. Costos, Debilidad y Resistencia quedan igual. {1,2}
-- El cambio se mantiene aunque ese tipo salga de juego, aparezca Muk, vaya a la Banca o reciba una Condición Especial. Sólo que Confundido no puede volver a cambiar. {4,5,7,9}
-- Puede ser Oscuro o Metal y aprovechar esas Energías. {3}
-- Otro Venomoth ya cambiado sirve como referencia. {8}
-- Puede reemplazar el color de Paint. El contador queda, pero sin efecto. {6}
+- El cambio se mantiene aunque ese tipo salga de juego, aparezca Muk, o Venomoth vaya a la Banca o reciba una Condición Especial. Eso sí, si está Confundido no puede volver a cambiar. {4,5,7,9}
+- Puede cambiar a Oscuro o Metal, y entonces aprovecha las cartas de Energía Oscura o Metal como un Pokémon de ese tipo. {3}
+- Si otro Venomoth ya cambió de tipo, puedes elegir ese tipo aunque ningún otro Pokémon en juego lo tenga. {8}
+- Si Smeargle lo pintó con Paint, Shift reemplaza ese color. El contador sigue ahí, pero ya no hace nada. {6}
 #66
 - El daño de Shock Blast no dispara ningún otro Shock Blast. {4}
-- No se activa con contadores colocados: Energía Oscura, veneno o Char. {1}
-- Con una Energía Metal hace 10 al rival y 0 a sí mismo. {2}
-- El golpe que lo deja KO da una última moneda y nada más. {3}
-- Cada daño de Spikes se revisa por separado. {5}
+- No se activa con contadores colocados, como los del veneno, la Energía Oscura o Char, porque no son daño. {1}
+- Si Electrode tiene una Energía Metal, Shock Blast le hace 10 al rival y 0 a sí mismo. {2}
+- Si un golpe deja KO a Electrode, todavía lanzas la moneda por ese golpe. Después el poder termina. {3}
+- Si Electrode recibe daño de varios Spikes, se lanza una moneda por cada uno. {5}
 #67
-- Sólo se activa si la Retirada tiene éxito. Un Confundido paga, lanza su moneda y, si se retira, se lanza Sinkhole. {1}
+- Se activa sólo si el Pokémon rival logra retirarse. Si está Confundido, primero paga el costo y lanza su moneda; si se retira, se lanza la de Sinkhole. {1}
 - Se lanza una moneda por cada Dark Dugtrio. {2}
 - El Pokémon se retira aunque reciba el daño. {3}
 #68
-- Puede traer un Estadio del descarte aunque haya un Dark Vileplume, porque no lo está jugando. {1}
+- Puede poner en juego un Estadio del descarte aunque haya un Dark Vileplume. Hay Fever impide jugar Entrenadores, y esto es un poder que lo pone directamente. {1}
 #69
-- No se puede usar con el mazo vacío: primero hay que robar una carta. {1}
+- No se puede usar con el mazo vacío, porque el poder te pide robar una carta antes de devolver otra. {1}
 #70
-- Cada Forretress hace 10 de daño por separado. Una Energía Metal puede dejarlos todos en 0. {1,2}
-- Unown-M en la Banca lo evita. {3}
+- Cada Forretress del rival hace sus 10 de daño por separado. Por eso una sola Energía Metal en el Pokémon que entra deja todos en 0. {1,2}
+- Si tienes a Unown-M en la Banca, tus Pokémon no reciben este daño. {3}
 - Se activa cada vez que el rival cambia su Activo durante su propio turno: retirada, Switch, Double Gust, Warp Point o un ataque como Teleport Blast. El daño lo recibe el que entra, también un Bebé. {4,5,6}
-- No se activa si eres tú quien lo cambia (Gust of Wind) ni si el reemplazo ocurre entre turnos. {7,8}
-- Si tu Activo queda KO en tu propio turno, el reemplazo sí lo recibe. Si caen los dos, el rival pone primero el suyo. {10,11}
-- Un Ditto que copiaba a Forretress no hace daño si Rapid Spin lo cambia primero. {9}
+- No se activa si lo cambia el dueño de Forretress, por ejemplo con Gust of Wind, ni si el reemplazo de un KO ocurre entre turnos. {7,8}
+- Si en tu propio turno tu Activo queda KO, el que entra a reemplazarlo sí recibe el daño del Forretress rival. Si quedan KO los dos Activos, tu rival pone primero el suyo. {10,11}
+- Si Forretress usa Rapid Spin contra un Ditto que lo está copiando, Ditto se cambia primero y deja de ser Forretress. Su copia de Spikes ya no hace daño. {9}
 #71
 - Puedes usarlo aunque tu Activo tenga una Condición Especial. {1}
 #72
-- Dark Muk tiene que estar Activo, así que no se pueden sumar varios. {1}
+- Funciona sólo mientras Dark Muk está Activo, así que tener varios no suma. {1}
 #73
-- Los Entrenadores y la Energía Metal se calculan antes, y luego el poder deja el daño en 10. Por eso PlusPower no lo sube y Metal no lo lleva a 0, salvo que el ataque completo no pase de lo que Metal resta. {1,5,7}
+- Primero se cuentan los Entrenadores y la Energía Metal, y al final el poder deja el daño en 10. Por eso PlusPower no lo sube de 10, y una Energía Metal no lo baja a 0 salvo que el ataque completo sea de 10. {1,5,7}
 - También vale contra Crosscounter, porque es un ataque. Feint Attack lo ignora. {2,3}
-- Los Bebés cuentan como Básicos, y Zzzap le hace 10. Un Pokémon que vino de un Bebé cuenta como evolucionado. {4,6}
-- Si coincide con Unown-D, M o N, su dueño elige el orden. {8}
+- Los Bebés cuentan como Básicos: Zzzap de Pichu le hace sólo 10. En cambio, un Pokémon que evolucionó de un Bebé cuenta como evolucionado y le hace su daño completo. {4,6}
+- Si también tienes en la Banca a Unown-D, M o N, tú eliges qué poder se aplica primero. {8}
 #74
-- Responde aunque Machamp reciba el daño en la Banca. {1}
+- Responde aunque el ataque le haya pegado a Machamp en la Banca, por ejemplo con Stretch Kick. {1}
 - No es un ataque, así que dos Machamp no se responden sin fin. {2}
 #75
-- Con la Banca llena no puedes buscar. Si queda un solo lugar, traes uno. {1,2}
+- Si tu Banca está llena no puedes buscar. Si te queda un solo lugar, traes un solo Pokémon. {1,2}
 #76
-- Evita que reciba una condición nueva, pero no quita la que ya tenía. Si lo envenenan con el poder apagado, sigue Envenenado, y Toxic no lo empeora después. {1,2,3}
+- Evita que Snorlax reciba una condición nueva, pero no quita la que ya tenía. Si lo Envenenan mientras el poder está apagado, sigue Envenenado cuando el poder vuelve, y Toxic ya no puede empeorar ese veneno. {1,2,3}
 - Char no es una Condición Especial, así que sí le afecta. {4}
 - Para envenenarlo hay que apagarle el poder primero. {5}
 #77
-- Si también tiene Focus Band, eliges cuál se lanza primero. {1}
+- Si Celebi también tiene Focus Band, tú eliges cuál de las dos monedas lanzar primero. {1}
 #78
 - Apaga todos los Pokémon Powers en juego, tuyos y del rival, incluidos los Poké-Bodies. {1,5}
 - No apaga la regla del Bebé, aunque sí un poder como el de Elekid. {2}
 - No apaga los poderes que se activan al jugar la carta desde la mano, como Howl o Sneak Attack. {3,4}
 - Dos Muk no se anulan entre sí. {6}
-- Cuando Grimer evoluciona a Muk, Chain Reaction alcanza a activarse por esa evolución, pero no por las siguientes. {7}
-- Si un ataque deja KO a Muk, los poderes vuelven después de todo el daño y antes de los demás efectos. Unown-D no protege de ese mismo Trample, pero Allergic Pollen sí frena Riptide. {8,9}
+- Si evolucionas a Grimer en Muk, Chain Reaction todavía se activa por esa evolución. Desde ahí queda apagado y no responde a las siguientes. {7}
+- Si un ataque deja KO a Muk, los demás poderes vuelven después de hacer todo el daño y antes de los otros efectos. Por eso Unown-D no alcanza a reducir ese mismo Trample, pero Allergic Pollen sí impide que Riptide baraje las Energías. {8,9}

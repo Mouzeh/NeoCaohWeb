@@ -1,100 +1,100 @@
 #370
 - Se une a un Pokémon de Sabrina y permite repetir todas las monedas del ataque. Vale el segundo resultado. {1,2}
-- Puedes unir varias. {3}
-- Sirve sólo para monedas de tu propio ataque: no para Shadow Images del rival ni para la regla del Bebé. {6,7}
-- Funciona contra Legendary Body, y en un Ditto se conserva aunque cambie de forma. {4,5}
+- Puedes unir varias al mismo Pokémon, y cada una te deja repetir las monedas una vez. {3}
+- Sirve sólo para las monedas de tu ataque. No puedes repetir la de Shadow Images, que es del rival, ni la de la regla del Bebé. {6,7}
+- Funciona aunque el Defensor tenga Legendary Body. Unida a un Ditto, se queda aunque cambie de forma. {4,5}
 #371
-- Se baraja aunque no tengas cartas en la mano. {1}
+- Un jugador sin cartas en la mano igual baraja su mazo. {1}
 #372
-- Si copias otra Sabrina's Psychic Control, sigues tomando del descarte rival, no del tuyo. {1}
-- Encadenarla sólo para demorar es hacer tiempo, y se sanciona. {2}
-- No puede copiar un Partidario, porque queda en juego al usarse. {3}
+- Si la usas para copiar otra Sabrina's Psychic Control del descarte rival, la copia también toma cartas del descarte del rival, no del tuyo. {1}
+- Copiarla una y otra vez sólo para demorar la partida se sanciona. {2}
+- No puede copiar un Partidario, porque los Partidarios se ponen en juego al usarse. {3}
 #373
-- Las Energías vuelven a la mano de una en una: Sabrina's Gastly puede quedar KO en cuanto devuelve la primera. {1}
+- Las Energías vuelven a la mano de una en una. Si Sabrina's Gastly tiene daño, puede quedar KO al devolver la primera, porque pierde PS. {1}
 #374
-- No hay límite de Scoop Up por turno. {1}
+- Puedes jugar todos los Scoop Up que quieras en un turno. {1}
 #375
-- Reduce 30 el daño de los Pokémon Incoloros, también el que se hacen a sí mismos, el de Confusión y el de la Banca. {1,2,5}
-- Cuenta el tipo que Ditto tenga en ese momento. {3,4}
+- Reduce en 30 todo el daño de ataques de Pokémon Incoloros: el que hacen al rival, a la Banca y a sí mismos, también por Confusión. {1,2,5}
+- Si ataca un Ditto, cuenta el tipo del Pokémon que está copiando en ese momento. {3,4}
 - No reduce Swift, ni Feint Attack contra el Defensor. {6}
-- Se acumula con Unown-N: 60 menos. {7,8}
+- Se suma a la reducción de Unown-N: 60 menos en total. {7,8}
 #376
-- Un Básico que venía de un Bebé es sólo un Básico en el descarte, así que no cuenta como Evolución. {1}
-- Si sale cara y no tienes Evolución, no puedes tomar un Básico. {2}
+- Si un Básico había evolucionado de un Bebé, en el descarte es sólo un Básico. Con cara no puedes tomarlo como Evolución. {1}
+- Si sale cara y no tienes una Evolución en el descarte, no tomas nada: no puedes elegir un Básico en su lugar. {2}
 #377
 - Permite cambiar a un Activo Dormido, Confundido o Paralizado. {1}
 #378
-- No puedes mirar las cartas elegidas. {1}
-- Si la mano está a la vista por Clairvoyance, se mezcla boca abajo, se elige al azar y se vuelve a mostrar. {2,4}
-- Sin cartas en la mano no se baraja. {3}
+- No puedes mirar las cartas que elegiste antes de que el rival las baraje. {1}
+- Si el rival juega con la mano a la vista por Clairvoyance, la mezcla boca abajo, eliges 3 al azar y después vuelve a mostrar el resto. {2,4}
+- Si el rival no tiene cartas en la mano, no baraja su mazo. {3}
 #379
-- Las cartas apartadas están fuera del juego: no se miran, no se usan ni sirven para pagar costos. {1,5}
-- Las cartas que robes después se usan normalmente. {2}
-- Professor Oak o Imposter Oak no afectan a las cartas apartadas. {3,4}
+- Mientras están apartadas, nadie puede mirar esas cartas, jugarlas ni usarlas para pagar un costo. {1,5}
+- El rival puede jugar con normalidad las cartas que robe después. {2}
+- Si se juega Professor Oak o Imposter Professor Oak, las cartas apartadas no se descartan ni se barajan. {3,4}
 #380
 - Si eliges cero cartas, no barajas. {1}
 #381
-- La propia Trash Exchange no se baraja en el mazo. {1}
+- La Trash Exchange que juegas no cuenta entre las cartas que vuelven al mazo. {1}
 #382
-- Primero se lanza la moneda del ataque. La del Estadio va después, porque sólo suma si hubo daño. {1}
+- Primero lanzas las monedas del ataque y después la de este Estadio, porque sus 10 extra sólo se suman si el ataque hizo daño. {1}
 #383
-- Sigue el orden escrito, y los KO se revisan cuando termina toda la carta. {1}
+- Primero cambia su Activo el rival y después tú. Los KO se revisan cuando terminan los dos cambios. {1}
 #384
 - Una sola unión de Energía por turno, a un Pokémon Activo o de la Banca. Es opcional. {2,4,5}
-- Una carta cuenta como Energía del tipo que da en ese momento, aunque sea por Buzzap, Ditto, Energy Burn o Rainbow. {6,7,8}
+- Una carta cuenta como Energía del tipo que da en ese momento, aunque se lo haya cambiado un efecto: Buzzap, Ditto, Energy Burn o Rainbow. {6,7,8}
 - Una Energía Especial sigue siendo Especial aunque cambie de tipo. {1}
-- Incolora no es un tipo de Energía básica. Cuando un efecto pide elegir tipo, no puedes nombrar una Energía Especial. {3,11}
-- Si se mueve una Energía cambiada, depende del efecto: Energy Burn dura hasta el final del turno, y el de Ditto sólo mientras está en Ditto. {9}
-- No se puede cambiar el tipo durante el ataque. {10}
+- Incolora no es un tipo de Energía básica. Si un efecto te pide elegir un tipo, no puedes nombrar una carta de Energía Especial, como Rainbow. {3,11}
+- Si mueves una Energía cuyo tipo cambió, depende de qué la cambió. Con Energy Burn sigue siendo Fuego hasta el final del turno. Con Ditto vuelve a la normalidad al salir de Ditto. {9}
+- Una vez que empieza el ataque, ya no puedes cambiar el tipo de tus Energías. {10}
 - Todas las cartas del mazo van en el mismo sentido. {12}
 #385
-- Los dos son tipos de Energía, pero sus cartas son Especiales: máximo 4 de cada una, y Energy Retrieval no las recupera. Energy Charge sí. {3,7,21}
+- Oscuridad y Metal son tipos de Energía, pero sus cartas son Especiales: máximo 4 de cada una por mazo. Energy Retrieval no las recupera y Energy Charge sí. {3,7,21}
 - Se juegan con el texto de Neo Genesis, aunque la reimpresión de Expedition diga otra cosa. {1,2}
-- Oscura suma 10 por carta, después de Debilidad y Resistencia, y sólo contra el Defensor. El ataque ya tiene que hacer daño. {4,8,10,12}
-- Oscura no suma a poderes. {9}
-- Oscura pone 1 contador entre turnos si el Pokémon no es Oscuro. Un Ditto que copia a un Oscuro no lo recibe. {13,14}
-- Metal resta 10 por carta al daño recibido. En un Pokémon que no es Metal, resta además 10 al daño que hace, antes de Debilidad y Resistencia. {4,10}
-- Por eso el daño propio de un no Metal baja 20 por carta: Take Down pasa de 30 a 10, y la Confusión también se reduce. {19,24,25,26}
-- Un ruling habla de 20 para Take Down con una sola Metal. El posterior precisa que son dos reducciones. {24,25}
-- Los efectos del atacante van antes que los del Defensor. Con Metal y Oscura juntas, un ataque de 10 baja a 0 y Oscura ya no suma. {5,6,11}
-- Metal también protege en la Banca, del daño de Digger, y se calcula antes que los poderes. {15,16,22,23}
-- Metal no evita contadores colocados: veneno, Char ni el de la Energía Oscura. {17,18,20}
+- Cada carta Darkness Energy suma 10 de daño, después de Debilidad y Resistencia. Suma sólo contra el Defensor y sólo si el ataque ya le hacía daño. {4,8,10,12}
+- Darkness Energy suma al daño de los ataques, no al de los poderes. {9}
+- Al terminar cada turno, Darkness Energy le pone 1 contador al Pokémon que la lleva si no es Oscuro. Un Ditto que está copiando a un Pokémon Oscuro no lo recibe. {13,14}
+- Cada carta Metal Energy resta 10 al daño que recibe el Pokémon. Si ese Pokémon no es Metal, también resta 10 al daño que él hace, antes de Debilidad y Resistencia. {4,10}
+- Si un Pokémon que no es Metal se daña a sí mismo, las dos reducciones se juntan: 20 menos por cada Metal Energy. Take Down pasa de 30 a 10, y la Confusión también baja. {19,24,25,26}
+- Un ruling antiguo decía que con una Metal Energy el daño propio de Take Down quedaba en 20. El posterior aclara que son dos reducciones y queda en 10. {24,25}
+- Primero se aplican los efectos del atacante y después los del Defensor. Si el atacante tiene Metal y Oscura, un ataque de 10 baja a 0 y la Oscura ya no suma. {5,6,11}
+- Metal Energy también protege a un Pokémon de la Banca y del daño de Digger. Se resta antes de aplicar los poderes. {15,16,22,23}
+- Metal Energy no evita los contadores que se colocan sin hacer daño: los del veneno, Char o la propia Darkness Energy. {17,18,20}
 #386
 - Es una carta de Energía, no un Entrenador. Cuenta como Especial aunque no lo diga. {1,2}
-- Si se convierte en Fuego, es una sola carta que da 2: una moneda para Continuous Fireball. {3}
+- Si un efecto la convierte en Fuego, da 2 Fuego pero sigue siendo una sola carta: Continuous Fireball lanza una moneda por ella. {3}
 #387
 - Se juega con el texto impreso en la carta. {1}
-- Cura sólo al unirla desde la mano, no con Energy Absorption. {2}
-- Si Trigger Poison está activo, cura las otras condiciones, pero el Pokémon queda Envenenado. {3}
+- Cura sólo cuando la unes desde la mano. Si llega por Energy Absorption, no cura. {2}
+- Si el Pokémon está bajo Trigger Poison, esta carta cura las condiciones que tenía y después lo deja Envenenado, porque uniste una Energía. {3}
 #388
 - Puede dar dos tipos distintos a la vez. {1}
 - Si se mueve a otro Pokémon, sigue dando 2 Energías. {2}
-- Con Miraculous Wind activo da 2 Incoloras, y no se descarta si el poder sigue activo al terminar el turno. {3,4}
+- Si Miraculous Wind está activo, da 2 Incoloras. Si el poder sigue activo al terminar el turno, no se descarta. {3,4}
 #389
-- En juego cuenta como todos los tipos, incluidos Oscura y Metal sin su efecto extra, y da 1 Energía. {4,18}
+- En juego cuenta como todos los tipos de Energía a la vez, pero da 1 sola. Cuenta también como Oscura y Metal, sin los efectos de esas cartas. {4,18}
 - Nunca es una Energía básica: máximo 4 por mazo, y no suma para Rainbow Burn ni para Crystal Type. {2,3,5,6}
-- En la mano, el mazo o el descarte no tiene tipo: no sirve para Rain Dance ni Recharge. {14,15}
-- El contador se pone sólo al unirla desde la mano, una vez. No al moverla con Energy Trans o Energy Absorption. {8,9,12,13}
+- En la mano, el mazo o el descarte no tiene tipo. Por eso no puedes unirla con Rain Dance ni con Recharge. {14,15}
+- Pone 1 contador de daño una sola vez, cuando la unes desde la mano. No lo pone al moverla con Energy Trans o unirla con Energy Absorption. {8,9,12,13}
 - Desde Aquapolis coloca un contador en vez de hacer daño, así que Metal ya no lo evita. Tampoco lo evitan Defender ni Invisible Wall. {1,10,11}
-- Sirve para pagar costos y descartes de cualquier tipo, y para ataques que piden tener Fuego. {7,16,17}
-- No da Energía Incolora, pero puede pagar un costo Incoloro. Por eso Ecogym la protege. {19,20}
+- Sirve para pagar costos y descartes de cualquier tipo. También cumple con los ataques que piden tener una Energía Fuego. {7,16,17}
+- No es una Energía Incolora, aunque puede pagar un costo Incoloro como cualquier otra. Por eso Ecogym la devuelve a la mano. {19,20}
 #390
-- Vuelve a tu mano si se descarta estando en juego: por la Retirada, un KO o un ataque. {1,2,3}
-- Descartada desde la mano, por ejemplo para Item Finder, va al descarte. {1,2}
+- Si estaba unida a un Pokémon y se descarta, vuelve a tu mano: al pagar la Retirada, por un KO o por un ataque. {1,2,3}
+- Si la descartas desde la mano, por ejemplo para pagar Item Finder, se queda en el descarte. {1,2}
 #391
-- Ataca sólo el Activo, también el turno en que entra, si tiene la Energía. Atacar es opcional. {3,6}
+- Sólo puede atacar tu Pokémon Activo. Puede hacerlo incluso el turno en que entró en juego, si tiene la Energía. Atacar es opcional. {3,6}
 - La Energía no se gasta al atacar, salvo que el ataque lo diga. {4}
 - El Defensor es el Activo rival en el momento del ataque. {2}
-- Cuenta el tipo del Pokémon que ataca, no el de la Energía que pagó. {7,8}
-- Cuando un ataque nombra a su Pokémon, se refiere sólo al que lo usó. {5}
-- «No puedes usar este ataque el próximo turno» se quita al ir a la Banca, evolucionar, involucionar o salir de juego. Un poder de una vez por turno no se reinicia con la Banca. {1}
-- Si fallas la moneda del Bebé no atacaste, así que ese límite no empieza. Hay que decir el ataque antes de lanzarla. {13,16}
+- El daño es del tipo del Pokémon que ataca, no del tipo de la Energía con la que pagaste. {7,8}
+- Si un ataque nombra al Pokémon que lo usa, se refiere sólo a ese Pokémon y no a otros que se llamen igual. {5}
+- Un «no puedes usar este ataque el próximo turno» termina si el Pokémon va a la Banca, evoluciona, involuciona o sale de juego. En cambio, mandarlo a la Banca no permite repetir un poder de una vez por turno. {1}
+- Contra un Bebé, dices qué ataque vas a usar y después lanzas la moneda. Si fallas, no atacaste, así que no empieza ningún límite de «no puedes usarlo el próximo turno». {13,16}
 - Hacer daño y colocar contadores son cosas distintas. A los contadores no les afectan Debilidad, Resistencia, Defender ni los poderes contra el daño. {10}
-- El daño que un ataque hace a su propio usuario cuenta como ataque: aplica Debilidad y Defender lo reduce. {9}
-- Si el daño propio depende de un tipo de Energía, Rainbow Energy cuenta, y un Electrode con Buzzap vale por el tipo elegido. {11}
-- Un contragolpe que diga ser un ataque sigue todos los pasos. Si sólo hace daño, no. Counter y Mirror Shell no lanzan la moneda del Bebé. {12,14}
-- En la Banca no se aplican Debilidad ni Resistencia, salvo que la carta lo pida. {15}
-- Si Legendary Collection cambió el texto de un ataque, vale el nuevo aunque uses la carta antigua, y debes conocerlo. {17,18}
+- Si un ataque daña al mismo Pokémon que lo usa, ese daño también cuenta como de un ataque: se le aplica su Debilidad, y Defender lo reduce. {9}
+- Si un ataque te daña según las Energías de cierto tipo que tengas, Rainbow Energy cuenta. Un Electrode con Buzzap cuenta sólo si elegiste ese tipo. {11}
+- Si la carta dice que el contragolpe es un ataque, sigue todos los pasos de un ataque. Si sólo hace daño, no: por eso Counter y Mirror Shell no lanzan la moneda del Bebé. {12,14}
+- Al daño que reciben los Pokémon de la Banca no se le aplican Debilidad ni Resistencia, salvo que la carta diga que sí. {15}
+- Si Legendary Collection cambió el texto de un ataque, se juega con el texto nuevo aunque uses la carta antigua. {17,18}
 - En torneo no valen los ataques que sólo se ven con el lector e-Reader. {19}
 #392
 - El máximo es siempre 5 Pokémon en la Banca, aunque la carta no lo recuerde. {1}
@@ -104,18 +104,18 @@
 - Una carta japonesa se juega con su propia Debilidad impresa. El resto del texto se consulta en la inglesa. {10}
 - Birthday Pikachu no es legal en torneo, porque habría que comprobar la fecha. {11,12}
 - Una carta marcada es la que se reconoce sin ver el frente. Dos cartas en una funda también cuentan. La funda opaca es la que no deja ver el reverso. {5,6,14}
-- Las jugadas son públicas: muestra lo que buscas. {13}
-- Los Bebés se buscan como Básicos. {16}
+- Si una carta te hace buscar un tipo de carta concreto en tu mazo, tienes que mostrarle al rival la que tomaste. {13}
+- Si una carta te deja buscar un Pokémon Básico, puedes elegir un Bebé. {16}
 - Las dos versiones de Dark Persian son la misma carta. {17}
 #394
 - Máximo 4 cartas con el mismo nombre, salvo la Energía básica. Double Colorless, Oscura y Metal también tienen ese límite. {3,4}
 - Blaine's Arcanine y Arcanine, o Charizard y Dark Charizard, tienen nombres distintos: 4 de cada uno. {2,6}
 - La misma carta en otro idioma suma para el mismo límite. {9}
-- No hay un mínimo de Básicos en la regla, pero sin ninguno la partida no puede empezar. {1,5}
+- Las reglas no piden un mínimo de Básicos en el mazo, pero sin ninguno no puedes empezar la partida. {1,5}
 - En torneo no se usan sustitutos escritos a mano. Para cartas en otro idioma bastaba una copia real en inglés de cada una. {7,8,10}
 - Las erratas que afectan la partida se juegan como están impresas, como la Debilidad de Dark Vileplume o el Poison Gas de Grimer. No puedes cambiar de versión durante el torneo. {11,12}
 - Ancient Mew se juega sólo en partidas casuales y con funda opaca. En torneo no, igual que Birthday Pikachu y las gigantes. {13,15}
-- Este apartado dice que Ancient Mew cuenta como Mew para el límite de 4. La respuesta de R&D en Psyche dice que son cartas distintas. {14}
+- Ancient Mew y Mew son cartas distintas para el límite de 4, según la respuesta de R&D. En otra parte del compendium se decía que contaban como la misma. {14}
 - No valen las fundas que dejan ver el reverso. {16}
 #395
 - Los descartes son públicos: cualquiera puede mirarlos. {1}
@@ -123,25 +123,25 @@
 #396
 - Evolucionas poniendo la carta desde tu mano sobre el Pokémon, Activo o en la Banca. Después ya no usa los ataques de la etapa anterior. {1,6}
 - No se puede en tu primer turno ni el turno en que ese Pokémon entró. {2}
-- Las evoluciones que salen del mazo se saltan esa espera y Prehistoric Power: Chain Reaction, Rapid Evolution, Emerge o Lunar Power. {3,4,5}
-- Una Fase 1 Oscura sólo evoluciona a una Fase 2 Oscura. A una Fase 2 Oscura se llega desde esa Fase 1 o con Pokémon Breeder. {7,8}
+- Las evoluciones que salen del mazo no tienen que esperar y Prehistoric Power no las frena. Es el caso de Chain Reaction, Rapid Evolution, Emerge o Lunar Power. {3,4,5}
+- Una Fase 1 «Dark» sólo evoluciona a una Fase 2 «Dark», como Dark Charmeleon a Dark Charizard. La otra forma de sacar esa Fase 2 es Pokémon Breeder. {7,8}
 - La etapa anterior puede ser de otro set: un Dratini de Rocket evoluciona a Dragonair de Base. {9}
 - El nombre tiene que coincidir: Team Rocket's Meowth no pasa a Dark Persian, Birthday Pikachu no pasa a Raichu, y Cleffa no pasa a Erika's Clefairy. {11,12,14}
-- Un Seaking no evoluciona a otro Seaking. {10}
-- Un Básico puesto sobre su Bebé cuenta como evolucionado. También puedes jugarlo solo. {13}
+- Un Pokémon no evoluciona a otra carta con su mismo nombre: no puedes poner un Seaking sobre otro Seaking. {10}
+- Un Básico puesto sobre su Bebé cuenta como evolucionado. También puedes jugar ese Básico directo a la Banca, sin el Bebé. {13}
 #397
-- Puedes rechazar el método de azar del rival, pero no imponerle uno ni lanzar por él. Si sigue mal, llama a un juez. {3,4}
+- Puedes rechazar la moneda o el dado que use tu rival, pero no obligarlo a usar otro concreto ni lanzar tú por él. Si sigue lanzando mal, llama a un juez. {3,4}
 - La moneda de Lugia de la película y la del e-Reader no son válidas en torneo. {1,2}
-- Una moneda que cae sobre una carta puede valer, si los jugadores están de acuerdo. {5}
+- Si la moneda cae sobre una carta, vale sólo si los dos jugadores están de acuerdo. {5}
 - Un dado apoyado en cartas vale si está inclinado menos de 45 grados. {6}
 #398
 - No hay límite de cartas en la mano. {1}
 - Ver la mano rival por accidente no se castiga si ambos coinciden en que fue sin querer. {2}
 #399
 - Tu rival toma un Premio por cada uno de tus Pokémon que quede KO, aunque lo hayas hecho tú o haya sido el veneno. Varios KO dan varios Premios. {1,2,8}
-- Un Pokémon queda KO en cuanto su daño llega a sus PS. No se retira ni se toman Premios hasta resolver todo lo que se activó. {6,7}
-- Orden: daño, poderes que se activan (Final Beam, Crosscounter), demás efectos del ataque y, al final, retirar, tomar Premios y reemplazar. {5,6,7}
-- Los efectos del ataque no pasan al Pokémon que entra a reemplazar. {4}
-- Si caen los dos Activos, repone primero quien juega el próximo turno. {3}
+- Un Pokémon queda KO en cuanto su daño llega a sus PS. Pero no sale de juego ni se toman Premios hasta que termina de resolverse todo lo que se activó. {6,7}
+- El orden es: 1) daño; 2) poderes y contragolpes que se activan por ese daño, como Final Beam o Crosscounter; 3) demás efectos del ataque; 4) retirar los KO, tomar Premios y poner un nuevo Activo. {5,6,7}
+- Si el ataque deja KO al Defensor, sus demás efectos no pasan al Pokémon que entra a reemplazarlo. {4}
+- Si quedan KO los dos Activos, pone primero su nuevo Activo quien juega el próximo turno. {3}
 - Si olvidaste tomar un Premio, puedes hacerlo después. Los dos jugadores son responsables de notarlo. {9}
-- Lo que pase si olvidas poner los Premios al empezar depende de cada tienda. {10}
+- El compendium no fija qué hacer si alguien olvidó poner sus Premios al empezar: lo decide cada tienda u organizador. {10}

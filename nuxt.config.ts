@@ -120,6 +120,11 @@ export default defineNuxtConfig({
     // Panel mod: solo en el navegador (los datos llegan con el token, nunca en el HTML)
     "/mod": { ssr: false, headers: { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store" } },
     "/redaccion": { ssr: false, headers: { "x-robots-tag": "noindex, nofollow", "cache-control": "no-store" } },
+    // Fichas de la guía que cambiaron de nombre al aclarar las reglas
+    "/reglas/rhydon": { redirect: { to: "/reglas/brocks-rhydon", statusCode: 301 } },
+    "/en/rules/rhydon": { redirect: { to: "/en/rules/brocks-rhydon", statusCode: 301 } },
+    "/reglas/recycle": { redirect: { to: "/reglas/recycle-energy", statusCode: 301 } },
+    "/en/rules/recycle": { redirect: { to: "/en/rules/recycle-energy", statusCode: 301 } },
     "/frames/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/imagenes del juego/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },
     "/icons/**": { headers: { "cache-control": "public, max-age=2592000, stale-while-revalidate=604800" } },

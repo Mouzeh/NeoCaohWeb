@@ -1,148 +1,148 @@
 #293
 - There's only one Stadium in play: a new one replaces the old one, even if they share a name.
 - A Pokémon carries one Pokémon Tool, which can sit alongside other attached Trainers and stays when it evolves.
-- Cubes, Spheres and Technical Machines check the type only when attached. You can have two TMs, but you attack once, and against a Baby you flip.
+- Cubes, Orbs and Technical Machines check the Pokémon's type only when attached. A Pokémon can have two Technical Machines, but it attacks only once per turn, and against a Baby it still flips.
 - A Supporter takes effect when played, one per turn, and stays on display as a reminder until the turn ends. Slowking or Dark Vileplume stop it like any Trainer.
-- A card that shuffles "your hand" lets you shuffle with zero cards. If it asks you to swap or return a card you don't have, you don't shuffle.
-- The Trainer you're playing is never shuffled in with your hand.
-- If you search and find nothing, you don't show the deck, and the Trainer goes to the discard pile.
-- Knock Outs are checked once the whole Trainer is finished, not halfway through.
+- If a card has you shuffle your hand into your deck and you have no cards, you still shuffle the deck. If it asks you to trade or return a particular card and you don't have it, you don't shuffle.
+- The Trainer you're playing is no longer in your hand, so it's never shuffled in with it.
+- If you search your deck and don't find what the card asks for, you don't have to show your deck to your opponent. The Trainer still goes to the discard pile.
+- If a Trainer Knocks Out a Pokémon, finish the card's whole effect first and then check for Knock Outs.
 #294
-- Cards must match by exact name.
-- Two different basic Energy match each other. Special Energy cards have their own names and don't.
+- Cards match only if they have exactly the same name.
+- Two basic Energy of different types count as a match for this card. Special Energy doesn't, because each has its own name.
 #295
-- It lets you retreat with no Energy, discarding only the Tool.
-- It isn't discarded if the Retreat was already free.
-- It's no use while Asleep or Paralyzed. A Confused Pokémon doesn't skip its check either.
+- The Pokémon can retreat even with no Energy: you discard Balloon Berry instead of paying the cost.
+- If the Pokémon's Retreat was already free, Balloon Berry isn't discarded.
+- A Pokémon that is Asleep or Paralyzed can't retreat, even with this card. A Confused one still has to flip.
 #296
-- They only act between turns or at the start of your turn. Between turns you choose whether to use them; at the start of your turn it's mandatory if the condition is met.
-- A Knock Out during the turn comes first: they don't save you from an attack.
-- Between turns you pick the moment: before Poison, between Poison and Burn, or between two Darkness Energy. Not in the middle of a single double or triple Poison.
+- They act only between turns or at the start of your turn. Between turns you can choose not to use them. At the start of your turn you must use them if the Pokémon meets the condition.
+- They don't save you from an attack: if the Pokémon is Knocked Out during the turn, the berry doesn't get to act.
+- Between turns you choose when to use them: before Poison, between Poison and Burn, or between the counters from two Darkness Energy. You can't interrupt a Poison that places 2 or 3 counters.
 #297
 - Both Fire Energy go together to the same one of Blaine's Pokémon.
-- You don't have to attach them right away: you can play other Trainers in between.
-- Rainbow Energy doesn't work, because it isn't Fire in your hand.
-- It works on a Ditto or Brock's Ninetales that currently is one of Blaine's Pokémon.
-- With Chaos Gym, the opponent can't use your Blaine, because it isn't their turn. You can play another if it failed.
+- You can play other Trainers between Blaine and attaching the Energy.
+- You can't attach Rainbow Energy with Blaine, because while it's in your hand it doesn't count as Fire.
+- You can use it on a Ditto or a Brock's Ninetales that is currently copying one of Blaine's Pokémon.
+- If yours fails because of Chaos Gym, your opponent can't use it, because attaching Energy belongs to the player whose turn it is. You can still play another copy.
 #298
-- You can play it even if you have another copy in your hand.
+- The only other card you can have in your hand is another copy of Blaine's Last Resort.
 #299
-- The card that returns to your hand is the chosen Pokémon.
-- The opponent may look at cards in play and the discard piles, not a binder, and nothing can be covered up.
-- For #1, the Pokémon's length must be printed or provable. An Expedition card without that data doesn't work.
-- The opponent must say the full name: "Vulpix" isn't "Blaine's Vulpix", nor "Unown" "Unown-A".
-- For #3 the card must have a printed attack: Babies are fine, but not Ditto or attacks from Psylink.
-- Clefairy Doll and Mysterious Fossil are Trainers outside play: for #2 the answer is "Trainer", and for #3 you can't use them.
-- You can't use a Birthday Pikachu with your name on it to win every time.
-- If it was played wrong, treat it as a procedural error.
+- When it's over, the Pokémon you used for the question returns to your hand.
+- To answer, your opponent can look at cards in play and in the discard piles, and you can't cover any of them. They can't check a binder.
+- Quiz #1 asks for the Pokémon's length. That has to be printed on the card or be provable, so an Expedition card without it can't be used.
+- Your opponent has to give the card's full name. "Vulpix" isn't right for Blaine's Vulpix, nor "Unown" for Unown-A.
+- For Quiz #3, the card you choose must have a printed attack. A Baby works. Ditto doesn't, and neither do attacks a Pokémon gets through Psylink.
+- Clefairy Doll and Mysterious Fossil are Trainers while they aren't in play. For Quiz #2 the right answer is "Trainer", and for Quiz #3 you can't choose them.
+- You can't use a Birthday Pikachu with your name written on it so that your opponent can never guess right.
+- If the card was played wrong at a tournament, the judge treats it as a procedural error.
 #300
-- It stays attached as long as the Pokémon is in play.
-- You can only attach it to one of Brock's Pokémon, but if that later changes (Ditto, Brock's Ninetales) it stays.
-- It doesn't protect against powers like Energy Drain.
+- The card stays attached as long as that Pokémon is in play.
+- You can attach it only to one of Brock's Pokémon. If that Ditto or Brock's Ninetales changes form later, it keeps the card.
+- It protects the Energy from the opponent's attacks and Trainers, but not from powers like Energy Drain.
 - It isn't a Pokémon Tool, so it can sit alongside one.
 #301
-- A Basic that evolved from a Baby counts as evolved and doesn't pay extra.
+- A Basic that evolved from a Baby counts as evolved, so its Retreat doesn't cost more.
 #302
-- It needs a face-down Prize: you can't use it after Here Comes Team Rocket.
+- You need one of the opponent's Prizes to be face down. If Here Comes Team Rocket turned them face up, you can't play it.
 - Saying "Pokémon" is enough, without specifying Basic or Evolution.
 #303
-- "Any number" includes zero, but never more than 5 on the Bench.
+- You can choose zero Pokémon. The Bench can never go over 5, even though the card says "any number".
 - You can play it with your Bench full. If the opponent accepts, only they search.
 - It can't find Clefairy Doll or Mysterious Fossil.
-- Pokémon that came in on the opponent's turn can evolve on yours, unless it's your first turn.
+- Pokémon you put into play on the opponent's turn through this card can evolve on your turn, unless it's your first turn.
 #304
-- The cost is paid before the flip. If it fails, the opponent also pays to use the card.
-- The opponent uses it right then or loses it.
-- They can't use cards that stay in play, like PlusPower, Tools or Stadiums. Nor Pokémon Breeder, because it isn't their turn.
-- If the card ends the turn, that part is ignored and you keep playing.
-- A Supporter that fails can be used by the opponent, and you can play another. The opponent uses only one per turn, same with Professor Elm: an earlier ruling allowed two.
-- Professor Elm limits you on your turn. On the opponent's turn you can use a Bill that failed for them.
-- Goop Gas Attack used by the opponent lasts until the end of your next turn.
-- If the opponent uses Rocket's Secret Experiment and gets tails, they can't play Trainers on their turn.
-- Your Slowking can stop the Trainer the opponent is trying to use.
+- If the card has a cost, pay it before the flip. If it fails and your opponent wants to use it, they have to pay the cost too.
+- Your opponent decides right then whether to use the card. They can't save it for their turn.
+- Your opponent can't use cards that stay in play, like PlusPower, Tools or Stadiums. Nor Pokémon Breeder, because it isn't their turn.
+- If the card says the turn ends, like Computer Error, and your opponent uses it, that part is ignored: you go on with your turn.
+- If your Supporter fails, your opponent can use it and you can play another. Your opponent can use only one per turn, and the same goes for Professor Elm. An earlier ruling allowed two.
+- Professor Elm stops you from playing more Trainers only on your turn. If your opponent's Bill fails on the next turn, you can use it.
+- If your Goop Gas Attack fails and your opponent uses it, powers stay off until the end of your next turn.
+- If your Rocket's Secret Experiment fails and your opponent uses it and gets tails, they can't play Trainers on their next turn.
+- If your Slowking is Active, it can stop the Trainer your opponent tries to use after it failed for you.
 #305
-- It lets you lower your own attack's damage as much as you want, for example to 20 against Mr. Mime.
+- You can lower your own attack's damage as much as you like. For example, bring it down to 20 so Mr. Mime's Invisible Wall doesn't block it.
 - It doesn't reduce damage your Pokémon does to itself.
 #306
 - They're Trainers in the hand, deck and discard pile, and typeless Basic Pokémon only in play.
-- They don't work for setup: with no other Basic, you mulligan. This replaces the Fossil FAQ.
-- Dark Vileplume and Slowking stop them when played.
+- You can't start the game with them. If you have no other Basic in your hand, you take a mulligan. This replaces what the Fossil FAQ said.
+- Since you play them from your hand as Trainers, Dark Vileplume and Slowking can stop them.
 - Clefairy Doll doesn't evolve. Mysterious Fossil does, from your next turn and also with Pokémon Breeder.
 - When Knocked Out they give no Prize.
-- In play they accept Defender, Scoop Up and Technical Machines, and with a TM they can attack.
-- Revive can't recover them.
-- Clefairy Doll doesn't attach to another Pokémon to protect it.
+- In play you can use Defender, Scoop Up and Technical Machines on them. With a Technical Machine attached they can attack.
+- Revive can't bring them back from the discard pile, because there they are Trainers, not Pokémon.
+- Clefairy Doll is played as another Pokémon on your Bench. It isn't attached to another Pokémon to protect it.
 #307
 - The player who played it draws first and then the opponent, 0 to 5 cards each.
-- You announce the number before drawing.
-- The opponent can attack normally on their turn.
+- Each player says how many cards they'll draw before drawing.
+- It ends the turn of whoever played it. The opponent takes their turn as normal and can attack.
 #308
-- Once you've paid the cost, you must take a card.
-- The cost is paid before the Chaos Gym or Mind Games flip.
+- Once you've discarded the 2 cards for the cost, you must take a card from your deck: you can't back out.
+- Discard the 2 cards for the cost before the Chaos Gym or Mind Games flip. They're lost even if Computer Search fails.
 #309
-- The text is wrong: the 20 damage goes to the Pokémon that attacked, not the one holding the card.
-- It triggers if its Pokémon is Active and takes attack damage. After the flip it's always discarded.
+- The printed card has a mistake: the 2 counters go on the Pokémon that attacked, not on the one with Counterattack Claws.
+- It triggers if the Pokémon holding it is Active and an attack damages it. After the flip it's discarded, heads or tails.
 #310
-- It takes 20 off each attack's total, not off each part.
+- It subtracts 20 once from the attack's total damage, even if the damage comes from several flips or additions.
 - It also protects against damage the Pokémon does to itself: Take Down, Double-Edge, Selfdestruct or Confusion. Two copies stack.
-- It doesn't stop powers (Damage Swap, Strikes Back, Sneak Attack) or Poison.
-- It's applied before powers: with Mr. Mime, a 40 hit drops to 20 and goes through.
-- It's discarded at the end of the opponent's next turn, whether you used it or not.
+- It doesn't help against powers (Damage Swap, Strikes Back, Sneak Attack) or Poison.
+- Subtract it before checking powers. On Mr. Mime this backfires: a hit of 40 drops to 20, Invisible Wall no longer blocks it, and it takes the 20.
+- It's discarded at the end of the opponent's next turn, even if they didn't attack you.
 #311
 - It removes conditions and attack effects (Smokescreen, Mean Look…), but not damage.
 - It only works on an evolved Pokémon. You choose how far back to go, and you can also turn a Basic back into its Baby.
-- A Pokémon that devolved can't evolve again from the hand that turn. The limit applies only to that Pokémon.
-- It can evolve again through cards from the deck: Chain Reaction, Energy Evolution or Rapid Evolution.
+- The Pokémon that devolved can't evolve again from the hand that turn. Your other Pokémon can.
+- That same turn it can still evolve with a card from the deck, for example through Chain Reaction, Energy Evolution or Rapid Evolution.
 - You can devolve a Pokémon that evolved that same turn.
 - Two Hyper Devolution Spray can bring it down two stages in one turn.
 - Devolving doesn't let you repeat that Pokémon's once-per-turn power. But the card that returned to your hand, like Gengar, can evolve a different Pokémon and use its power there.
 #312
-- Its damage isn't from an attack: Transparency and Defender don't apply.
+- Digger's damage doesn't come from an attack, so Transparency and Defender don't stop it.
 #313
-- You can play it without a Bench, whether or not the opponent has one.
-- Follow the written order, and check Knock Outs at the end.
+- You can play it even if you have no Benched Pokémon, and also if your opponent has none.
+- First your opponent switches your Active, then you switch theirs. Check for Knock Outs once both switches are done.
 #314
-- It returns to the hand the Energy the opponent discards, however many. Not the ones you discard.
+- Energy that an opponent's card discards from you returns to your hand, however many there are. Energy you discard with your own cards goes to the discard pile.
 - It doesn't protect Colorless Energy, not even Double Colorless.
-- It does return Rainbow Energy, an Electrode used with Buzzap, and Colorless cards whose type Ditto or Energy Burn changed.
-- In a Knock Out the Energy goes to the discard pile, even if the attack also removed one.
+- Rainbow Energy, an Electrode used with Buzzap, and Colorless Energy that Ditto or Energy Burn changed to another type do return to the hand.
+- If the attack Knocks Out the Pokémon, all its Energy goes to the discard pile, including any the attack was going to remove.
 #315
-- It also recovers Special Energy.
+- Energy Charge can also recover Special Energy, not just basic.
 - Energy Charge and Power Charge have different names: you can run 4 of each.
 #316
 - It returns any Energy card, including Special Energy and an Electrode used with Buzzap.
 - You can choose to return none.
-- They all return at once: Sabrina's Gastly isn't Knocked Out halfway through.
+- All the Energy returns to the hand at the same time. So Sabrina's Gastly doesn't lose its extra HP bit by bit and get Knocked Out partway through.
 #317
-- The player of the card chooses the Energy, and whole cards are removed: Super Energy Removal can take two Double Colorless.
+- Whoever plays the card chooses which Energy is discarded. You remove whole cards: Super Energy Removal can take two Double Colorless, which is 4 Energy.
 - It also removes an Electrode used with Buzzap.
-- With Super Energy Removal both come from the same Pokémon.
-- Its cost is always paid, even if the Energy is on a Pokémon with Legendary Body.
-- You could play it against a Pokémon without Energy. This ruling was left pending confirmation.
+- The two Energy Super Energy Removal takes must be on the same opposing Pokémon.
+- To play Super Energy Removal you must discard one of your own Energy. Legendary Body doesn't save it, because it's a cost.
+- One answer says you could play it even if the opposing Pokémon has no Energy. It was left pending confirmation.
 #318
-- The two answers on Energy Retrieval contradict each other: one says you can't recover the card you discard to play it, the other says you can.
-- It only recovers basic Energy: neither Darkness nor Metal.
-- Super Energy Retrieval can be played even with no Energy in the discard pile.
+- In NEOTCG you can't get back the same card you discarded to play Energy Retrieval. The compendium has two answers: one says you can't and the other says you can.
+- They recover only basic Energy. Darkness Energy and Metal Energy cards are Special, so they don't count.
+- You can play Super Energy Retrieval even if there's no Energy in your discard pile.
 #319
 - You must show the Energy you took.
 #320
-- The opponent decides whether to draw.
+- Your opponent chooses whether to draw and how many, up to 3.
 #321
-- It triggers when an opponent's attack would Knock the Pokémon Out, whether by damage, placed counters or another effect of the attack, like Devolution Beam.
-- It doesn't trigger from Poison, Char, powers, counterattacks (Counter, Crosscounter) or damage to itself.
-- If it saves the Pokémon but it's Poisoned, Poison can Knock it Out between turns.
-- Flip after Transparency. With Fortitude, you pick the order. Against Feint Attack you flip for both.
-- The attack's other effects continue: Paralysis or a change of Active.
-- The attack counts as fully done for Mirror Move, Energy Drain and Strikes Back.
-- It also triggers if Sleep makes a Ditto turn back and be Knocked Out.
-- If the attack discards Rocket's Hideout and that Knocks it Out, this ruling says it triggers. The one under Rocket's Hideout says it doesn't.
+- It triggers when an opponent's attack would Knock Out the Pokémon. It doesn't matter whether that's from damage, counters the attack places, or another effect like Devolution Beam.
+- It doesn't trigger if the Knock Out comes from Poison, Char, a power, a counterattack (Counter, Crosscounter) or damage the Pokémon does to itself.
+- If it saves the Pokémon from an attack that also Poisons it, the Poison can Knock it Out when the turn ends.
+- Transparency is flipped first, and Focus Band only if the hit lands. With Fortitude you choose which goes first. Against Feint Attack you can flip both.
+- Focus Band prevents only the Knock Out. The attack's other effects still happen, like Paralysis or switching the Active.
+- Even though the Pokémon is left with 10 HP, it counts as having taken all of the attack's damage. That matters for Mirror Move, Energy Drain and Strikes Back.
+- If an attack puts Ditto to Sleep, it returns to its own form and loses the extra HP. If that would Knock it Out, Focus Band triggers.
+- In NEOTCG, if an attack discards Rocket's Hideout and the Pokémon is Knocked Out by losing that HP, Focus Band triggers. The compendium has two opposite answers: here it says yes and under Rocket's Hideout it says no.
 - You can attach it to Clefairy Doll and Mysterious Fossil.
 #322
-- With several Fossil Egg you can bring out several Pokémon on the first turn.
+- You can play several Fossil Egg on your first turn and get a Pokémon from each.
 - Prehistoric Power doesn't stop it.
 #323
 - It removes conditions, not damage.
-- Any version of the card also removes Burned, because the latest text applies.
+- Any printing of Full Heal also removes Burned, because they all use the most recent text.
 #324
 - You shuffle even if you have no cards left in your hand.
 #325
@@ -150,236 +150,236 @@
 - It doesn't beat Prehistoric Power.
 - With Chaos Gym the opponent can't use it, because it isn't their turn.
 #326
-- You can play it without any of Giovanni's Pokémon, just to discard your hand.
+- You can play it even with none of Giovanni's Pokémon, for example just to discard your hand.
 #327
-- It also shuts off the powers of Pokémon that come in later, except those that trigger when you play the card from your hand.
-- You can't play it with Hay Fever active.
-- It doesn't shut off the Baby rule.
+- It also shuts off the powers of Pokémon that come in later. The exception is powers that trigger when you play the card from your hand.
+- If Hay Fever is active you can't play Trainers, and that includes Goop Gas Attack.
+- The Baby rule isn't a power, so it still works.
 #328
-- It isn't a Retreat: Sinkhole doesn't trigger.
+- The switch doesn't count as a Retreat, so it doesn't trigger Sinkhole.
 #329
-- If you replace it with another copy, you can use the new one that same turn.
+- If you already used Healing Field this turn and play another copy to replace it, you can use the new one too.
 #330
 - It doesn't remove Burned, because the card doesn't mention it.
 #331
-- It turns all Prizes face up. With Trickery the new Prize stays face up, and the card going to the deck is placed face down.
-- A later clarification says it doesn't change the rules forever: if another effect says to put a Prize face down, that's how it stays.
-- After Imposter Oak's Invention they're placed face up, according to the card's text.
+- All Prizes are turned face up. If you use Trickery, the card from your deck that becomes a Prize stays face up, and the Prize that goes to the deck is placed face down.
+- If a later effect says to put a Prize face down, that Prize stays face down.
+- If someone plays Imposter Oak's Invention, the new Prizes are also face up.
 #332
-- The opponent shuffles all their Prizes, not some of them.
-- If Here Comes Team Rocket was in effect, the new ones are face up.
+- If you choose to use the effect, your opponent shuffles all their Prizes into the deck. It can't be only some of them.
+- If Here Comes Team Rocket was played earlier, the new Prizes are face up.
 #333
-- The opponent shuffles even with no cards in hand.
+- Your opponent shuffles their deck even with no cards in hand.
 #334
-- There must be a Trainer to recover. It can be one of those you discard as payment, but not Item Finder itself.
-- The cost is paid before Chaos Gym and Mind Games.
+- There must be a Trainer to get back in your discard pile. It can be one of the 2 cards you discarded to play Item Finder, but not that same Item Finder.
+- Discard the 2 cards for the cost before the Chaos Gym or Mind Games flip.
 #335
 - It Poisons the Defending Pokémon if one of Koga's Pokémon damages it.
 - Several copies don't increase the Poison.
-- If the attack also Poisons, like Toxic Cloud, you pick the order.
+- If the attack from Koga's Pokémon also Poisons, like Toxic Cloud, you choose the order in which the two Poisons are applied. Only the last one stays.
 - It doesn't Poison Suicune with Crystal Body.
 #336
-- You use it when the attack happens, after flips like Smokescreen, not when it's announced.
-- If a Baby comes in, its flip is no longer made. Invisible Wall, though, does protect in time.
-- It works against Crosscounter, which is an attack, but not Strikes Back, which is a power.
+- Your opponent announces their attack and makes flips like Smokescreen's. If the attack goes ahead, that's when you decide whether to switch your Pokémon.
+- If the Pokémon coming in is a Baby, there's no Baby flip, because that step has passed. If Mr. Mime comes in, Invisible Wall does work.
+- It works against Rocket's Hitmonchan's Crosscounter, which is an attack. It doesn't work against Machamp's Strikes Back, which is a power.
 #337
-- You only shuffle if you returned cards to the deck.
+- Each player shuffles their deck only if they returned a Trainer.
 #338
-- You can't look at or flip the card just because: it's revealed only when you need to know what it is.
-- It's revealed by attacking it (even with Fetch), attacking or using a power with it, Damage Swap, Gaze, Scoop Up, Switch, or facing a Ditto.
-- It isn't revealed by becoming Active, Gust of Wind or counting the Bench for Do the Wave.
-- If it isn't a Basic Pokémon it's discarded: it never attacks and gives no Prize. Clefairy Doll and Mysterious Fossil stay.
-- The attacker chooses their attack before it's revealed. If it's a Baby, they then flip.
-- If it's discarded, the attack's effect doesn't pass to the replacement, and Ditto goes straight to copying the one coming in.
-- Until it's revealed it counts as a Pokémon: it can have cards attached and keep you from losing that turn.
+- You can't look at the card or flip it whenever you like, even if you forgot what it is. It's revealed only when someone needs to know what it is.
+- It's revealed if it's attacked (even with Fetch), if it attacks or uses a power, if Damage Swap, Gaze, Scoop Up or Switch is used on it, or if it faces a Ditto.
+- It stays face down if it becomes the Active, if Gust of Wind moves it, or if you count your Bench for Do the Wave.
+- If it turns out not to be a Basic Pokémon, it's discarded: it can't attack and the opponent takes no Prize. Clefairy Doll and Mysterious Fossil stay, because in play they count as Basics.
+- The attacker announces the attack before the card is revealed. If it turns out to be a Baby, they then make the Baby flip.
+- If the attack causes it to be discarded, the attack's effect doesn't pass to the Pokémon that replaces it. If a Ditto is facing it, Ditto copies the one coming in.
+- While face down it counts as one of your Pokémon: it can have cards attached, and it keeps you from losing for having no Pokémon in play.
 #339
-- If you replace it with another copy, you can use the new one that same turn.
+- If you already used Lucky Stadium this turn and play another copy to replace it, you can use the new one too.
 #340
 - It isn't a Pokémon Tool, so it can sit alongside one.
 #341
-- You can play it even if you can't draw the full 2 cards.
+- You can play it even with fewer than 2 cards left in your deck.
 #342
-- You need at least one Pokémon in the discard pile.
+- You need at least one Pokémon in your discard pile to play it.
 #343
-- You can use it before Poison damage between turns.
+- Between turns you can use it before Poison places its counters.
 - It doesn't remove Burned.
 #344
 - It lasts the whole turn, including for one of Misty's Pokémon you play later.
 #345
 - The player of the card decides whether to use a coin instead of rock, paper, scissors.
 #346
-- It's the Japanese card of Misty with Staryu and a water background.
+- The Japanese Misty's Tears has different art, Misty holding a Staryu against water, but it's the same card.
 #347
-- With fewer than 7 cards in the deck, take what there is and keep 2, or the only one left.
+- If you have fewer than 7 cards left in your deck, look at what's there, keep 2 and discard the rest. If there's only one, you keep it.
 #348
-- It can return cards to an empty deck so you don't lose.
-- It can't pick up an Electrode used with Buzzap by itself, but it returns to the deck with the Pokémon carrying it.
+- You can play it with an empty deck. That way you have cards again and don't lose for being unable to draw.
+- It can't pick up just an Electrode that used Buzzap, because it's now an Energy. But if you choose the Pokémon it's attached to, both go back to the deck.
 #349
-- When you play it you choose which Pokémon returns to your hand if you have too many, even if it has damage.
-- With it in play you can't play a fifth Pokémon and take out another.
-- If it replaces Rocket's Hideout, first return the Pokémon and then check Knock Outs.
+- If you have 5 Benched Pokémon when it's played, you choose which one returns to your hand. It can be a damaged one.
+- While it's in play you can't put down a fifth Pokémon in order to return another to your hand.
+- If it replaces Rocket's Hideout, first return the extra Pokémon, then check whether the others are Knocked Out by losing the extra HP. That way you can save one.
 #350
 - Up to 3 cards in total, mixing Pokémon (Babies and Evolutions too) and basic Energy.
 - It doesn't recover Trainers.
 - You can play it with an empty deck.
 #351
-- The 2 cards from the hand are an extra cost: Super Energy Removal also asks for its own Energy.
-- According to the most detailed ruling, you pay the 2 cards before Mind Games, and the Energy only if the card resolves.
+- The 2 cards you discard from your hand are on top of the card's own cost: Super Energy Removal also requires discarding one of your Energy.
+- Discard the 2 cards before the Mind Games flip. Super Energy Removal's Energy is discarded only if the card goes through, according to the most detailed ruling.
 - It doesn't affect Energy Removal 2 or Super Energy Removal 2.
 #352
-- It adds 10 to the Defending Pokémon only if the attack already damages it after Weakness and Resistance. It isn't doubled.
-- It doesn't add to the Bench or to damage done to itself.
+- It adds 10 at the end, after Weakness and Resistance, so Weakness doesn't double it. If the attack doesn't damage the Defending Pokémon, it adds nothing.
+- It doesn't raise damage to the Bench or damage your Pokémon does to itself.
 - You can use several. They stay on the Pokémon even if it goes to the Bench or evolves, and don't pass to another.
-- It's applied before the Defending Pokémon's powers: 40 against Mr. Mime does nothing.
-- It's discarded at the end of your turn, so it doesn't add to Mirror Shell's counterattack.
+- It's added before checking the Defending Pokémon's powers. If you reach 30 or more against Mr. Mime, Invisible Wall blocks the whole hit.
+- It's discarded at the end of your turn. So it doesn't add to the hit Mirror Shell returns on the opponent's turn.
 #353
-- Using two reorders the same 5 cards again.
+- If you play two, the second lets you reorder the same 5 cards.
 #354
 - It counts as evolving and follows its rules: not on the first turn or the opponent's turn. Primal Aura stops it.
-- It's discarded when it resolves.
-- It works on Mysterious Fossil.
-- It asks for a Stage 2 on a Basic. There's no Stage 2 in a line with a Baby, so Pichu can't jump to Raichu.
+- It's discarded after you place the Stage 2; it doesn't stay in play.
+- You can use it to evolve a Mysterious Fossil into a Stage 2.
+- It puts a Stage 2 on its Basic. It can't be used to skip from a Baby: Pichu can't go straight to Raichu, which is a Stage 1.
 #355
 - You choose 1 or 2 different Pokémon in play before flipping, and say which coin is for each.
-- Each heads brings an Evolution of that Pokémon. With two Cyndaquil you can look for a Quilava and a Typhlosion.
-- Show the cards to your opponent. Normally you flip everything, search and shuffle once.
+- For each heads, search for a card in that Pokémon's Evolution line and put it in your hand. With two Cyndaquil and two heads you can take a Quilava and a Typhlosion.
+- You have to show the cards to your opponent. Make all the flips first, then search for everything at once and shuffle once.
 #356
 - The Pokémon you give back to your opponent can evolve on their next turn.
 #357
-- You shuffle even if you don't search for anything.
+- Shuffle your deck after searching, even if you chose not to take a Pokémon.
 #358
-- It stops cards in the discard pile from returning to the hand, including Recycle Energy. It doesn't stop attaching them from the discard pile, as Fire Recharge and Plasma do.
+- It stops cards from going from the discard pile to the hand, including Recycle Energy. It doesn't stop attaching Energy straight from the discard pile, as Fire Recharge and Plasma do.
 #359
-- You trade one Pokémon for another of any stage, and yours is shuffled into the deck.
-- If there are none in the deck there's no trade: you keep yours.
+- You give up a Pokémon from your hand, which is shuffled into the deck, and take another of any Stage.
+- If there are no Pokémon left in your deck, there's no trade and you keep the one you were going to give up.
 - It can't find Clefairy Doll or Mysterious Fossil.
 #360
 - A counter is always worth 10 damage.
 - You can play it on a Pokémon without damage, and remove fewer than 2 counters with any version.
 #361
-- You shuffle even if you have no cards left in your hand.
-- You can't play any more Trainers until the end of that turn.
-- If it fails because of Chaos Gym, you can keep playing Trainers. If the opponent uses it, they can't use another that turn, but they can play them on their own.
+- You shuffle your deck even with no cards in hand, and then draw 7.
+- After playing it you can't play more Trainers until the end of that same turn.
+- If yours fails because of Chaos Gym, you can keep playing Trainers. If your opponent uses it, they can't take advantage of another of your Trainers that turn, but on their own turn they play as normal.
 #362
-- You can play it with no other cards in hand.
+- You can play it even if it's the last card in your hand.
 #363
-- Read the earlier stage's attack with the current Pokémon's name, with all its effects, and pay its cost.
-- A Basic can use its Baby's attack.
-- Brock's Ninetales can use the attacks of its attached cards, but Ditto remembers nothing.
-- Gyarados can't use Rapid Evolution to bring out another Gyarados.
+- Your Pokémon uses an attack from its earlier Stage, with all its effects and paying its cost. If the attack names that Stage, read it as the current Pokémon.
+- A Basic that evolved from a Baby can use that Baby's attack.
+- Brock's Ninetales can use the attacks on the cards attached to it. Ditto can't use attacks from Pokémon it copied earlier.
+- A Gyarados using its Magikarp's Rapid Evolution can't put down another Gyarados, because it doesn't evolve from itself.
 #364
-- The returning Pokémon can't evolve from the hand that turn. An attack like Rapid Evolution does allow it.
+- The Pokémon that comes back can't evolve that turn with a card from your hand. It can through an attack like Rapid Evolution, which takes the card from the deck.
 #365
-- If the Stadium leaves play, Pokémon that already had more damage than their HP are Knocked Out.
-- That Knock Out doesn't come from the attack, so Focus Band doesn't trigger. Another ruling says otherwise: see Focus Band.
-- If Narrow Gym replaces it, first return a Pokémon to your hand and then check Knock Outs.
+- If the Stadium leaves play, "Dark" Pokémon lose the extra 20 HP. Those that already had as much damage as their normal HP are Knocked Out.
+- In NEOTCG, Focus Band can save a Pokémon from that Knock Out if an attack removed the Stadium, but not if a Trainer did. The compendium says here that it never does, and under Focus Band that it does.
+- If Narrow Gym replaces it, each player first returns their extra Pokémon to the hand, and then you check for Knock Outs.
 #366
-- It triggers only when a player puts a Basic from their own hand onto the Bench. Mysterious Fossil and Clefairy Doll count too.
+- It triggers when a player puts a Basic from their own hand onto the Bench. Mysterious Fossil and Clefairy Doll count too.
 - It doesn't trigger with cards from the deck or discard pile (Challenge!, Fossil Egg, Revive), or with Erika's Perfume.
 - If it takes down a Mysterious Fossil or Clefairy Doll, there's no Prize.
 #367
-- On tails you play no Trainers until the end of your next turn.
+- On tails, you can't play Trainers for the rest of this turn or during your whole next turn.
 #368
-- You only shuffle if cards were returned to the deck.
+- Your opponent shuffles their deck only if one of their Trainers was sent back.
 #369
 - You can play it on a Ditto copying one of Sabrina's Pokémon.
 #370
 - Attach it to one of Sabrina's Pokémon and you can redo all of the attack's flips. The second result counts.
-- You can attach several.
-- It works only for your own attack's coins: not for the opponent's Shadow Images or the Baby rule.
-- It works against Legendary Body, and it stays on a Ditto even if it changes form.
+- You can attach several to the same Pokémon, and each lets you re-flip once.
+- It works only for your attack's flips. You can't re-flip Shadow Images, which is the opponent's, or the Baby rule flip.
+- It works even if the Defending Pokémon has Legendary Body. Attached to a Ditto, it stays even if Ditto changes form.
 #371
-- You shuffle even with no cards in hand.
+- A player with no cards in hand still shuffles their deck.
 #372
-- If you copy another Sabrina's Psychic Control, you still take from the opponent's discard pile, not yours.
-- Chaining it just to delay is stalling, and gets penalized.
-- It can't copy a Supporter, because that stays in play when used.
+- If you use it to copy another Sabrina's Psychic Control in the opponent's discard pile, the copy also takes cards from the opponent's discard pile, not yours.
+- Copying it over and over just to stall the game is penalized.
+- It can't copy a Supporter, because Supporters are put into play when used.
 #373
-- The Energy returns to the hand one at a time: Sabrina's Gastly can be Knocked Out as soon as the first one goes.
+- Energy returns to the hand one at a time. If Sabrina's Gastly has damage, it can be Knocked Out when you return the first one, because it loses HP.
 #374
-- There's no limit on Scoop Up per turn.
+- You can play as many Scoop Up as you like in a turn.
 #375
-- It takes 30 off Colorless Pokémon's damage, including damage to themselves, from Confusion and to the Bench.
-- What counts is the type Ditto has at that moment.
+- It reduces by 30 all damage from Colorless Pokémon's attacks: to the opponent, to the Bench and to themselves, including from Confusion.
+- If a Ditto attacks, use the type of the Pokémon it's copying at that moment.
 - It doesn't reduce Swift, or Feint Attack against the Defending Pokémon.
-- It stacks with Unown-N: 60 less.
+- It adds to Unown-N's reduction: 60 less in total.
 #376
-- A Basic that came from a Baby is just a Basic in the discard pile, so it doesn't count as an Evolution.
-- If you flip heads and have no Evolution, you can't take a Basic.
+- If a Basic had evolved from a Baby, in the discard pile it's just a Basic. On heads you can't take it as an Evolution.
+- If you get heads and have no Evolution in your discard pile, you take nothing: you can't pick a Basic instead.
 #377
 - It lets you switch an Active that's Asleep, Confused or Paralyzed.
 #378
-- You can't look at the chosen cards.
-- If the hand is face up because of Clairvoyance, shuffle it face down, choose at random and show it again.
-- With no cards in hand you don't shuffle.
+- You can't look at the cards you chose before your opponent shuffles them in.
+- If your opponent is playing with their hand face up because of Clairvoyance, they shuffle it face down, you choose 3 at random, and then they show the rest again.
+- If your opponent has no cards in hand, they don't shuffle their deck.
 #379
-- Cards set aside are out of the game: you can't look at them, use them or pay costs with them.
-- Cards you draw afterwards are used normally.
-- Professor Oak and Imposter Oak don't affect cards set aside.
+- While they're set aside, nobody can look at those cards, play them or use them to pay a cost.
+- Your opponent can play cards they draw afterwards as normal.
+- If Professor Oak or Impostor Professor Oak is played, the cards set aside aren't discarded or shuffled.
 #380
 - If you choose zero cards, you don't shuffle.
 #381
-- Trash Exchange itself isn't shuffled into the deck.
+- The Trash Exchange you play isn't among the cards that go back to the deck.
 #382
-- Flip the attack's coin first. The Stadium's comes after, because it only adds if there was damage.
+- Make the attack's flips first and the Stadium's afterwards, because its extra 10 is added only if the attack did damage.
 #383
-- Follow the written order, and check Knock Outs when the whole card is finished.
+- Your opponent switches their Active first, then you do. Check for Knock Outs once both switches are done.
 #384
 - One Energy attachment per turn, to an Active or Benched Pokémon. It's optional.
-- A card counts as Energy of the type it provides at that moment, whether through Buzzap, Ditto, Energy Burn or Rainbow.
+- A card counts as Energy of the type it provides at that moment, even if an effect changed it: Buzzap, Ditto, Energy Burn or Rainbow.
 - A Special Energy is still Special even if its type changes.
-- Colorless isn't a basic Energy type. When an effect asks you to choose a type, you can't name a Special Energy.
-- If a changed Energy is moved, it depends on the effect: Energy Burn lasts until the end of the turn, and Ditto's only while it's on Ditto.
-- You can't change the type during the attack.
+- Colorless isn't a basic Energy type. If an effect asks you to choose a type, you can't name a Special Energy card, like Rainbow.
+- If you move an Energy whose type was changed, it depends on what changed it. With Energy Burn it stays Fire until the end of the turn. With Ditto it goes back to normal once it leaves Ditto.
+- Once the attack starts, you can no longer change the type of your Energy.
 - All cards in the deck face the same way.
 #385
-- Both are Energy types, but their cards are Special: 4 of each at most, and Energy Retrieval can't recover them. Energy Charge can.
+- Darkness and Metal are Energy types, but their cards are Special: no more than 4 of each per deck. Energy Retrieval can't recover them and Energy Charge can.
 - Play them with the Neo Genesis text, even if the Expedition reprint says something else.
-- Darkness adds 10 per card, after Weakness and Resistance, and only against the Defending Pokémon. The attack must already do damage.
-- Darkness doesn't add to powers.
-- Darkness puts 1 counter on between turns if the Pokémon isn't Darkness. A Ditto copying a Darkness Pokémon doesn't get it.
-- Metal takes 10 per card off damage received. On a non-Metal Pokémon it also takes 10 off the damage it does, before Weakness and Resistance.
-- So a non-Metal Pokémon's damage to itself drops by 20 per card: Take Down goes from 30 to 10, and Confusion is reduced too.
-- One ruling gives 20 for Take Down with a single Metal. The later one makes clear there are two reductions.
-- The attacker's effects come before the Defending Pokémon's. With Metal and Darkness together, a 10 attack drops to 0 and Darkness no longer adds.
-- Metal also protects on the Bench and from Digger's damage, and is applied before powers.
-- Metal doesn't prevent placed counters: Poison, Char or Darkness Energy's.
+- Each Darkness Energy card adds 10 damage, after Weakness and Resistance. It adds only against the Defending Pokémon and only if the attack already did damage to it.
+- Darkness Energy adds to damage from attacks, not from powers.
+- At the end of each turn, Darkness Energy puts 1 counter on the Pokémon it's attached to if that Pokémon isn't Darkness. A Ditto copying a Darkness Pokémon doesn't get it.
+- Each Metal Energy card takes 10 off the damage the Pokémon takes. If that Pokémon isn't Metal, it also takes 10 off the damage it does, before Weakness and Resistance.
+- If a Pokémon that isn't Metal damages itself, both reductions apply: 20 less for each Metal Energy. Take Down goes from 30 to 10, and Confusion damage drops too.
+- An old ruling said that with one Metal Energy, Take Down's damage to itself came to 20. The later one explains there are two reductions, so it's 10.
+- Apply the attacker's effects first and then the Defending Pokémon's. If the attacker has Metal and Darkness, an attack of 10 drops to 0 and Darkness adds nothing.
+- Metal Energy also protects a Benched Pokémon, and protects from Digger's damage. Subtract it before applying powers.
+- Metal Energy doesn't stop counters that are placed without doing damage: those from Poison, Char or Darkness Energy itself.
 #386
 - It's an Energy card, not a Trainer. It counts as Special even if it doesn't say so.
-- If it becomes Fire, it's one card providing 2: a single flip for Continuous Fireball.
+- If an effect turns it into Fire, it provides 2 Fire but is still a single card: Continuous Fireball flips one coin for it.
 #387
 - Play it with the text printed on the card.
-- It only heals when attached from the hand, not with Energy Absorption.
-- If Trigger Poison is active, it cures the other conditions but the Pokémon ends up Poisoned.
+- It heals only when you attach it from your hand. If it arrives through Energy Absorption, it doesn't.
+- If the Pokémon is under Trigger Poison, this card cures the conditions it had and then leaves it Poisoned, because you attached an Energy.
 #388
 - It can provide two different types at once.
 - If it's moved to another Pokémon, it still provides 2 Energy.
-- With Miraculous Wind active it provides 2 Colorless, and isn't discarded if the power is still active at the end of the turn.
+- If Miraculous Wind is active, it provides 2 Colorless. If the power is still active when the turn ends, it isn't discarded.
 #389
-- In play it counts as every type, including Darkness and Metal without their bonus effect, and provides 1 Energy.
+- In play it counts as every type of Energy at once, but provides just 1. It counts as Darkness and Metal too, without those cards' effects.
 - It's never a basic Energy: 4 per deck at most, and it doesn't add to Rainbow Burn or Crystal Type.
-- In the hand, deck or discard pile it has no type: no use for Rain Dance or Recharge.
-- The counter goes on only when attached from the hand, once. Not when moved with Energy Trans or Energy Absorption.
+- In the hand, deck or discard pile it has no type. So you can't attach it with Rain Dance or Recharge.
+- It places 1 damage counter just once, when you attach it from your hand. It doesn't when you move it with Energy Trans or attach it with Energy Absorption.
 - Since Aquapolis it places a counter instead of doing damage, so Metal no longer prevents it. Neither do Defender or Invisible Wall.
-- It can pay costs and discards of any type, and works for attacks that ask you to have Fire.
-- It doesn't provide Colorless Energy, but it can pay a Colorless cost. That's why Ecogym protects it.
+- It can pay costs and discards of any type. It also satisfies attacks that require having a Fire Energy.
+- It isn't Colorless Energy, although like any other it can pay a Colorless cost. That's why Ecogym returns it to the hand.
 #390
-- It returns to your hand if it's discarded from play: by a Retreat, a Knock Out or an attack.
-- Discarded from the hand, for example for Item Finder, it goes to the discard pile.
+- If it was attached to a Pokémon and gets discarded, it returns to your hand: when paying for a Retreat, from a Knock Out or from an attack.
+- If you discard it from your hand, for example to pay for Item Finder, it stays in the discard pile.
 #391
-- Only the Active attacks, even the turn it comes in, if it has the Energy. Attacking is optional.
+- Only your Active Pokémon can attack. It can do so even the turn it came into play, if it has the Energy. Attacking is optional.
 - Energy isn't used up by attacking unless the attack says so.
 - The Defending Pokémon is the opposing Active at the moment of the attack.
-- The attacking Pokémon's type counts, not that of the Energy you paid with.
-- When an attack names its Pokémon, it means only the one that used it.
-- "Can't use this attack next turn" goes away on the Bench, or when evolving, devolving or leaving play. A once-per-turn power doesn't reset on the Bench.
-- If you fail the Baby flip you didn't attack, so that limit doesn't start. You must announce the attack before flipping.
+- The damage is the type of the attacking Pokémon, not the type of the Energy you paid with.
+- If an attack names the Pokémon using it, it means only that Pokémon, not others with the same name.
+- A "can't use this attack next turn" ends if the Pokémon goes to the Bench, evolves, devolves or leaves play. But sending it to the Bench doesn't let you repeat a once-per-turn power.
+- Against a Baby, say which attack you'll use and then flip. If you fail, you didn't attack, so no "can't use it next turn" limit starts.
 - Doing damage and placing counters are different things. Weakness, Resistance, Defender and powers against damage don't affect counters.
-- Damage an attack does to its own user counts as an attack: Weakness applies and Defender reduces it.
-- If damage to itself depends on a type of Energy, Rainbow Energy counts, and an Electrode used with Buzzap counts as the chosen type.
-- A counterattack that says it's an attack follows every step. If it only does damage, it doesn't. Counter and Mirror Shell don't flip for the Baby rule.
-- Weakness and Resistance don't apply on the Bench unless the card says so.
-- If Legendary Collection changed an attack's text, the new one applies even to the old card, and you're expected to know it.
+- If an attack damages the Pokémon using it, that also counts as attack damage: its Weakness applies, and Defender reduces it.
+- If an attack damages you according to how much Energy of a certain type you have, Rainbow Energy counts. An Electrode used with Buzzap counts only if you chose that type.
+- If the card says the counterattack is an attack, it follows every step of an attack. If it only does damage, it doesn't: that's why Counter and Mirror Shell don't make the Baby flip.
+- Weakness and Resistance don't apply to damage on Benched Pokémon, unless the card says they do.
+- If Legendary Collection changed an attack's text, play it with the new text even if you use the old card.
 - In tournaments, attacks that can only be seen with the e-Reader aren't legal.
 #392
 - The maximum is always 5 Pokémon on the Bench, even if the card doesn't remind you.
@@ -389,18 +389,18 @@
 - A Japanese card is played with its own printed Weakness. Check the rest of the text on the English card.
 - Birthday Pikachu isn't tournament legal, because you'd have to verify the date.
 - A marked card is one you can recognize without seeing its front. Two cards in one sleeve count too. An opaque sleeve is one that doesn't show the back.
-- Plays are public: show what you search for.
-- Babies are searched for as Basics.
+- If a card has you search your deck for a particular kind of card, you must show your opponent the one you took.
+- If a card lets you search for a Basic Pokémon, you can choose a Baby.
 - Both versions of Dark Persian are the same card.
 #394
 - 4 cards with the same name at most, except basic Energy. Double Colorless, Darkness and Metal have that limit too.
 - Blaine's Arcanine and Arcanine, or Charizard and Dark Charizard, have different names: 4 of each.
 - The same card in another language counts toward the same limit.
-- There's no minimum number of Basics in the rules, but without any the game can't start.
+- The rules don't require a minimum number of Basics in your deck, but with none you can't start the game.
 - Handwritten proxies aren't allowed in tournaments. For cards in another language, one real English copy of each was enough.
 - Misprints that affect play are played as printed, like Dark Vileplume's Weakness or Grimer's Poison Gas. You can't change versions during the tournament.
 - Ancient Mew is for casual games only, in an opaque sleeve. Not in tournaments, same as Birthday Pikachu and jumbo cards.
-- This section says Ancient Mew counts as Mew for the limit of 4. R&D's answer under Psyche says they're different cards.
+- Ancient Mew and Mew are different cards for the limit of 4, according to R&D's answer. Another part of the compendium said they counted as the same.
 - Sleeves that show the card back aren't allowed.
 #395
 - Discard piles are public: anyone can look at them.
@@ -408,25 +408,25 @@
 #396
 - You evolve by putting the card from your hand on the Pokémon, Active or Benched. It then no longer uses the earlier stage's attacks.
 - Not on your first turn, nor the turn that Pokémon came into play.
-- Evolutions that come from the deck skip that wait and Prehistoric Power: Chain Reaction, Rapid Evolution, Emerge or Lunar Power.
-- A Dark Stage 1 only evolves into a Dark Stage 2. You reach a Dark Stage 2 from that Stage 1 or with Pokémon Breeder.
+- Evolutions that come from the deck don't have to wait and Prehistoric Power doesn't stop them. That's the case for Chain Reaction, Rapid Evolution, Emerge or Lunar Power.
+- A "Dark" Stage 1 evolves only into a "Dark" Stage 2, like Dark Charmeleon into Dark Charizard. The other way to get that Stage 2 out is Pokémon Breeder.
 - The earlier stage can come from another set: a Rocket Dratini evolves into Base Dragonair.
 - The name must match: Team Rocket's Meowth can't become Dark Persian, Birthday Pikachu can't become Raichu, and Cleffa can't become Erika's Clefairy.
-- A Seaking doesn't evolve into another Seaking.
-- A Basic placed on its Baby counts as evolved. You can also play it on its own.
+- A Pokémon doesn't evolve into another card with the same name: you can't put a Seaking on another Seaking.
+- A Basic placed on its Baby counts as evolved. You can also play that Basic straight to the Bench, without the Baby.
 #397
-- You can reject your opponent's randomizer, but not force one on them or flip for them. If there's still a problem, call a judge.
+- You can refuse the coin or die your opponent uses, but you can't make them use a specific one or flip for them. If they keep flipping badly, call a judge.
 - The Lugia movie coin and the e-Reader coin aren't valid in tournaments.
-- A coin that lands on a card can count, if the players agree.
+- If the coin lands on a card, it counts only if both players agree.
 - A die leaning on cards counts if it's tilted less than 45 degrees.
 #398
 - There's no limit on cards in hand.
 - Accidentally seeing the opponent's hand isn't penalized if both agree it was unintentional.
 #399
 - Your opponent takes a Prize for each of your Pokémon Knocked Out, even if you did it yourself or it was Poison. Several Knock Outs give several Prizes.
-- A Pokémon is Knocked Out as soon as its damage reaches its HP. It isn't removed and no Prizes are taken until everything that triggered is resolved.
-- Order: damage, powers that trigger (Final Beam, Crosscounter), the attack's other effects, and finally removing, taking Prizes and replacing.
-- The attack's effects don't pass to the replacement Pokémon.
-- If both Actives fall, the player whose turn is next replaces first.
+- A Pokémon is Knocked Out as soon as its damage reaches its HP. But it doesn't leave play and no Prizes are taken until everything that triggered has finished resolving.
+- The order is: 1) damage; 2) powers and counterattacks triggered by that damage, like Final Beam or Crosscounter; 3) the attack's other effects; 4) remove Knocked Out Pokémon, take Prizes and put in a new Active.
+- If the attack Knocks Out the Defending Pokémon, its other effects don't pass to the Pokémon that replaces it.
+- If both Actives are Knocked Out, the player whose turn is next puts in their new Active first.
 - If you forgot to take a Prize, you can do it later. Both players are responsible for noticing.
-- What happens if you forget to set out Prizes at the start is up to each store.
+- The compendium doesn't set what happens if someone forgot to place their Prizes at the start: it's up to each store or organizer.

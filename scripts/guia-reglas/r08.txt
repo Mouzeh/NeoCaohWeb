@@ -1,86 +1,86 @@
 #400
 - En Base-Neo puedes retirarte todas las veces que quieras en tu turno, mientras pagues cada Retirada. La excepción es un Pokémon Confundido: si lanza la moneda y sale cruz, ya no puede retirarse ese turno. {8}
 - Al retirarte, tu Activo cambia de lugar con otro Pokémon de tu Banca. Por eso puedes hacerlo con la Banca llena, y tiene que entrar un Pokémon distinto del que se retira. En otra Retirada del mismo turno sí puedes traerlo de vuelta. {1,7,8}
-- La Energía se descarta del Pokémon, no de tu mano, y no puedes pagar de más. {2,3}
+- La Energía que pagas se descarta del Pokémon que se retira, no de tu mano. No puedes descartar más de lo que cuesta. {2,3}
 - Retirarse no quita el daño, pero sí las Condiciones Especiales y los efectos de ataques. {4}
 - Un Confundido que falla la moneda no puede volver a intentarlo ese turno, aunque lo cures. Si evoluciona, sí puede. {5,6}
 #401
-- Puedes barajar o cortar el mazo rival después de que lo baraje. {1}
+- Cuando el rival baraja su mazo, puedes cortarlo o barajarlo tú después. {1}
 - No se baraja en cualquier momento, sólo cuando una regla o una carta lo pide. Hacerlo sin motivo se sanciona. {2,4}
-- Si la carta dice barajar cartas dentro del mazo y no hay ninguna, no se baraja. Si dice barajar al final, sí. {5}
-- Una respuesta sobre Gambler con la mano vacía dice que sí se baraja. {3}
+- Si una carta pide devolver cartas al mazo y barajar, pero no hay ninguna que devolver, no barajas. Si pide buscar y barajar al final, barajas siempre. {5}
+- Las cartas que barajan toda tu mano, como Gambler, son la excepción: barajas el mazo aunque no tengas cartas en la mano. {3}
 #402
 - En torneo, la moneda para decidir quién empieza va antes de robar la mano. {1}
 - Sin Básicos en la mano haces mulligan, todas las veces que haga falta, hasta tener uno. {10}
 - Por el mulligan rival puedes robar 0, 1 o 2 cartas. Debes decir cuántas antes de robar. {8,11,12,13}
-- El segundo jugador no tiene que revelar si tenía un Básico antes de robar esas cartas. {2}
-- En torneo, cada jugador resuelve sus mulligans por separado, primero el que empieza. Sus notas reemplazan la respuesta de que ambos reinician. {9,15}
-- Si el segundo jugador ya robó 2 cartas y después hace mulligan, roba 9. {4}
-- El Pokémon inicial ya colocado no se puede cambiar por una carta robada después. {3}
-- Una respuesta pide no colocar nada hasta que los dos puedan empezar. {7}
+- Si el rival hace mulligan, el segundo jugador puede robar las cartas extra sin decir antes si él mismo tiene un Básico. {2}
+- En torneo, si ninguno tiene un Básico, primero resuelve sus mulligans quien empieza, hasta poder poner un Pokémon, y después el otro. Una respuesta más antigua decía que los dos reiniciaban a la vez. {9,15}
+- Si el segundo jugador robó 2 cartas por el mulligan del rival y después tiene que hacer mulligan él, roba 9 cartas en vez de 7. {4}
+- Si ya pusiste tu Pokémon inicial, no puedes cambiarlo por uno que robes después gracias al mulligan del rival. {3}
+- Fuera de torneo, una respuesta recomienda no poner el Pokémon inicial hasta que los dos jugadores tengan un Básico. {7}
 - Los Pokémon se ponen boca abajo y se dan vuelta justo antes de empezar. {5}
-- El procedimiento de torneo sólo aclara el inicio. No cambia las reglas del juego. {6}
+- Este orden de torneo aclara cómo se empieza la partida, pero no cambia las demás reglas del juego. {6}
 - Primero se roba la mano y después se ponen los Premios. {14}
 - Un Bebé vale como Básico inicial: si es el único, tienes que jugarlo. {16}
 #403
 - Las Condiciones Especiales son cinco: Dormido, Confundido, Paralizado, Envenenado y Quemado. Se quitan al evolucionar, involucionar, ir a la Banca o salir de juego. {1,2,16}
-- Desde enero de 2002, un poder que se apaga con Dormido, Confundido o Paralizado también se apaga con Envenenado y Quemado. Si el poder no menciona esa limitación, sigue funcionando. {1,2,4,5}
-- Dormido, Confundido y Paralizado se reemplazan entre sí. Veneno y Quemadura se suman a cualquiera. Char es otra cosa y también se suma. {2,3,24}
+- Desde enero de 2002, si el texto de un poder dice que no funciona con el Pokémon Dormido, Confundido o Paralizado, tampoco funciona si está Envenenado o Quemado. Si el poder no menciona esa limitación, sigue funcionando. {1,2,4,5}
+- Un Pokémon sólo puede tener una de estas tres a la vez: Dormido, Confundido o Paralizado. La nueva reemplaza a la anterior. Envenenado y Quemado sí se suman a cualquiera, y el contador Char también. {2,3,24}
 - Evolucionar cura las condiciones, pero no quita el daño. {6}
-- Dormido: el dueño lanza una moneda al terminar cada turno, incluido el turno en que se durmió. Es obligatorio. Si despierta antes de tu turno, actúa normal. {7,8,9,10,11}
-- Si los dos Activos duermen, se lanza a la vez. Si el orden importa, primero quien juega el próximo turno. {12}
+- Dormido: al terminar cada turno, el dueño lanza una moneda para despertarlo, también al final del turno en que se durmió. Es obligatorio. Si despierta antes de su turno, puede actuar con normalidad. {7,8,9,10,11}
+- Si los dos Activos están Dormidos, las monedas se lanzan a la vez. Si el orden importa, lanza primero quien juega el próximo turno. {12}
 - Envenenado: recibe contadores al terminar cada turno, incluido el mismo en que se envenenó. No es daño, así que Metal no lo evita. {7,13,15}
-- Un veneno nuevo reemplaza al anterior: un veneno normal sobre Toxic lo baja de 20 a 10. {17}
+- Un veneno nuevo reemplaza al que ya tenía, aunque sea más débil: si un Pokémon tenía Toxic y recibe veneno normal, pasa de 2 contadores a 1. {17}
 - Paralizado: dura hasta el final del próximo turno de su dueño. {27}
-- Confundido: el daño propio usa el tipo del Pokémon, con su Debilidad y Resistencia. Kadabra recibe 40, Mr. Mime queda KO y Aerodactyl no recibe nada. {20,21,22,23}
+- Confundido: si la moneda falla, el Pokémon se hace 20 de daño de su propio tipo, y se aplican su Debilidad y Resistencia. Kadabra recibe 40, Mr. Mime queda KO y Aerodactyl no recibe nada. {20,21,22,23}
 - Orden al atacar: moneda del Bebé, moneda de Confusión y monedas del ataque. {19,26}
 - Si el ataque pide una moneda para aplicar una condición, se lanza aunque el Defensor ya la tenga. {14,28}
-- Ir a la Banca borra los efectos de ataques, como Smokescreen. Puedes retirar y volver a sacar al mismo Pokémon en un turno. {18,25,29}
+- Al ir a la Banca, un Pokémon pierde los efectos de ataques, como Smokescreen. En Base-Neo puedes retirarlo y volver a sacarlo en el mismo turno para quitárselos. {18,25,29}
 #404
 - Puedes jugar todos los Entrenadores que quieras en tu turno, incluidos varios PlusPower o Defender. {1,2}
 - Orden: pagas el costo, resuelves el efecto y descartas la carta. Por eso Item Finder no se recupera a sí misma. {5}
-- Con Energy Retrieval no puedes recuperar la misma carta que entregaste. {3}
+- En NEOTCG, con Energy Retrieval no puedes recuperar la misma carta que descartaste para jugarla. {3}
 - PlusPower y Koga's Ninja Trick no son Herramientas: pueden convivir con una. {4}
 #405
 - Ganas si tomas tu último Premio, si el rival se queda sin Pokémon en juego o si no puede robar al empezar su turno. {1,4}
 - Quedarte sin Pokémon es derrota inmediata, no al final del turno. {2}
 - Un mazo en cero no hace perder por sí solo. Pierdes cuando toca robar al empezar tu turno, también si lo vaciaste con Professor Oak. {3,8}
-- Si los dos ganan a la vez, vence quien pueda reponer su Activo. Si no se resuelve, hay Muerte Súbita. {6}
-- Tomar el último Premio y quedarte sin Pokémon mientras el rival sí puede reponer también lleva a Muerte Súbita. {5}
-- Si tomas tu último Premio con un ataque, ganas antes de que el veneno te deje KO. {7}
+- Si los dos cumplen una condición de victoria a la vez, gana quien todavía pueda poner un nuevo Activo. Si eso no lo decide, se juega Muerte Súbita. {6}
+- También hay Muerte Súbita si tomas tu último Premio pero te quedas sin Pokémon, y tu rival todavía puede poner un nuevo Activo. {5}
+- Si tomas tu último Premio con un ataque, ganas en ese momento. No importa que el veneno fuera a dejar KO a tu Activo al terminar el turno. {7}
 #406
 - Un torneo oficial por equipos necesitaba al menos cuatro equipos. {1}
 - Un Master Professor como juez principal sube el valor K del torneo. {2}
 - Puedes hablar o hacer señas a tu compañero si todos pueden oírlas o verlas. No se permiten notas. {3}
 - Por un mulligan rival, cada jugador del equipo puede robar 1 carta. Uno solo no puede robar las 2. {4}
 - Veneno y Quemadura se cuentan después del turno de cada jugador. {5}
-- Si usas un Partidario sobre otro jugador, gastas el tuyo de ese turno. El otro conserva el suyo. {6}
+- Si usas un Partidario sobre otro jugador, cuenta como tu Partidario del turno. Ese jugador todavía puede usar el suyo. {6}
 - No puedes atacar a tu compañero ni usar sus poderes. {7,8}
-- Un poder que apuntaba a un rival eliminado no cambia de objetivo. {9}
-- Con dos Drowzee bajo tu control puedes afectar a un rival con cada uno. {10}
-- Fling Away de Dark Tyranitar sólo alcanzaría la Banca del rival atacado. La respuesta original no es segura. {11}
+- Si un poder afectaba a un rival y ese rival queda eliminado, el poder no pasa a afectar al otro. {9}
+- Si controlas dos Drowzee, puedes usar el poder de cada uno sobre un rival distinto. {10}
+- Fling Away de Dark Tyranitar dañaría sólo la Banca del rival al que atacaste. La respuesta original no es segura. {11}
 - Slowking y Sneasel están prohibidos en Modified, no en un sellado Unlimited. {12}
 #407
-- Eliges a qué rival afecta la protección, sin importar a cuál atacaste. {1,2}
+- Al usarlo, eliges de cuál de los dos rivales te protege. Puede ser distinto del que atacaste. {1,2}
 #408
 - Cuenta los Pokémon en juego de los cuatro jugadores. {1}
 #409
-- Sólo sirve para ti, porque su texto no dice «tú» ni «tu». {1}
+- Sólo robas tú. La carta no te deja elegir a tu compañero. {1}
 #410
-- No puedes descartar Energías de tu compañero para tu ataque. {1}
+- Las Energías que descartas para este ataque tienen que ser tuyas, no de tu compañero. {1}
 #411
 - Al ponerlo en juego declaras a qué rival afecta. Al otro no le hace nada. {1}
 - Dos Dark Ampharos del mismo equipo pueden apuntar al mismo rival: 20 por cada Energía unida. {2}
 #412
-- Al usarlo, eliges a un solo rival. {1}
+- Al usarlo, eliges a cuál de los dos rivales se le devolverá el golpe. {1}
 #413
 - Mueve contadores entre Pokémon del mismo rival, nunca de un rival al otro. {1}
 #414
 - Mueve contadores entre tus Pokémon o entre los de tu compañero, nunca de un jugador al otro. {1}
 #415
-- Declaras un rival. Él elige qué Pokémon de tu equipo cambia, y después tú eliges el suyo. {1}
+- Eliges a un rival. Ese rival elige qué Pokémon de tu equipo se cambia, y después tú eliges cuál de los suyos entra. {1}
 #416
-- Puedes usarlo para tu compañero. {1}
+- Puedes usar el poder en beneficio de tu compañero. {1}
 #417
 - Si tu carta hace que tu compañero descarte Energías que no son Incoloras, también vuelven a su mano. {1}
 #418
@@ -88,23 +88,23 @@
 #419
 - Puedes mover Energía Planta entre los Pokémon de tu compañero, pero no de un jugador a otro. {1}
 #420
-- Puedes atacar a un rival y dirigir el daño a un Pokémon del otro. Así evitas la moneda del Bebé. {1,2}
+- Puedes atacar a un rival y hacerle el daño a un Pokémon del otro. Si el segundo tiene un Bebé Activo, así evitas su moneda. {1,2}
 #421
-- Puedes usarlo para ti o para tu compañero. El turno que termina es el de quien jugó la carta. {1}
+- Puedes elegir que el efecto sea para ti o para tu compañero. El turno que termina es el tuyo, que jugaste la carta. {1}
 #422
 - Si la usas en un Pokémon de tu compañero, él puede volver a evolucionarlo en su turno. {1}
 #423
 - Tú robas las 2 cartas y luego eliges si baraja 2 tu compañero o tú. {1}
 #424
-- Contaría sólo a un rival. La respuesta original no es segura. {1}
+- Contaría sólo las cartas de uno de los dos rivales. La respuesta original no es segura. {1}
 #425
-- Afecta sólo a un rival. {1}
+- El poder frena los Entrenadores de uno solo de los rivales, no de los dos. {1}
 #426
-- Declaras contra qué rival funciona. {1}
+- Al usarlo, eliges a cuál de los dos rivales se le devolverá el golpe. {1}
 #427
-- Un compañero puede usar Night Eyes y el otro Perish Song en su turno, si el rival sigue Dormido. {1}
+- Tú puedes usar Night Eyes en tu turno y tu compañero Perish Song en el suyo, si el Pokémon rival sigue Dormido. {1}
 #428
-- Sólo sirve para ti: otro jugador no evoluciona en tu turno. {1}
+- Sólo puedes evolucionar un Pokémon tuyo. Tu compañero no puede evolucionar en tu turno. {1}
 #429
 - Sirve para ti o para tu compañero, si él tiene un Pokémon en la mano. {1}
 #430
@@ -116,9 +116,9 @@
 #433
 - Al ponerlo en juego declaras si ayuda a ti o a tu compañero. {1}
 #434
-- Detiene sólo a los Bebés del rival declarado. Puedes declarar otra vez cada vez que vuelve a ser Activo. {1}
+- Eliges a un rival, y sólo sus Bebés quedan afectados. Cada vez que Dark Feraligatr vuelve a ser Activo puedes elegir de nuevo. {1}
 #435
-- Debes elegir a qué rival se aplica. {1}
+- Al usarlo, eliges a cuál de los dos rivales afecta. {1}
 #436
 - Puedes copiar un ataque hecho a tu compañero. Qué cuenta como «último turno» quedó pendiente de aclarar. {1}
 #437
@@ -126,7 +126,7 @@
 #438
 - Afecta a los Pokémon de los cuatro jugadores. {1}
 #439
-- Quien la juega elige a un rival y a un miembro de su equipo. Cada uno decide qué Pokémon sube. {1}
+- Quien la juega elige a un rival y a un jugador de su propio equipo. Cada uno de esos dos decide qué Pokémon de su Banca pasa a ser el Activo. {1}
 #440
 - Al ponerlo en juego declaras a qué jugador ayuda. {1}
 #441

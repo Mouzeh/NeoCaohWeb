@@ -2,165 +2,165 @@
 - Copia lo impreso en la carta del Activo rival: PS, tipo, ataques, poderes, Debilidad, Resistencia y Costo de Retirada. No copia su daño, sus cartas unidas, sus condiciones ni sus cambios (Shift, Conversion, Paint, PS extra). {1,9,10}
 - Es automático: se transforma cuando cambia el Activo rival, también en el primer turno, y no puedes elegir no hacerlo. {5,6,7,8}
 - Sólo funciona si Ditto está Activo y sin Condición Especial. Goop Gas Attack lo vuelve Ditto. {2,15}
-- Tiene dos poderes a la vez: Transform y el copiado. Usa los que se activan al recibir daño o quedar KO, y recibe daño de su propio Zzzap. {3,4,46,56}
-- Frente a un Bebé copia también la regla del Bebé. {53}
+- Tiene dos poderes a la vez: Transform y el que copia. Puede usar poderes que se activan al recibir daño o quedar KO, y si copia a Pichu, su propio Zzzap le hace daño. {3,4,46,56}
+- Si copia a un Bebé, también copia la regla del Bebé: quien ataque a Ditto tiene que lanzar la moneda. {53}
 - Las condiciones y los efectos de ataques siguen en Ditto aunque cambie de forma: veneno, Smokescreen, Agility, Crosscounter, Char o Paint. {11,13,14,51}
-- Swords Dance se conserva y sirve con cualquier Slash de 30 de base que copie después. {12}
+- Si Ditto usa Swords Dance y después copia a otro Pokémon con un Slash de 30 de base, ese Slash también hace el daño aumentado. {12}
 - Lo que cambia datos básicos se pierde al transformarse otra vez, como el tipo elegido con Shift o los PS de Giant Growth. {14,54}
 - Tratas cada Energía unida a Ditto como el tipo básico que elijas. Incolora no es un tipo, y Oscura o Metal no dan su efecto extra. {16,17,20}
-- Si no declaras un tipo, la Energía vale lo que es. No puedes cambiarlo en medio de un ataque. {21,22,23}
+- Si no dices qué tipo eliges, la Energía cuenta como lo que es. Y una vez que empezaste a atacar ya no puedes cambiarlo. {21,22,23}
 - Una Double Colorless da 2 Energías de los tipos que quieras, incluso distintos, y puede pagar un costo de 2 Fuego. {18,19,28}
-- Cuenta como carta del tipo declarado: con Electroburn, dos Double Colorless hacen 20 de daño propio. Con Wild Growth sigue dando 2, no 4. {26,27}
+- Para los efectos que cuentan cartas, cada carta cuenta como una del tipo que elegiste. Por ejemplo, si copia Electroburn con dos Double Colorless como Rayo, se hace 20 de daño. Con Wild Growth, cada Double Colorless sigue dando 2, no 4. {26,27}
 - También puedes elegir el tipo de Rainbow Energy. Una Energía Oscura conserva su efecto aunque la trates como otra. {24,25}
-- Fuera de Ditto la Energía vuelve a ser la que era, por ejemplo al moverla con Energy Trans. En la Banca tampoco cambia de tipo. {33,34,35}
-- Rain Dance copiado pide Energía Agua de verdad en la mano. {31,32}
-- No puede evolucionar ni usar Chain Reaction para mirar el mazo. {29,30}
-- Frente a Brock's Ninetales copia sólo a Ninetales, no la carta unida. Si usa Shapeshift, conserva sus Energías de cualquier tipo, y al dejar de copiarla descarta lo que unió. {36,37,38}
+- La Energía vuelve a su tipo normal cuando deja de estar en un Ditto Activo: si la mueves a otro Pokémon con Energy Trans o si Ditto va a la Banca. {33,34,35}
+- Si copia a Blastoise y usa Rain Dance, las cartas de tu mano tienen que ser Energía Agua de verdad. En la mano, Ditto no les cambia el tipo. {31,32}
+- Ditto no puede evolucionar. Tampoco sirve copiar Chain Reaction de Eevee para mirar tu mazo. {29,30}
+- Frente a Brock's Ninetales copia sólo a Ninetales, no la carta que tiene unida. Si Ditto usa entonces Shapeshift, sigue eligiendo el tipo de sus Energías. Cuando deja de copiar a Ninetales, descarta las cartas que unió con ese poder. {36,37,38}
 - Copiando a Sabrina's Alakazam usa los ataques de los Psíquicos de tu propia Banca. {40}
-- Puede copiar a Mysterious Fossil o Clefairy Doll. Si con esos 10 PS ya tenía más daño, se descarta y no cuenta como KO. {39,47}
+- Puede copiar a Mysterious Fossil o Clefairy Doll, que tienen 10 PS. Si Ditto ya tenía más daño que eso, se descarta sin contar como KO, así que tu rival no toma un Premio. {39,47}
 - Si la nueva forma tiene menos PS que el daño acumulado, queda KO en ese momento, antes de que actúe Gold Berry. {41,43}
-- Un KO del Activo rival no lo devuelve a Ditto por un instante: pasa directo a copiar al reemplazo. {42}
-- Si un ataque le hace daño y además le pone una condición, primero cuenta el daño. Si vuelve a ser Ditto y no le alcanzan los PS, queda KO antes de Gold Berry. {44,45}
-- Copiando a un Muk, Ditto se queda como Ditto. {48}
-- Si copia dos veces al mismo Pokémon en un turno, cuenta como el mismo: no repite un poder de una vez por turno. {49}
-- No puede usar Recall con la etapa anterior de lo que copia. {50}
-- Copiando a un Pokémon de Sabrina puede llevar Sabrina's ESP y seguir usándola después. El ruling quedó pendiente de confirmar. {52}
-- Si entra desde la mano directo al puesto Activo, no usa los poderes de «al jugarlo desde la mano». {55}
+- Si el Activo rival queda KO, Ditto no vuelve a su forma ni por un instante: pasa directo a copiar al que entra. {42}
+- Si un ataque le hace daño y además le pone una condición, primero cuenta el daño. La condición lo devuelve a su forma de Ditto, y si con esos PS no aguanta el daño, queda KO antes de que Gold Berry pueda curarlo. {44,45}
+- Si copia a un Muk, el Toxic Gas copiado apaga también a Transform. Por eso Ditto se queda como Ditto. {48}
+- Si en un mismo turno deja de copiar a un Pokémon y vuelve a copiarlo, cuenta como el mismo: no puedes repetir su poder de una vez por turno. {49}
+- No puede usar Recall: Ditto no tiene debajo las etapas anteriores del Pokémon que copia. {50}
+- Mientras copia a un Pokémon de Sabrina puedes unirle Sabrina's ESP, y la conserva aunque después copie a otro. Quienes respondían dejaron este ruling pendiente de confirmar. {52}
+- Si juegas a Ditto desde la mano y queda directo como Activo, no puede usar poderes del Pokémon copiado que digan «cuando lo juegas desde tu mano». {55}
 #80
-- La moneda se lanza ante cualquier ataque que le haga algo a Haunter, también en la Banca, y protege sólo a ese Haunter. {2,3,6}
-- Con dos Haunter se lanza una moneda por cada uno. {7}
-- Se lanza antes de los demás efectos del ataque: parálisis, Sputter o Dark Wave no llegan a impedirlo. {4,5}
-- También cubre el intercambio de contadores de Juxtapose. {9}
-- No se lanza contra poderes, sólo contra ataques, y no frena Eeeeeeek. {1,8}
+- Se lanza la moneda cada vez que un ataque le haría algo a Haunter, también si está en la Banca. Protege sólo a ese Haunter. {2,3,6}
+- Si un ataque afecta a dos Haunter, se lanza una moneda por cada uno. {7}
+- La moneda se lanza antes de los demás efectos del ataque. Por eso Transparency actúa aunque ese mismo ataque Paralice a Haunter o apague poderes, como Sputter o Dark Wave. {4,5}
+- Con cara también evita que Juxtapose intercambie los contadores de Haunter. {9}
+- Sirve sólo contra ataques, no contra poderes. Tampoco frena ataques que no le hacen nada a Haunter, como Eeeeeeek. {1,8}
 #81
-- Es un intercambio: sin cartas en el mazo no se puede usar. {1}
-- Con Here Comes Team Rocket en efecto, Trickery no vuelve a esconder los Premios. Un ruling posterior aclara qué sí puede ponerlos boca abajo: mira Search (Unown-S). {2}
+- El poder intercambia un Premio por la carta de arriba de tu mazo. Si tu mazo está vacío no hay con qué cambiarlo y no puedes usarlo. {1}
+- Si los Premios están a la vista por Here Comes Team Rocket, el que pones con Trickery también queda a la vista. Unown-S sí puede volver a poner Premios boca abajo: mira Search. {2}
 #82
-- Cada carta de Energía Planta da 2 en vez de 1, sólo para ti. Con dos Meganium siguen siendo 2. {2,3}
+- Cada carta de Energía Planta unida a tus Pokémon Planta da 2 en vez de 1. No ayuda al rival, y con dos Meganium siguen siendo 2. {2,3}
 - Una carta que ya da 2 Planta, como un Electrode con Buzzap o una Double Colorless en Ditto, no se duplica. {1}
 - Rainbow Energy da 2, pero sólo como Planta. {4}
 #83
-- Tú eliges: 40 de daño seguros o una moneda por 80. {1}
+- Al atacar eliges: 40 de daño seguros, o lanzar una moneda. Con cara hace 80 y con cruz no hace nada. {1}
 #84
-- Protege sólo al Pokémon que lo usó, de lo que le hagan a él. Los efectos sobre otros o sobre el atacante siguen: Fetch, Stretch Kick, daño a la Banca, Eeeeeeek y Mirror Shell. {1,2,3,6,7,8}
-- Un ruling antiguo decía que frenaba a Wildfire. La regla definitiva, posterior, cubre sólo lo hecho al propio Pokémon. {1,4}
-- Termina si ese Pokémon va a la Banca o evoluciona. No importa que el rival cambie el suyo. {5}
-- El veneno le hace daño igual entre turnos. {10}
-- Mirror Shell devuelve el golpe como ataque, con Debilidad: 30 se vuelven 60 contra Rapidash. {9}
-- Los dos Pokémon pueden estar bajo Agility a la vez. {11}
+- Protege sólo al Pokémon que usó Agility y sólo de lo que le hagan a él. El resto del ataque rival sigue: puede robar cartas con Fetch, dañar tu Banca o usar Eeeeeeek. Tampoco evita el golpe que devuelve Mirror Shell. {1,2,3,6,7,8}
+- Agility no frena a Wildfire, porque ese ataque descarta cartas de tu mazo y no le hace nada al Pokémon. Un ruling antiguo decía lo contrario y quedó reemplazado. {1,4}
+- El efecto termina si el Pokémon que usó Agility va a la Banca o evoluciona. Que el rival cambie su Activo no lo termina. {5}
+- Si ese Pokémon ya estaba Envenenado, el veneno le sigue poniendo contadores entre turnos. {10}
+- Si Rapidash ataca a un Dark Wartortle que preparó Mirror Shell, el golpe devuelto aplica Debilidad: 30 se vuelven 60. {9}
+- Los dos Activos pueden estar protegidos por Agility al mismo tiempo. {11}
 #85
-- Se elige un ataque concreto. Si hay dos con el mismo nombre y distinto daño, bloqueas uno solo. {1}
+- Eliges un solo ataque. Si el Pokémon tiene dos con el mismo nombre y distinto daño, bloqueas uno y puede usar el otro. {1}
 - Contra Sabrina's Alakazam puedes elegir un ataque que le llega por Psylink. {2}
-- Termina cuando ese Pokémon va a la Banca. {3}
+- El efecto termina cuando el Pokémon bloqueado va a la Banca. {3}
 #86
-- Recall no permite usarlo desde Giovanni's Gyarados. {1}
+- Si Giovanni's Magikarp ya evolucionó a Gyarados, no puedes usar Recall para repetir Ancestral Memory. {1}
 #87
 - Puedes repartir las Energías o ponerlas todas en el mismo Pokémon. {1,2}
-- Puedes tomar menos de las que indican las caras. {3}
+- Por cada cara puedes tomar una Energía, pero no estás obligado: puedes tomar menos. {3}
 #88
 - Evita todo lo que el ataque le haga a Mewtwo: daño, cambio, descarte de Energía o volver a la mano. {1}
-- El ataque rival no falla: lo que no toca a Mewtwo, como Fetch, sigue. {2}
+- El ataque rival no falla: las partes que no tocan a Mewtwo sí ocurren, como robar una carta con Fetch. {2}
 #89
 - El efecto se pierde si Porygon va a la Banca. {1}
 #90
-- El daño por cada cruz lo recibe el Defensor, no la Banca. {1}
+- El rival lanza una moneda por cada Pokémon de su Banca, pero el daño de las cruces lo recibe el Defensor, no la Banca. {1}
 #91
-- No hay límite de Energías. {1}
+- No hay límite: se lanza una moneda por cada Energía unida a Exeggutor, tenga las que tenga. {1}
 - Se cuenta la Energía, no las cartas: una Double Colorless son 2 monedas, y con Wild Growth tres Planta son 6. {2,3}
 #92
-- Una Rainbow Energy también cuenta y se lanza su moneda. {1}
+- Una Rainbow Energy unida a Houndoom también cuenta como Oscura, así que se lanza una moneda por ella. {1}
 #93
-- Se cuenta la Energía Fuego que da cada carta: una sola carta que dé 2 Fuego cubre dos caras. {1,2}
+- Por cada cara hay que descartar una Energía Fuego. Si una sola carta da 2 Fuego, descartarla cubre dos caras. {1,2}
 #94
 - Giovanni's Nidoking no cuenta: el nombre tiene que ser exactamente Nidoking. {1}
 #95
-- Mover las Energías y volver a la mano dependen de la misma cara. {2}
-- Miracle Energy movida a otro Pokémon se descarta igual al final del turno. Si se quedó en Azumarill, vuelve a la mano con él. {1,3}
+- Las dos partes dependen de la misma moneda: con cara mueves 2 Energías y Azumarill vuelve a tu mano. Con cruz no pasa ninguna de las dos. {2}
+- Si mueves una Miracle Energy a otro Pokémon, se descarta igual al final del turno. Si se quedó en Azumarill, vuelve a tu mano con él. {1,3}
 #96
 - El efecto termina si Poliwag va a la Banca, evoluciona o queda KO. {1}
 #97
-- Puedes descartar una Energía que Energy Burn convirtió en Fuego. {1}
+- Si Charizard usó Energy Burn, sus Energías convertidas en Fuego también se pueden descartar para este ataque. {1}
 #98
-- Son dos monedas. Si la segunda es cruz, el ataque no hace nada, sin importar la primera. {1,2}
-- Con la segunda en cara hace 40. Si la primera también fue cara, suma 40 al propio Pineco y 10 a cada Pokémon en Banca. {1}
+- Se lanzan dos monedas en orden. Si la segunda sale cruz, el ataque no hace nada, aunque la primera haya sido cara. {1,2}
+- Si la segunda sale cara, hace 40 al Defensor. Si la primera también fue cara, Pineco se hace además 40 a sí mismo y 10 a cada Pokémon de las dos Bancas. {1}
 #99
-- Sólo falla si la Banca del rival está llena. {1}
+- Lo único que impide usarlo es que la Banca del rival esté llena, porque el Pokémon sale de su descarte y va a su Banca. {1}
 #100
 - Si tienes el Pokémon en el mazo debes ponerlo en la Banca. Si no lo tienes, puedes usarlo igual para barajar. {1}
 #101
 - En la Banca no se aplican Debilidad ni Resistencia, salvo que la carta lo pida expresamente. {1}
 #102
 - Un Pokémon lleva como máximo un contador Char. {1}
-- Se quita al evolucionar, involucionar o salir de juego. La Banca y Full Heal Energy no lo quitan. {2,3,4}
-- Tras cada turno se lanza una moneda, y con cruz se ponen 2 contadores: no es daño de ataque. {5}
-- Si los dos Activos lo tienen, las monedas van a la vez. En un doble KO, pone primero su Activo quien juega el próximo turno. {6}
+- El contador se quita si el Pokémon evoluciona, involuciona o sale de juego. Ir a la Banca o unirle Full Heal Energy no lo quita. {2,3,4}
+- Después de cada turno, el dueño del Pokémon con el contador lanza una moneda. Con cruz se le ponen 2 contadores de daño, que no cuentan como daño de ataque. {5}
+- Si los dos Activos tienen el contador, las monedas se lanzan a la vez. Si los dos quedan KO, pone primero su nuevo Activo quien juega el próximo turno. {6}
 #103
-- La moneda se lanza ya al terminar ese mismo turno. {1}
+- La primera moneda de este efecto se lanza al terminar el mismo turno en que Snorlax atacó, no en el siguiente. {1}
 #104
 - Se lanzan todas las monedas, aunque el rival ya haya recibido daño para quedar KO. {1}
-- Un Electrode con Buzzap en Fuego es una sola carta: una moneda. {2}
-- Orden: Smokescreen, monedas del ataque y al final el descarte. {3}
+- Un Electrode convertido en Energía Fuego con Buzzap da 2 Fuego pero es una sola carta, así que se lanza una sola moneda por él. {2}
+- Si Charizard está bajo Smokescreen, primero se lanza esa moneda, después las del ataque y al final se descartan las Energías. {3}
 #105
-- El efecto queda en el Pokémon cambiado hasta que va a la Banca, evoluciona o sale de juego. No importa lo que pase con Porygon. {1,3,4}
+- El cambio queda en el Pokémon que recibió el efecto hasta que vaya a la Banca, evolucione o salga de juego. Sigue aunque Porygon se vaya. {1,3,4}
 - Puedes elegir Oscuro o Metal, pero no Incoloro. {2}
-- En Ditto se mantiene entre formas. Si una forma no tiene Debilidad, no hay nada que cambiar, y vuelve a contar con la siguiente que sí tenga. {5,6}
-- Si un tipo es Debilidad y Resistencia a la vez, primero se duplica y luego se resta 30. {7}
+- Si se lo haces a un Ditto, el cambio lo acompaña aunque copie a otro. Si copia a uno sin Debilidad no hay nada que cambiar, y el efecto vuelve cuando copie a uno que sí tenga. {5,6}
+- Si un Pokémon termina con Debilidad y Resistencia al mismo tipo, primero se duplica el daño y después se le restan 30. {7}
 #106
-- Double Colorless cuenta como Energía Especial. {1}
+- Para este ataque, una Double Colorless unida al Defensor cuenta como Energía Especial. {1}
 #107
-- Rainbow Energy cuenta como el tipo que elijas. {1}
+- Una Rainbow Energy unida a un Pokémon rival cuenta como el tipo que elijas, así que ese Pokémon recibe el daño. {1}
 #108
-- El golpe devuelto se calcula de nuevo, con Debilidad: 100 recibidos pueden ser 200. Incluye los PlusPower del rival. {1,3}
-- Se resuelve antes de que el atacante se vaya, como con Fade Out. {2}
-- Devuelve el daño completo del ataque, aunque Focus Band lo haya salvado con menos. {4}
-- Mover contadores no es daño: no devuelve Juxtapose. {5}
-- No cuenta como ataque para Focus Band ni para la regla del Bebé. {6,7}
+- El golpe que devuelve Wobbuffet se calcula de nuevo, con la Debilidad de quien lo recibe: si le hicieron 100, puede devolver 200. Incluye lo que sumaron los PlusPower del rival. {1,3}
+- El golpe se devuelve antes de los demás efectos del ataque rival. Si Sabrina's Gastly ataca con Fade Out, lo recibe antes de volver a la mano. {2}
+- Devuelve el daño completo del ataque, aunque Focus Band haya salvado a Wobbuffet y sólo haya perdido una parte de esos PS. {4}
+- Si el ataque sólo mueve contadores, como Juxtapose, no hay daño que devolver. {5}
+- El golpe devuelto no cuenta como un ataque: Focus Band no salva de él, y si lo recibe un Bebé no se lanza su moneda. {6,7}
 #109
-- Devuelve el doble del daño recibido, PlusPower incluidos, y aplica Debilidad y Resistencia. {1,6}
-- No cuenta como ataque para Focus Band ni para la moneda del Bebé. {2,3}
-- El efecto sigue aunque Hitmonchan se duerma, pero se pierde si va a la Banca. {4,5}
-- Si ya estaba preparado, el Agility posterior del rival no lo evita. Si Agility fue primero, sí frena el ataque de Hitmonchan. {7}
-- Otras defensas también valen: Invisible Wall bloquea un golpe de 30 o más. Shadow Images da una moneda aparte. {8,9}
-- Los contadores colocados, como los de Life Drain, no lo activan. {10}
+- Devuelve el doble del daño que recibió Hitmonchan, contando los PlusPower del rival, y después aplica Debilidad y Resistencia. {1,6}
+- Focus Band no salva de este golpe, y si lo recibe un Bebé no se lanza la moneda del Bebé. {2,3}
+- El efecto sigue aunque duerman a Hitmonchan antes de atacarlo, pero se pierde si va a la Banca. {4,5}
+- Si Hitmonchan usó Crosscounter antes, el Agility que el rival use después no evita el golpe devuelto. Si el rival ya estaba bajo Agility, evita el ataque de Hitmonchan. {7}
+- Otras defensas del que recibe el golpe sí valen: Invisible Wall lo bloquea si es de 30 o más, y Shadow Images da su propia moneda para esquivarlo. {8,9}
+- Si un ataque sólo le coloca contadores a Hitmonchan, como Life Drain, no hay daño que devolver. {10}
 #110
-- El daño extra empieza después del ataque: no se suma al propio Crunch. {4}
-- Sube en 20 el daño que ese Pokémon se haga en su turno y el que reciba en tu próximo turno. No aumenta el que él te haga a ti. {3,5}
-- Termina si el Defensor va a la Banca, no si va Houndoom. {1,2}
+- Los 20 extra empiezan a contar después de este ataque: no se suman al propio Crunch. {4}
+- Hasta el final de tu próximo turno, el Defensor recibe 20 más de cada ataque: de los tuyos y también del daño que se haga a sí mismo. No aumenta el daño que él te hace a ti. {3,5}
+- El efecto termina si el Pokémon atacado va a la Banca. Que Houndoom vaya a la Banca no lo termina. {1,2}
 #111
-- Contra un Bebé hay que lanzar la moneda de la regla del Bebé, aunque Scare esté activo. {1}
+- Si el Defensor es un Bebé, hay que lanzar la moneda de la regla del Bebé para usar este ataque, aunque Scare esté activo. {1}
 #112
-- Impide sólo la unión normal de Energía desde la mano. Rain Dance, Buzzap, Energy Absorption y Energy Trans siguen funcionando. {2,4,5,6}
-- Blaine no se puede jugar, porque reemplaza esa unión. Un ruling anterior decía lo contrario y quedó anulado. {3,5,6}
-- Termina si el Pokémon va a la Banca. {1}
+- Impide sólo la unión normal de Energía del turno al Pokémon afectado. Lo que une o mueve Energía de otra forma sigue funcionando: Rain Dance, Buzzap, Energy Absorption y Energy Trans. {2,4,5,6}
+- No puedes usar Blaine sobre ese Pokémon, porque reemplaza a la unión normal del turno. Un ruling anterior decía lo contrario y quedó anulado. {3,5,6}
+- El efecto termina si el Pokémon afectado va a la Banca. {1}
 #113
-- Lo frena lo que evita todos los efectos, como Transparency. Lo que sólo evita daño no. {1}
+- Este ataque mueve contadores, no hace daño. Lo frena lo que evita todos los efectos de un ataque, como Transparency, pero no lo que evita sólo el daño. {1}
 #114
-- Descartar la Energía Oscura es obligatorio, y sólo una. {1,4}
-- Con una carta Darkness Energy hace 60. Con otra que dé Oscura (Rainbow, Miracle, Electrode) hace 50. {2}
-- Esos 10 extra se suman después de Debilidad y Resistencia. {3}
+- Si Houndoom tiene Energía Oscura, estás obligado a descartar una al atacar. No puedes descartar más de una. {1,4}
+- Si descartas una carta Darkness Energy hace 60. Si descartas otra carta que da Oscura (Rainbow, Miracle o un Electrode con Buzzap) hace 50. {2}
+- Los 10 extra de la carta Darkness Energy se suman después de Debilidad y Resistencia. {3}
 #115
-- El daño va primero: la Energía Oscura que unes con el ataque no suma en ese golpe. {1}
+- El daño va primero. La Energía Oscura que este ataque trae del descarte se une después, así que no suma en ese mismo golpe. {1}
 #116
-- Mr. Mime no recibe daño: su poder se apaga recién después. {1}
+- Este ataque apaga los poderes después de hacer su daño. Contra Mr. Mime el golpe llega a 40 por Debilidad, y como Invisible Wall todavía funciona, no recibe nada. {1}
 #117
-- El rival puede evitarlo cambiando a Gastly o sin atacar. {1}
-- Un KO por veneno o Char no lo activa. {2}
+- El rival puede evitar el efecto: cambiando a Gastly con Gust of Wind o simplemente no atacando ese turno. {1}
+- Si a Gastly lo dejan KO el veneno o Char, y no un Pokémon rival, el efecto no se activa. {2}
 #118
-- Copiado con Metronome o ESP hace 50 aunque no haya Energía Fuego, sin el efecto adicional. {1}
+- Si otro Pokémon lo copia con Metronome o ESP, hace los 50 aunque no tenga Energía Fuego. Sin Energía Fuego no se lanzan monedas ni se descartan Energías del Defensor. {1}
 #119
-- El rival puede volver a evolucionar en su turno, y por otra rama si quiere. {1,2,4}
-- Si llegó a Fase 2 con Pokémon Breeder, vuelve directo al Básico. {3}
-- También devuelve a su Bebé a un Básico que evolucionó de él. {5}
-- Si la involución lo deja KO, Focus Band se activa. {6}
+- El dueño del Pokémon que involucionó puede evolucionarlo otra vez en su turno, incluso a una Evolución distinta de la que tenía. {1,2,4}
+- Si el Pokémon llegó a Fase 2 con Pokémon Breeder, no tiene Fase 1 debajo: vuelve directo al Básico. {3}
+- Si un Básico evolucionó de un Bebé, este ataque devuelve el Básico a la mano y queda el Bebé en juego. {5}
+- Si al involucionar el Pokémon queda KO por el daño que ya tenía, Focus Band puede salvarlo. {6}
 #120
 - Se juega como 20×: 20 de daño por cada cara. {1}
 #121
-- Si el rival evita el golpe con Transparency, Chansey se hace igual los 80 de daño. {1}
+- Chansey se hace sus 80 de daño aunque el rival evite el golpe con Transparency. {1}
 #122
-- Si el Pokémon que traes es un Bebé, no se lanza la moneda del Bebé. {1}
+- Si traes un Bebé de la Banca rival, no se lanza la moneda del Bebé, porque el ataque ya empezó contra otro Pokémon. {1}
 #123
-- Contra Misty's Tentacruel, Flee se resuelve primero y Dragon Tornado después: el último cambio lo eliges tú. {1}
-- Este ruling dice que Tentacruel no recibe el daño, pero el de Flee dice que lo recibe antes de cambiarse. {1}
+- Si atacas a Misty's Tentacruel, primero su dueño puede cambiarlo con Flee y después actúa Dragon Tornado. El último cambio lo eliges tú, que eres quien ataca. {1}
+- En NEOTCG, Tentacruel recibe el daño antes de cambiarse, como dicen los rulings de Flee. Un ruling de Dragon Tornado decía que se iba sin recibirlo. {1}
 #124
 - Puedes usarlo sin cartas en la mano. {1}
 - El rival debe esperar a que termines de robar las 7 cartas. {2}

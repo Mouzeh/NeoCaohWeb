@@ -1,86 +1,86 @@
 #400
 - In Base-Neo you can retreat as many times as you want during your turn, as long as you pay for each one. The exception is a Confused Pokémon: if it flips tails, it can't retreat again that turn.
 - When you retreat, your Active swaps places with another Pokémon on your Bench. That's why you can do it with a full Bench, and why a different Pokémon has to come in. With another retreat that same turn, you can bring the first one back.
-- The Energy is discarded from the Pokémon, not your hand, and you can't overpay.
+- The Energy you pay is discarded from the retreating Pokémon, not from your hand. You can't discard more than it costs.
 - Retreating doesn't remove damage, but it does remove Special Conditions and attack effects.
 - A Confused Pokémon that fails its flip can't try again that turn, even if you cure it. If it evolves, it can.
 #401
-- You may shuffle or cut your opponent's deck after they shuffle.
+- When your opponent shuffles their deck, you may cut it or shuffle it afterwards.
 - You don't shuffle at random times, only when a rule or card says so. Doing it for no reason is penalized.
-- If the card says to shuffle cards into the deck and there are none, don't shuffle. If it says to shuffle afterwards, do.
-- One answer about Gambler with an empty hand says you do shuffle.
+- If a card asks you to return cards to the deck and shuffle, but there are none to return, you don't shuffle. If it asks you to search and then shuffle, you always shuffle.
+- Cards that shuffle your whole hand, like Gambler, are the exception: you shuffle your deck even with no cards in hand.
 #402
 - In tournaments, the flip for who goes first comes before drawing your hand.
 - With no Basics in hand you mulligan, as many times as needed, until you have one.
 - For an opponent's mulligan you may draw 0, 1 or 2 cards. Say how many before drawing.
-- The second player doesn't have to reveal whether they had a Basic before drawing those cards.
-- In tournaments, each player resolves their mulligans separately, the first player first. The compendium's notes on this replace the answer that both start over.
-- If the second player already drew 2 cards and then mulligans, they draw 9.
-- The starting Pokémon already placed can't be swapped for a card drawn later.
-- One answer asks you to place nothing until both players can start.
+- If the opponent takes a mulligan, the second player can draw the extra cards without first saying whether they have a Basic themselves.
+- At tournaments, if neither player has a Basic, the player going first resolves their mulligans until they can place a Pokémon, and then the other player does. An older answer said both restarted at once.
+- If the second player drew 2 cards from the opponent's mulligan and then has to take a mulligan too, they draw 9 cards instead of 7.
+- If you already placed your starting Pokémon, you can't swap it for one you draw later from the opponent's mulligan.
+- Outside tournaments, one answer recommends not placing your starting Pokémon until both players have a Basic.
 - Pokémon are placed face down and turned over just before starting.
-- The tournament procedure only clarifies the start. It doesn't change the game rules.
+- This tournament order clarifies how the game starts, but doesn't change the other rules of the game.
 - Draw your hand first, then set out the Prizes.
 - A Baby is a valid starting Basic: if it's your only one, you have to play it.
 #403
 - There are five Special Conditions: Asleep, Confused, Paralyzed, Poisoned and Burned. They go away on evolving, devolving, moving to the Bench or leaving play.
-- Since January 2002, a power that shuts off while Asleep, Confused or Paralyzed also shuts off while Poisoned or Burned. If the power doesn't mention that limit, it keeps working.
-- Asleep, Confused and Paralyzed replace each other. Poison and Burn add to any of them. Char is something else and also adds.
+- Since January 2002, if a power's text says it doesn't work while the Pokémon is Asleep, Confused or Paralyzed, it doesn't work while Poisoned or Burned either. If the power doesn't mention that limit, it keeps working.
+- A Pokémon can have only one of these three at a time: Asleep, Confused or Paralyzed. The new one replaces the old. Poisoned and Burned add to any of them, and so does the Char counter.
 - Evolving cures conditions but doesn't remove damage.
-- Asleep: the owner flips at the end of each turn, including the turn it fell Asleep. It's mandatory. If it wakes before your turn, it acts normally.
-- If both Actives are Asleep, flip at the same time. If order matters, the player whose turn is next goes first.
+- Asleep: after each turn, the owner flips a coin to wake it up, including at the end of the turn it fell asleep. It's mandatory. If it wakes before its owner's turn, it can act as normal.
+- If both Actives are Asleep, flip at the same time. If the order matters, the player whose turn is next flips first.
 - Poisoned: it gets counters at the end of each turn, including the one it was Poisoned on. It isn't damage, so Metal doesn't prevent it.
-- A new Poison replaces the old one: a normal Poison on top of Toxic lowers it from 20 to 10.
+- A new Poison replaces the old one, even if it's weaker: if a Pokémon had Toxic and gets normal Poison, it goes from 2 counters to 1.
 - Paralyzed: it lasts until the end of its owner's next turn.
-- Confused: damage to itself uses the Pokémon's own type, with its Weakness and Resistance. Kadabra takes 40, Mr. Mime is Knocked Out and Aerodactyl takes nothing.
+- Confused: if the flip fails, the Pokémon does 20 damage to itself of its own type, and its Weakness and Resistance apply. Kadabra takes 40, Mr. Mime is Knocked Out and Aerodactyl takes nothing.
 - Order when attacking: Baby flip, Confusion flip, then the attack's flips.
 - If the attack asks for a flip to apply a condition, flip even if the Defending Pokémon already has it.
-- Going to the Bench clears attack effects like Smokescreen. You can retreat a Pokémon and bring it back in the same turn.
+- On going to the Bench, a Pokémon loses effects of attacks, like Smokescreen. In Base-Neo you can retreat it and bring it back the same turn to clear them.
 #404
 - You can play as many Trainers as you like on your turn, including several PlusPower or Defender.
 - Order: pay the cost, resolve the effect, discard the card. That's why Item Finder can't recover itself.
-- With Energy Retrieval you can't recover the same card you gave up.
+- In NEOTCG, Energy Retrieval can't get back the same card you discarded to play it.
 - PlusPower and Koga's Ninja Trick aren't Pokémon Tools: they can sit alongside one.
 #405
 - You win if you take your last Prize, if your opponent has no Pokémon in play, or if they can't draw at the start of their turn.
 - Running out of Pokémon is an immediate loss, not at the end of the turn.
 - An empty deck alone doesn't make you lose. You lose when you have to draw at the start of your turn, also if you emptied it with Professor Oak.
-- If both win at once, whoever can replace their Active wins. If that doesn't settle it, there's Sudden Death.
-- Taking the last Prize and being left with no Pokémon while the opponent can replace theirs also leads to Sudden Death.
-- If you take your last Prize with an attack, you win before Poison Knocks you Out.
+- If both players meet a win condition at once, the one who can still put in a new Active wins. If that doesn't settle it, play Sudden Death.
+- There's also Sudden Death if you take your last Prize but are left with no Pokémon, and your opponent can still put in a new Active.
+- If you take your last Prize with an attack, you win right then. It doesn't matter that Poison was going to Knock Out your Active at the end of the turn.
 #406
 - An official team tournament needed at least four teams.
 - A Master Professor as head judge raises the tournament's K value.
 - You can talk or signal to your teammate if everyone can hear or see it. Notes aren't allowed.
 - For an opponent's mulligan, each player on the team may draw 1 card. One player can't draw both.
 - Poison and Burn are counted after each player's turn.
-- If you use a Supporter on another player, you spend yours for that turn. They keep theirs.
+- If you use a Supporter on another player, it counts as your Supporter for the turn. That player can still use their own.
 - You can't attack your teammate or use their powers.
-- A power aimed at an opponent who was eliminated doesn't change target.
-- With two Drowzee under your control you can affect one opponent with each.
-- Dark Tyranitar's Fling Away would only reach the Bench of the opponent you attacked. The original answer isn't certain.
+- If a power was affecting an opponent and that opponent is eliminated, the power doesn't switch to the other one.
+- If you control two Drowzee, you can use each one's power on a different opponent.
+- Dark Tyranitar's Fling Away would damage only the Bench of the opponent you attacked. The original answer isn't certain.
 - Slowking and Sneasel are banned in Modified, not in an Unlimited sealed event.
 #407
-- You choose which opponent the protection affects, whichever one you attacked.
+- When you use it, choose which of the two opponents it protects you from. It can be a different one from the one you attacked.
 #408
 - It counts the Pokémon in play of all four players.
 #409
-- It only works for you, because its text doesn't say "you" or "your".
+- Only you draw. The card doesn't let you choose your teammate.
 #410
-- You can't discard your teammate's Energy for your attack.
+- The Energy you discard for this attack must be yours, not your teammate's.
 #411
 - When you put it into play, declare which opponent it affects. It does nothing to the other.
 - Two Dark Ampharos on the same team can target the same opponent: 20 for each Energy attached.
 #412
-- When you use it, choose a single opponent.
+- When you use it, choose which of the two opponents the hit will be returned to.
 #413
 - It moves counters among one opponent's Pokémon, never from one opponent to the other.
 #414
 - It moves counters among your Pokémon or among your teammate's, never from one player to the other.
 #415
-- Declare an opponent. They choose which of your team's Pokémon switches, then you choose theirs.
+- Choose one opponent. That opponent picks which of your team's Pokémon is switched, and then you pick which of theirs comes in.
 #416
-- You can use it for your teammate.
+- You can use the power for your teammate's benefit.
 #417
 - If your card makes your teammate discard non-Colorless Energy, it also returns to their hand.
 #418
@@ -88,23 +88,23 @@
 #419
 - You can move Grass Energy among your teammate's Pokémon, but not from one player to another.
 #420
-- You can attack one opponent and direct the damage to the other's Pokémon. That way you avoid the Baby flip.
+- You can attack one opponent and do the damage to a Pokémon of the other. If the second has a Baby as their Active, that avoids its flip.
 #421
-- You can use it for yourself or your teammate. The turn that ends is that of whoever played the card.
+- You can choose for the effect to go to you or your teammate. The turn that ends is yours, since you played the card.
 #422
 - If you use it on your teammate's Pokémon, they can evolve it again on their turn.
 #423
 - You draw the 2 cards and then choose whether you or your teammate shuffles 2.
 #424
-- It would count only one opponent. The original answer isn't certain.
+- It would count only one of the two opponents. The original answer isn't certain.
 #425
-- It affects only one opponent.
+- The power stops the Trainers of only one opponent, not both.
 #426
-- Declare which opponent it works against.
+- When you use it, choose which of the two opponents the hit will be returned to.
 #427
-- One teammate can use Night Eyes and the other Perish Song on their turn, if the opponent is still Asleep.
+- You can use Night Eyes on your turn and your teammate Perish Song on theirs, if the opposing Pokémon is still Asleep.
 #428
-- It only works for you: another player doesn't evolve on your turn.
+- You can evolve only your own Pokémon. Your teammate can't evolve on your turn.
 #429
 - It works for you or your teammate, if they have a Pokémon in hand.
 #430
@@ -116,9 +116,9 @@
 #433
 - When you put it into play, declare whether it helps you or your teammate.
 #434
-- It stops only the declared opponent's Babies. You can declare again each time it becomes Active.
+- Choose one opponent, and only their Babies are affected. Each time Dark Feraligatr becomes Active again, you can choose again.
 #435
-- You must choose which opponent it applies to.
+- When you use it, choose which of the two opponents it affects.
 #436
 - You can copy an attack made against your teammate. What counts as "last turn" was left to be clarified.
 #437
@@ -126,7 +126,7 @@
 #438
 - It affects all four players' Pokémon.
 #439
-- Whoever plays it chooses an opponent and a member of their own team. Each decides which Pokémon to bring up.
+- The player using it chooses one opponent and one player on their own team. Each of those two decides which of their Benched Pokémon becomes the Active.
 #440
 - When you put it into play, declare which player it helps.
 #441
