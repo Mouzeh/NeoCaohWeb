@@ -56,7 +56,7 @@ onBeforeUnmount(() => clearTimeout(reloj));
         :loading="prioridad ? 'eager' : 'lazy'"
         decoding="async"
       />
-      <AppIcon v-else name="cards" class="w-6 h-6" />
+      <ReglasIconoDuda v-else :id="res.tema.s" />
     </component>
 
     <div class="min-w-0">

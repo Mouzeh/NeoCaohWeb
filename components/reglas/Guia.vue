@@ -176,9 +176,17 @@ useHead(() => {
             <button v-if="q" type="button" class="campo-x" :aria-label="t.borrar" @click="q = ''"><AppIcon name="plus" class="w-5 h-5 rotate-45" /></button>
           </form>
 
-          <div v-if="!slug" class="mt-4 flex flex-wrap items-center gap-x-1 gap-y-0 text-white/75">
-            <span class="mr-2">{{ t.probar }}</span>
-            <button v-for="s in t.sugerencias" :key="s" type="button" class="sugerencia" @click="sugerir(s)">{{ s }}</button>
+          <div v-if="!slug" class="mt-7">
+            <p class="text-white/80">{{ t.probar }}</p>
+            <ul class="mt-2.5 flex flex-wrap gap-2 list-none max-w-[680px]">
+              <li v-for="s in t.sugerencias" :key="s.q">
+                <button type="button" class="sugerencia" @click="sugerir(s.q)">
+                  <span v-if="s.c && datos.cartas[s.c]" class="sug-carta" :style="{ backgroundImage: `url(${imagenCarta(datos.cartas[s.c].id)})` }" aria-hidden="true" />
+                  <ReglasIconoDuda v-else-if="s.i" :id="s.i" />
+                  {{ s.q }}
+                </button>
+              </li>
+            </ul>
           </div>
           <NuxtLink :to="pathOtro" class="idioma"><AppIcon name="language" class="w-5 h-5" /> {{ t.otroIdioma }}</NuxtLink>
         </div>
@@ -193,7 +201,7 @@ useHead(() => {
     </section>
 
     <div ref="zona" class="px-5 sm:px-6 md:px-[6vw]">
-    <div class="max-w-[1300px] mx-auto flex flex-col lg:pb-28 lg:grid lg:grid-cols-[250px_minmax(0,1fr)] lg:gap-14">
+    <div class="max-w-[1300px] mx-auto flex flex-col lg:pb-28 lg:grid lg:grid-cols-[272px_minmax(0,1fr)] lg:gap-12">
       <!-- Filtros -->
       <aside class="filtros">
         <div class="filtro">
@@ -218,7 +226,7 @@ useHead(() => {
             </select>
             <span class="flecha" aria-hidden="true" />
           </label>
-          <ul class="hidden lg:block list-none -ml-3">
+          <ul class="dudas hidden lg:block">
             <li v-for="d in datos.dudas" :key="d.id">
               <NuxtLink
                 :to="ruta(cartaSlug, duda?.id === d.id ? undefined : d.slug)"
@@ -226,7 +234,7 @@ useHead(() => {
                 :aria-current="duda?.id === d.id || undefined"
                 @click="irAResultados"
               >
-                <span>{{ d.n }}</span><span v-if="!carta" class="text-white/45 tabular-nums">{{ d.q }}</span>
+                <ReglasIconoDuda :id="d.id" /><span class="flex-1 min-w-0">{{ d.n }}</span><AppIcon v-if="duda?.id === d.id" name="plus" class="w-5 h-5 rotate-45" /><span v-else-if="!carta" class="duda-n">{{ d.q }}</span>
               </NuxtLink>
             </li>
           </ul>
@@ -297,6 +305,20 @@ useHead(() => {
           </ul>
         </section>
 
+        <!-- En computador esta lista ya está a la izquierda -->
+        <section class="lg:hidden">
+          <h2 class="titulo mb-6">{{ t.porDuda }}</h2>
+          <ul class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 list-none">
+            <li v-for="d in datos.dudas" :key="d.id">
+              <NuxtLink :to="ruta(undefined, d.slug)" class="ficha" @click="irAResultados">
+                <ReglasIconoDuda :id="d.id" />
+                <span class="leading-tight font-medium">{{ d.n }}</span>
+                <span class="text-sm text-white/60">{{ t.nReglas(d.q) }}</span>
+              </NuxtLink>
+            </li>
+          </ul>
+        </section>
+
         <section>
           <h2 class="titulo mb-6">{{ t.rapidas }}</h2>
           <details v-for="f in t.faq" :key="f.q" class="faq">
@@ -347,8 +369,11 @@ useHead(() => {
 .campo::-webkit-search-cancel-button { display: none; }
 .campo-x { position: absolute; right: 10px; top: 10px; width: 48px; height: 48px; display: grid; place-items: center; color: var(--night); border-radius: 12px; }
 .campo-x:hover { background: rgba(16, 13, 38, 0.08); }
-.sugerencia { min-height: 44px; padding: 0 0.6rem; color: #fff; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.4); text-underline-offset: 5px; }
-.sugerencia:hover { text-decoration-color: var(--aqua); }
+.sugerencia { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 46px; padding: 5px 1.05rem 5px 5px; border-radius: 99px; background: var(--night); color: #fff; font-weight: 500; transition: background-color 0.2s, color 0.2s; }
+.sugerencia:hover { background: #fff; color: var(--night); }
+.sugerencia:active { transform: scale(0.97); }
+.sugerencia :deep(.icono) { width: 36px; height: 36px; border-radius: 50%; background: color-mix(in srgb, var(--c) 26%, var(--night)); }
+.sug-carta { flex: none; width: 36px; height: 36px; border-radius: 50%; background-size: 175%; background-position: 50% 21%; background-color: var(--panel); }
 .idioma { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; margin-top: 0.75rem; color: var(--aqua2); }
 .idioma:hover { text-decoration: underline; text-underline-offset: 4px; }
 
@@ -369,13 +394,18 @@ useHead(() => {
 @media (max-width: 1023px) {
   .filtro-tit { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
-.boton-carta { width: 100%; min-width: 0; height: 48px; display: flex; align-items: center; gap: 0.6rem; padding: 0 0.9rem; border-radius: 12px; background: var(--panel); color: #fff; font-size: 1rem; text-align: left; text-overflow: ellipsis; transition: background-color 0.2s; }
+.boton-carta { width: 100%; min-width: 0; height: 52px; display: flex; align-items: center; gap: 0.6rem; padding: 0 0.9rem; border-radius: 12px; background: var(--panel); color: #fff; font-size: 1rem; text-align: left; text-overflow: ellipsis; transition: background-color 0.2s; }
 .boton-carta:hover { background: #2c246b; }
-.flecha { position: absolute; right: 14px; top: 19px; width: 9px; height: 9px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
-.duda { display: flex; justify-content: space-between; gap: 0.75rem; align-items: center; min-height: 40px; padding: 0.3rem 0.75rem; border-radius: 9px; color: rgba(255, 255, 255, 0.8); line-height: 1.25; }
-.duda:hover { background: rgba(255, 255, 255, 0.06); color: #fff; }
-.duda[aria-current] { background: var(--aqua); color: var(--night); font-weight: 500; }
-.duda[aria-current] span { color: inherit; }
+.flecha { position: absolute; right: 14px; top: 20px; width: 9px; height: 9px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
+.dudas { list-style: none; padding: 0.4rem; border-radius: 16px; background: var(--ink2); }
+.duda { display: flex; gap: 0.7rem; align-items: center; min-height: 44px; padding: 0.3rem 0.75rem 0.3rem 0.35rem; border-radius: 12px; color: rgba(255, 255, 255, 0.85); line-height: 1.2; transition: background-color 0.2s, color 0.2s; }
+.duda:hover { background: var(--panel); color: #fff; }
+.duda-n { font-size: 0.875rem; color: rgba(255, 255, 255, 0.55); font-variant-numeric: tabular-nums; }
+.duda[aria-current] { background: var(--indigo); color: #fff; font-weight: 600; }
+.duda[aria-current] :deep(.icono), .duda:hover :deep(.icono), .ficha:active :deep(.icono) { background: var(--c); color: var(--night); }
+.ficha { height: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; padding: 0.85rem; border-radius: 14px; background: var(--ink2); }
+.ficha :deep(.icono) { margin-bottom: 0.35rem; }
+.ficha:hover { background: var(--panel); }
 
 .titulo { font-family: "Barlow Condensed", sans-serif; font-weight: 900; font-style: italic; font-size: clamp(2.1rem, 4.5vw, 3rem); line-height: 1; text-wrap: balance; }
 .quitar { min-height: 44px; padding: 0 1.1rem; border-radius: 99px; border: 1px solid rgba(255, 255, 255, 0.28); }
@@ -414,9 +444,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 }
 @media (min-width: 1024px) {
   .ediciones { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); margin: 0; padding: 0; overflow: visible; }
-  .filtros { order: 0; display: block; margin: 0 0 0 -0.75rem; padding: 3.5rem 0 2rem 0.75rem; align-self: start; bottom: auto; top: 1.75rem; border: 0; background: none; max-height: calc(100dvh - 1.75rem); overflow-y: auto; scrollbar-width: none; }
+  .filtros { order: 0; display: block; margin: 0 -4px; padding: 3.5rem 4px 2rem; align-self: start; bottom: auto; top: 1.75rem; border: 0; background: none; max-height: calc(100dvh - 1.75rem); overflow-y: auto; scrollbar-width: none; }
   .filtro + .filtro { margin-top: 1.75rem; }
-  .filtro-tit { font-size: 0.95rem; margin-bottom: 0.6rem; }
+  .filtro-tit { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.35rem; line-height: 1; color: #fff; margin-bottom: 0.8rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .abanico-carta { animation: abrir 0.7s var(--ease-out) backwards; }

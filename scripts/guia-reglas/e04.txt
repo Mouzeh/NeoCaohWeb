@@ -1,4 +1,5 @@
 #400
+- In Base-Neo you can retreat as many times as you want during your turn, as long as you pay for each one. The exception is a Confused Pokémon: if it flips tails, it can't retreat again that turn.
 - Retreating is a swap with another Pokémon on your Bench, so you can do it with a full Bench. The one that retreats can't come back in that same swap.
 - The Energy is discarded from the Pokémon, not your hand, and you can't overpay.
 - Retreating doesn't remove damage, but it does remove Special Conditions and attack effects.

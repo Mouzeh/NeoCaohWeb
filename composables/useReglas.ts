@@ -50,7 +50,10 @@ export function filtrarReglas(d: GuiaDatos, f: { q: string; carta?: string; duda
     const exacto = ws.length > 0 && titulo === ws.join(" ");
     out.push({ tema, si, no, peso: (exacto ? 8 : 0) + (ws.length && ws.every((w) => titulo.includes(w)) ? 4 : 0) + enCabeza.length + (f.carta && propia ? 4 : 0) - (tema.s === "chile" ? 0.5 : 0) });
   }
-  return ws.length || f.carta ? out.sort((a, b) => b.peso - a.peso) : out;
+  if (ws.length || f.carta) return out.sort((a, b) => b.peso - a.peso);
+  // Sólo por tipo de duda: primero las reglas generales, empezando por la que más habla del asunto
+  const general = (r: Resultado) => (r.tema.s === "generales" ? r.si.length + r.si.length / r.tema.r.length : 0);
+  return f.duda ? out.sort((a, b) => general(b) - general(a)) : out;
 }
 
 /** Parte el texto en trozos para resaltar lo buscado sin usar v-html. */
