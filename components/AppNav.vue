@@ -6,6 +6,7 @@ const allLinks = [
   { label: "Inicio", to: "/" },
   { label: "Cartas", to: "/cartas" },
   { label: "Mazos", to: "/mazos" },
+  { label: "Reglas", to: "/reglas" },
   { label: "Ranking", to: "/ranking" },
   { label: "Hipódromo", to: "/estadio", auth: true },
   { label: "Noticias", to: "/blog" },

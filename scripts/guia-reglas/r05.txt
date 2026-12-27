@@ -1,0 +1,177 @@
+#258
+- El efecto está en ese Scyther: se pierde si va a la Banca, queda KO o evoluciona. Otro Scyther no lo aprovecha. {1,2,3,6}
+- No importa que el rival cambie su Activo. {4}
+- Si te duermen o paralizan y no puedes atacar en tu próximo turno, se pierde. {5}
+#259
+- Además de tener el mismo número de cartas de Energía que el Defensor, hay que pagar el costo del ataque. {1}
+#260
+- Impide cualquier ataque del Defensor, aunque no toque a Eevee, como Fetch o Swords Dance. {1,2}
+- Termina si cualquiera de los dos va a la Banca. {2}
+#261
+- Si el rival no tiene Banca, ganas la partida. {1}
+#262
+- Si ya estaba Confundido, sigue Confundido aunque la moneda del ataque salga cara. {1}
+#263
+- Sólo mueve Energía básica: Rainbow Energy no. {1}
+#264
+- El cambio es opcional. {1}
+- Primero va el daño, luego los poderes que dispare y al final el cambio. Final Beam y Shock Blast le pegan a Dark Alakazam. {2,3}
+- Pollen Defense lo confunde a él, y al ir a la Banca se cura. {4}
+#265
+- Si el golpe lo deja KO, primero se hace el cambio y después el KO, ya en la Banca. {1}
+#266
+- Descarta todas las Energías del Zapdos que ataca, no las de otro. {1,2}
+#267
+- PlusPower suma sólo al Defensor, no al daño que Electabuzz se hace. {1}
+#268
+- El veneno de Toxic pone 2 contadores entre turnos. No es daño. {1}
+#269
+- La Energía Oscura suma sólo al Defensor, no a la Banca. {1}
+#270
+- El efecto está en el Defensor. {1}
+- Se activa al unir una Energía desde la mano, también con Rain Dance. No con Buzzap ni con ataques que unen desde el descarte, como Plasma o Fire Recharge. {3,4,5}
+- Full Heal Energy cura las otras condiciones, pero el Pokémon queda Envenenado. {2}
+#271
+- El efecto se pierde si Onix va a la Banca. Un ruling anterior decía lo contrario y fue corregido. {1}
+#272
+- Se puede usar sin Banca, pero pierdes la partida. {1}
+#273
+- La Energía que une no activa Energy Evolution. {1}
+#274
+- En el Marill promocional, por su texto, cualquier Energía extra suma daño, no sólo Agua. No tiene errata: se juega como está. {1,2}
+#275
+- No aplica Resistencia, pero sí Debilidad. {1}
+#276
+- Se descarta una carta completa, aunque sea Double Colorless. {1}
+#277
+- Si el rival no tiene Banca, no hay cambio. Lo mismo pasa con Gust of Wind. {1}
+#278
+- Pide descartar dos cartas: una Miracle Energy sola no alcanza. {1}
+#279
+- Descartar es opcional. Puedes atacar sin descartar nada, y entonces no pasa nada. {2}
+- El descarte es un efecto, así que se decide después de la moneda de Confusión. {3}
+- Si el rival se queda sin mazo, pierde cuando no pueda robar al empezar su turno. {1}
+#280
+- Evita cualquier daño del próximo turno rival, también el de Digger. {1}
+#281
+- Con cruz hace igual los 10 de daño. {1}
+#282
+- Le hace daño a todo Pokémon que tenga un Pokémon Power o Poké-Body, esté o no funcionando. {3,4,6}
+- Incluye a Suicune, a un Ditto y a Brock's Ninetales con cualquier forma. {2,5,7}
+- PlusPower suma sólo contra el Defensor. {1}
+#283
+- El mazo admite 4 Unown en total, de cualquier combinación de letras. {1}
+- Unown-D, M y N protegen a todos tus Pokémon, también del daño que hacen los tuyos. {2,3}
+- Sólo hay que formar una palabra si la carta lo pide. {4}
+- Con dos Unown-D tuyos en juego, ninguno funciona. Uno tuyo y uno del rival sí. Lo mismo vale para M y N. {5,6}
+#284
+- Coloca contadores: no aplica Debilidad ni Resistencia. {1}
+#285
+- Protege del daño de Pokémon Oscuros a todos tus Pokémon. Feint Attack lo ignora sólo cuando ataca al Activo, sin importar dónde esté Unown-D. {1,2,3,4}
+#286
+- Las letras tienen que estar en tu Banca. Un Ditto Activo que copia a Unown-I no cuenta. {1}
+#287
+- El poder funciona aunque tenga una Condición Especial. {1}
+#288
+- No necesita otras letras en juego. {1}
+- También evita el daño de Spikes. {2}
+#289
+- Se acumula con Sprout Tower: 60 menos en total. {1,2}
+- También reduce el daño que Chansey se hace con Double-Edge. {2,3}
+#290
+- Funciona sólo si tienes un único Unown-Q en juego. Si sale de juego y vuelve, puedes usarlo otra vez. {1}
+#291
+- Puede poner boca abajo Premios que Here Comes Team Rocket dejó a la vista. {1}
+- Si otro efecto cambia un Premio y no dice cómo ponerlo, el nuevo queda igual que estaba el anterior. {1}
+#292
+- El daño de las caras se suma al daño base del Unown que ataca. {1}
+#293
+- Sólo hay un Estadio en juego: el nuevo reemplaza al anterior, aunque se llamen igual. {1,14}
+- Un Pokémon lleva una sola Herramienta, que puede convivir con otros Entrenadores unidos y se queda al evolucionar. {2,3}
+- Los Cubos, Esferas y Technical Machines revisan el tipo sólo al unirse. Puedes tener dos TM, pero atacas una vez, y contra un Bebé se lanza la moneda. {4,5,6,7}
+- Un Partidario se usa al jugarlo, uno por turno, y queda a la vista como recordatorio hasta que termina el turno. Slowking o Dark Vileplume lo frenan como a cualquier Entrenador. {8,9,10}
+- Una carta que baraja «tu mano» permite barajar con cero cartas. Si pide cambiar o devolver una carta que no tienes, no barajas. {11}
+- El Entrenador que juegas nunca se baraja con la mano. {12}
+- Si buscas y no encuentras nada, no muestras el mazo, y el Entrenador va al descarte. {13}
+- Los KO se revisan al terminar el Entrenador completo, no a la mitad. {15}
+#294
+- Las cartas tienen que coincidir por su nombre exacto. {1}
+- Dos Energías básicas distintas coinciden entre sí. Las Especiales tienen nombre propio y no. {2,3}
+#295
+- Permite retirarse sin tener Energías, descartando sólo la Herramienta. {2}
+- No se descarta si la Retirada ya era gratis. {1}
+- No sirve si está Dormido o Paralizado. Confundido tampoco se salta su chequeo. {3}
+#296
+- Actúan sólo entre turnos o al empezar tu turno. Entre turnos eliges si usarlas; al empezar tu turno es obligatorio si se cumple la condición. {1,2}
+- Un KO durante el turno llega antes: no salvan de un ataque. {3}
+- Entre turnos eliges el momento: antes del veneno, entre el veneno y la Quemadura, o entre dos Energías Oscuras. No en medio de un mismo veneno doble o triple. {4,5}
+#297
+- Las dos Energías Fuego van juntas al mismo Pokémon de Blaine. {1,3}
+- No hay que unirlas de inmediato: puedes jugar otros Entrenadores en medio. {2}
+- Rainbow Energy no sirve, porque en la mano no es Fuego. {4}
+- Vale para un Ditto o un Brock's Ninetales que ahora sean un Pokémon de Blaine. {5,6}
+- Con Chaos Gym, el rival no puede aprovechar tu Blaine, porque no es su turno. Tú sí puedes jugar otro si falló. {7,8}
+#298
+- Puedes jugarlo aunque tengas otra copia en la mano. {1}
+#299
+- La carta que vuelve a la mano es el Pokémon elegido. {1}
+- El rival puede mirar las cartas en juego y los descartes, no una carpeta, y no se le puede tapar nada. {2,12}
+- En el #1, el largo del Pokémon tiene que estar impreso o poder demostrarse. Una carta de Expedition sin ese dato no sirve. {3,4}
+- El rival tiene que decir el nombre completo: «Vulpix» no vale por «Blaine's Vulpix», ni «Unown» por «Unown-A». {6,7}
+- En el #3 la carta tiene que tener un ataque impreso: valen los Bebés, no Ditto ni los ataques de Psylink. {5,8,9}
+- Clefairy Doll y Mysterious Fossil son Entrenadores fuera de juego: en el #2 la respuesta es «Entrenador», y en el #3 no se pueden usar. {10,11}
+- No puedes usar un Birthday Pikachu con tu nombre para ganar siempre. {13}
+- Si se jugó mal, se trata como un error de procedimiento. {14}
+#300
+- Se queda unida mientras el Pokémon esté en juego. {1}
+- Sólo se une a un Pokémon de Brock, pero si después cambia (Ditto, Brock's Ninetales) se conserva. {2,3,5}
+- No protege contra poderes como Energy Drain. {4}
+- No es una Herramienta, así que puede convivir con una. {6}
+#301
+- Un Básico que evolucionó de un Bebé cuenta como evolucionado y no paga extra. {1}
+#302
+- Necesita un Premio boca abajo: no se puede usar después de Here Comes Team Rocket. {1,3}
+- Basta con decir «Pokémon», sin precisar si es Básico o Evolución. {2}
+#303
+- «Cualquier número» incluye cero, pero nunca más de 5 en la Banca. {1,3}
+- Puedes jugarla con tu Banca llena. Si el rival acepta, busca sólo él. {2}
+- No busca Clefairy Doll ni Mysterious Fossil. {4}
+- Los Pokémon que entraron en el turno rival pueden evolucionar en el tuyo, salvo que sea tu primer turno. {5,6}
+#304
+- El costo se paga antes de la moneda. Si falla, el rival paga también para usar la carta. {4}
+- El rival la usa en ese momento o la pierde. {3}
+- No puede usar los que quedan en juego, como PlusPower, Herramientas o Estadios. Tampoco Pokémon Breeder, porque no es su turno. {2,6}
+- Si la carta termina el turno, esa parte se ignora y tú sigues jugando. {1}
+- Un Partidario que falla lo puede usar el rival, y tú puedes jugar otro. El rival usa sólo uno por turno, igual que con Professor Elm: un ruling anterior permitía dos. {5,11}
+- Professor Elm te limita en tu turno. En el turno rival sí puedes aprovechar un Bill que le falló. {10}
+- Goop Gas Attack usado por el rival dura hasta el final de tu próximo turno. {7}
+- Si el rival usa Rocket's Secret Experiment y saca cruz, no puede jugar Entrenadores en su turno. {8}
+- Tu Slowking puede frenar el Entrenador que el rival intenta aprovechar. {9}
+#305
+- Permite bajar el daño de tu propio ataque tanto como quieras, por ejemplo a 20 contra Mr. Mime. {1}
+- No reduce el daño que tu Pokémon se hace a sí mismo. {2}
+#306
+- Son Entrenadores en la mano, el mazo y el descarte, y Pokémon Básicos sin tipo sólo en juego. {5,15}
+- No sirven para la preparación: si no tienes otro Básico, haces mulligan. Esto reemplaza al FAQ de Fossil. {2,3,4,5}
+- Al jugarlos los frenan Dark Vileplume y Slowking. {12,13}
+- Clefairy Doll no evoluciona. Mysterious Fossil sí, desde tu próximo turno y también con Pokémon Breeder. {1,6,7}
+- Al quedar KO no dan Premio. {8}
+- En juego aceptan Defender, Scoop Up y Technical Machines, y con una TM pueden atacar. {9,10,14,16}
+- Revive no los recupera. {9}
+- Clefairy Doll no se une a otro Pokémon para protegerlo. {11}
+#307
+- Primero roba quien la jugó y después el rival, cada uno de 0 a 5 cartas. {1,3,4}
+- Se anuncia el número antes de robar. {2}
+- El rival puede atacar normalmente en su turno. {5}
+#308
+- Una vez pagado el costo, tienes que tomar una carta. {1}
+- El costo se paga antes de la moneda de Chaos Gym o Mind Games. {2,3}
+#309
+- El texto está mal: el daño de 20 va al Pokémon que atacó, no al que lleva la carta. {1}
+- Se activa si su Pokémon está Activo y recibe daño de un ataque. Después de la moneda se descarta siempre. {2}
+#310
+- Reduce 20 del total de cada ataque, no de cada parte. {1}
+- También protege del daño que el Pokémon se hace: Take Down, Double-Edge, Selfdestruct o la Confusión. Dos copias se suman. {3,4,8,10}
+- No frena poderes (Damage Swap, Strikes Back, Sneak Attack) ni veneno. {2,6,7,9}
+- Se calcula antes que los poderes: con Mr. Mime, un golpe de 40 baja a 20 y entra. {11}
+- Se descarta al final del próximo turno rival, lo hayas usado o no. {5}

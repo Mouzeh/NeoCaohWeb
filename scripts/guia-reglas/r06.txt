@@ -1,0 +1,195 @@
+#311
+- Quita condiciones y efectos de ataques (Smokescreen, Mean Look…), pero no el daño. {2,3,4,5,15}
+- Sólo se usa sobre un Pokémon evolucionado. Eliges hasta qué etapa volver, y también puedes regresar un Básico a su Bebé. {1,8,13}
+- Un Pokémon que involucionó no puede volver a evolucionar ese turno desde la mano. El límite es sólo para él. {6,9,10}
+- Sí puede volver a evolucionar con cartas del mazo: Chain Reaction, Energy Evolution o Rapid Evolution. {11}
+- Puedes involucionar un Pokémon que evolucionó ese mismo turno. {9,12}
+- Dos Hyper Devolution Spray pueden bajar dos etapas en un turno. {7}
+- Involucionar no permite repetir el poder de una vez por turno del mismo Pokémon. Pero la carta que volvió a tu mano, como Gengar, puede evolucionar a otro Pokémon y usar allí su poder. {14,16}
+#312
+- Su daño no es de un ataque: Transparency y Defender no se aplican. {1}
+#313
+- Puedes jugarla sin Banca, tenga o no Banca el rival. {1}
+- Sigue el orden escrito, y los KO se revisan al final. {2}
+#314
+- Devuelve a la mano las Energías que descarta el rival, todas las que sean. Las que descartas tú no. {1,3,8}
+- No protege Energías Incoloras, ni siquiera Double Colorless. {2}
+- Sí vuelven Rainbow Energy, un Electrode con Buzzap y las Incoloras que Ditto o Energy Burn cambiaron de tipo. {4,5,6,7,11,12}
+- En un KO las Energías van al descarte, aunque el ataque también quitara una. {9,10}
+#315
+- También recupera Energías Especiales. {1}
+- Energy Charge y Power Charge tienen nombres distintos: puedes llevar 4 de cada una. {2}
+#316
+- Devuelve cualquier carta de Energía, también Especiales y un Electrode con Buzzap. {1,2,4}
+- Puedes elegir no devolver ninguna. {3}
+- Todas vuelven a la vez: Sabrina's Gastly no queda KO a la mitad. {5}
+#317
+- Elige la Energía quien juega la carta, y se quitan cartas completas: Super Energy Removal puede llevarse dos Double Colorless. {1,3}
+- También quita un Electrode con Buzzap. {2}
+- Con Super Energy Removal las dos salen del mismo Pokémon. {5}
+- Su costo se paga siempre, aunque la Energía esté en un Pokémon con Legendary Body. {4}
+- Se podría jugar contra un Pokémon sin Energía. El ruling quedó por confirmar. {6}
+#318
+- Las dos respuestas sobre Energy Retrieval se contradicen: una dice que no puedes recuperar la carta que descartas al jugarla y otra que sí. {1,2}
+- Sólo recupera Energía básica: ni Oscura ni Metal. {4}
+- Super Energy Retrieval se puede jugar aunque no haya Energías en el descarte. {3}
+#319
+- Tienes que mostrar la Energía que tomaste. {1}
+#320
+- El rival decide si roba. {1}
+#321
+- Se activa cuando un ataque del rival lo dejaría KO, sea por daño, por contadores colocados o por otro efecto del ataque, como Devolution Beam. {1,6,16}
+- No se activa por veneno, Char, poderes, contragolpes (Counter, Crosscounter) ni daño propio. {3,4,9,10,11,15}
+- Si lo salva pero queda Envenenado, el veneno puede dejarlo KO entre turnos. {9,10}
+- Se lanza después de Transparency. Con Fortitude, eliges el orden. Contra Feint Attack se lanzan los dos. {2,7,12}
+- Los demás efectos del ataque siguen: parálisis o cambio de Activo. {8,19}
+- El ataque cuenta como hecho por completo para Mirror Move, Energy Drain y Strikes Back. {17,18}
+- También se activa si Sleep hace que un Ditto vuelva a su forma y quede KO. {14}
+- Si el ataque descarta Rocket's Hideout y eso lo deja KO, este ruling dice que se activa. El de Rocket's Hideout dice que no. {13}
+- Se puede unir a Clefairy Doll y Mysterious Fossil. {5}
+#322
+- Con varios Fossil Egg puedes sacar varios Pokémon en el primer turno. {1}
+- Prehistoric Power no lo impide. {2}
+#323
+- Quita condiciones, no daño. {1}
+- Cualquier versión de la carta quita también Quemado, porque vale el texto más reciente. {2}
+#324
+- Se baraja aunque no te queden cartas en la mano. {1,2}
+#325
+- Permite evolucionar en el primer turno, a un Pokémon recién jugado o recién involucionado, también con Pokémon Breeder. {3,4,5}
+- No supera a Prehistoric Power. {1,2}
+- Con Chaos Gym el rival no puede aprovecharlo, porque no es su turno. {6}
+#326
+- Puedes jugarlo sin Pokémon de Giovanni, sólo para descartar tu mano. {1}
+#327
+- Apaga también los poderes de los Pokémon que entren después, salvo los que se activan al jugar la carta desde la mano. {1,4}
+- No se puede jugar con Hay Fever activo. {2}
+- No apaga la regla del Bebé. {3}
+#328
+- No es una Retirada: Sinkhole no se activa. {1}
+#329
+- Si la reemplazas por otra copia, puedes usar la nueva ese mismo turno. {1,2}
+#330
+- No quita Quemado, porque la carta no lo menciona. {1}
+#331
+- Deja a la vista todos los Premios. Con Trickery el Premio nuevo queda a la vista, y la carta que va al mazo se pone boca abajo. {1,2}
+- Una aclaración posterior dice que no cambia las reglas para siempre: si otro efecto manda poner un Premio boca abajo, así queda. {3}
+- Tras Imposter Oak's Invention se ponen a la vista, según el texto de la carta. {4}
+#332
+- El rival baraja todos sus Premios, no una parte. {1}
+- Si Here Comes Team Rocket estaba en efecto, los nuevos quedan a la vista. {2}
+#333
+- El rival baraja aunque no tenga cartas en la mano. {1}
+#334
+- Tiene que haber un Entrenador que recuperar. Puede ser uno de los que descartas para pagar, pero no el propio Item Finder. {1,2,3}
+- El costo se paga antes de Chaos Gym y Mind Games. {4,5}
+#335
+- Envenena al Defensor si un Pokémon de Koga le hace daño. {1}
+- Varias copias no aumentan el veneno. {2}
+- Si el ataque también envenena, como Toxic Cloud, eliges el orden. {3}
+- No envenena a Suicune con Crystal Body. {4}
+#336
+- Se usa cuando el ataque ocurre, después de monedas como Smokescreen, no al anunciarlo. {4,5}
+- Si entra un Bebé, ya no se lanza su moneda. En cambio Invisible Wall sí alcanza a proteger. {1,3}
+- Sirve contra Crosscounter, que es un ataque, pero no contra Strikes Back, que es un poder. {2}
+#337
+- Sólo barajas si devolviste cartas al mazo. {1}
+#338
+- No puedes mirar ni voltear la carta por gusto: se revela sólo cuando hace falta saber qué es. {1,2}
+- La revelan atacarla (aunque sea con Fetch), atacar o usar un poder con ella, Damage Swap, Gaze, Scoop Up, Switch o enfrentarse a un Ditto. {3,6,7,9,12,15,17}
+- No la revelan pasar a Activo, Gust of Wind ni contar la Banca para Do the Wave. {4,8,9,10}
+- Si no es un Pokémon Básico se descarta: no llega a atacar y no da Premio. Clefairy Doll y Mysterious Fossil se quedan. {5,11,13}
+- El atacante elige su ataque antes de que se revele. Si es un Bebé, entonces lanza la moneda. {16}
+- Si se descarta, el efecto del ataque no pasa al reemplazo, y Ditto copia directo al que entra. {14,15}
+- Mientras no se revele cuenta como Pokémon: puede tener cartas unidas y evitar que pierdas ese turno. {18}
+#339
+- Si la reemplazas por otra copia, puedes usar la nueva ese mismo turno. {1}
+#340
+- No es una Herramienta, así que puede convivir con una. {1}
+#341
+- Puedes jugarla aunque no alcances a robar 2 cartas. {1}
+#342
+- Necesita al menos un Pokémon en el descarte. {1}
+#343
+- Puedes usarla antes del daño de veneno entre turnos. {1}
+- No quita Quemado. {2}
+#344
+- Vale todo el turno, también para un Pokémon de Misty que juegues después. {1}
+#345
+- Quien juega la carta decide si usan una moneda en vez de piedra, papel o tijera. {1}
+#346
+- Es la carta japonesa de Misty con Staryu y fondo de agua. {1}
+#347
+- Con menos de 7 cartas en el mazo tomas las que haya y te quedas con 2, o con la única que quede. {1,2}
+#348
+- Sirve para devolver cartas a un mazo vacío y no perder. {1}
+- No recoge un Electrode con Buzzap por sí solo, pero vuelve al mazo con el Pokémon que lo lleva. {2}
+#349
+- Al jugarla eliges qué Pokémon vuelve a tu mano si te sobran, aunque tenga daño. {1}
+- Con ella en juego no puedes bajar un quinto Pokémon y sacar otro. {2}
+- Si reemplaza a Rocket's Hideout, primero devuelves el Pokémon y después se revisan los KO. {3}
+#350
+- Hasta 3 cartas en total, mezclando Pokémon (también Bebés y Evoluciones) y Energía básica. {1,3,5}
+- No recupera Entrenadores. {2}
+- Se puede jugar con el mazo vacío. {4}
+#351
+- Las 2 cartas de la mano son un costo extra: Super Energy Removal pide además su propia Energía. {1}
+- Según el ruling más detallado, pagas las 2 cartas antes de Mind Games, y la Energía sólo si la carta se resuelve. {3,4}
+- No afecta a Energy Removal 2 ni a Super Energy Removal 2. {2}
+#352
+- Suma 10 al Defensor sólo si el ataque ya le hace daño después de Debilidad y Resistencia. No se duplica. {2,5,8}
+- No suma a la Banca ni al daño propio. {9,12}
+- Puedes usar varios. Se quedan en el Pokémon aunque vaya a la Banca o evolucione, y no pasan a otro. {1,3,6,7,10}
+- Se calcula antes que los poderes del Defensor: 40 contra Mr. Mime no hacen nada. {4}
+- Se descarta al final de tu turno, así que no suma al contragolpe de Mirror Shell. {11}
+#353
+- Usar dos ordena las mismas 5 cartas otra vez. {1}
+#354
+- Cuenta como evolucionar y sigue sus reglas: no en el primer turno ni en el turno del rival. Primal Aura lo impide. {2,5,6,7}
+- Se descarta al resolverse. {1}
+- Sirve sobre Mysterious Fossil. {3}
+- Pide una Fase 2 sobre un Básico. No existe Fase 2 en una línea con Bebé, así que Pichu no salta a Raichu. {4}
+#355
+- Eliges 1 o 2 Pokémon distintos en juego antes de lanzar, y dices qué moneda es de cada uno. {1,2,5,6}
+- Cada cara trae una Evolución de ese Pokémon. Con dos Cyndaquil puedes buscar un Quilava y un Typhlosion. {7,8}
+- Muestra las cartas al rival. Lo normal es lanzar todo, buscar y barajar una vez. {3,4}
+#356
+- El Pokémon que le devuelves al rival puede evolucionar en su próximo turno. {1}
+#357
+- Se baraja aunque no busques nada. {1}
+#358
+- Impide que las cartas del descarte vuelvan a la mano, también Recycle Energy. No impide unirlas desde el descarte, como hacen Fire Recharge y Plasma. {1,2}
+#359
+- Cambias un Pokémon por otro de cualquier etapa, y el tuyo se baraja en el mazo. {1,2}
+- Si no hay ninguno en el mazo no hay cambio: conservas el tuyo. {4}
+- No encuentra Clefairy Doll ni Mysterious Fossil. {3}
+#360
+- Un contador vale siempre 10 de daño. {1}
+- Puedes jugarla sobre un Pokémon sin daño, y quitar menos de 2 contadores con cualquier versión. {2,3}
+#361
+- Se baraja aunque no te queden cartas en la mano. {1}
+- No puedes jugar más Entrenadores hasta el final de ese turno. {2}
+- Si te falla por Chaos Gym, puedes seguir jugando Entrenadores. Si el rival la usa, no puede aprovechar otro en ese turno, pero sí jugar en el suyo. {3,4}
+#362
+- Puedes jugarla sin otras cartas en la mano. {1}
+#363
+- El ataque de la etapa anterior se lee con el nombre del Pokémon actual, con todos sus efectos y pagando su costo. {1,3}
+- Un Básico puede usar el ataque de su Bebé. {2}
+- Brock's Ninetales puede usar los ataques de sus cartas unidas, pero Ditto no recuerda nada. {4,5}
+- Gyarados no puede usar Rapid Evolution para sacar otro Gyarados. {6}
+#364
+- El Pokémon que vuelve no puede evolucionar ese turno desde la mano. Un ataque como Rapid Evolution sí lo permite. {1}
+#365
+- Si el Estadio sale de juego, los Pokémon que ya tenían más daño que sus PS quedan KO. {1}
+- Ese KO no viene del ataque, así que Focus Band no se activa. Otro ruling dice lo contrario: mira Focus Band. {2}
+- Si lo reemplaza Narrow Gym, primero devuelves un Pokémon a la mano y después se revisan los KO. {3}
+#366
+- Se activa sólo cuando un jugador baja un Básico de su propia mano a la Banca. También con Mysterious Fossil y Clefairy Doll. {1,2}
+- No se activa con cartas que vienen del mazo o del descarte (Challenge!, Fossil Egg, Revive), ni con Erika's Perfume. {4,5,6,7}
+- Si derriba a un Mysterious Fossil o una Clefairy Doll, no hay Premio. {3}
+#367
+- Con cruz no juegas Entrenadores hasta el final de tu próximo turno. {1,2}
+#368
+- Sólo se baraja si se devolvieron cartas al mazo. {1}
+#369
+- Puedes jugarla sobre un Ditto que copia a un Pokémon de Sabrina. {1}

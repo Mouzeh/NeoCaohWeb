@@ -14,6 +14,7 @@ const cols = [
       { label: 'Jugar en web', to: '/play' },
       { label: 'Cartas',       to: '/cartas' },
       { label: 'Mazos',        to: '/mazos' },
+      { label: 'Reglas',       to: '/reglas' },
       { label: 'Ranking',      to: '/ranking' },
       { label: 'Jugadores',    to: '/jugadores' },
       { label: 'Descargar',    to: '/descargar' },

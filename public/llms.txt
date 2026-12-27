@@ -23,6 +23,8 @@
 - [Descargar / Download](https://www.neotcg.cl/descargar): instaladores para Windows, Mac y Android
 - [Cartas / Cards](https://www.neotcg.cl/cartas): archivo de cartas con PS, ataques, debilidades y resistencias
 - [Mazos de la comunidad / Community decks](https://www.neotcg.cl/mazos): mazos públicos con lista de cartas, tier, valoraciones y código para importar al juego
+- [Reglas y rulings en español](https://www.neotcg.cl/reglas): guía propia con más de 1.000 reglas del Pokémon TCG clásico (Base Set a Neo), buscador, filtros por carta y por tipo de duda, y cita del ruling oficial. Una página por carta: https://www.neotcg.cl/reglas/muk
+- [Rules and rulings in English](https://www.neotcg.cl/en/rules): 1,000+ classic Pokémon TCG rulings in plain English, searchable by card or question, with sources. One page per card: https://www.neotcg.cl/en/rules/muk
 - [Ranking](https://www.neotcg.cl/ranking): top de la temporada y cartas más jugadas, en vivo
 - [Jugadores / Players](https://www.neotcg.cl/jugadores): últimos jugadores registrados y directorio de la comunidad
 - [Noticias / News](https://www.neotcg.cl/blog): expansiones nuevas y actualizaciones

@@ -1,0 +1,185 @@
+#125
+- Se cuentan cartas de Energía Rayo: un Electrode con Buzzap es una sola, y cada Rainbow Energy también cuenta. {1,2,3}
+- Una Energía Metal resta 20 al daño propio: 10 por cada una de sus dos frases. {4}
+#126
+- También se activa contra Swift: el golpe hace su daño y después Endure deja a Phanpy con 10 PS. {1}
+#127
+- Si el nuevo Activo es un Bebé, no se lanza la moneda del Bebé. {1}
+#128
+- No hace daño, así que la Energía Oscura no le suma nada. {1}
+#129
+- Une las Energías sólo al Mewtwo Activo que ataca. {1}
+- Puede tomar cualquier carta de Energía del descarte, también Double Colorless y otras Especiales. {2}
+- Una Rainbow Energy unida así no hace daño, porque no viene de la mano. {3}
+#130
+- Recupera 2 cartas de Energía de cualquier clase, incluida Double Colorless. {1}
+#131
+- Puede pasar una Energía Oscura a otro de tus Pokémon, como Cleffa. {1}
+#132
+- Si el Defensor es un Ditto que lo copia, puedes copiar ESP y lanzar otra vez las 3 monedas. {1}
+#133
+- Todo depende de la moneda: con cruz no pasa nada. Lo mismo vale para Hatch y Jet Stream. {1}
+#134
+- Si Sabrina's Haunter lo usa con Recall, vuelve a la mano Haunter con Gastly debajo. {1}
+- Con Metronome vuelve a la mano quien lo copió. {2}
+#135
+- La mitad se redondea hacia abajo: con 10 PS restantes no hace daño. {1}
+- Primero se calcula la mitad y después la Debilidad. {2}
+#136
+- Contra el Defensor nada puede reducir su daño: ni Metal, ni Strange Barrier, ni Unown-D, ni Sprout Tower, ni un poder con moneda como Fluff. {1,6,7,10}
+- Contra la Banca, los de Murkrow y Umbreon sí sufren todas las reducciones, aunque el efecto venga del Activo. {3,5,7,8,9}
+- El de Houndour (Aquapolis) ignora los efectos también en la Banca, porque su texto es distinto. {2,3,9,11}
+- La Energía Oscura suma sólo contra el Defensor: con dos, 40 al Activo y 20 en la Banca. {4}
+- Fortitude y Focus Band se lanzan igual, porque actúan después del daño. {12}
+#137
+- Los contadores colocados, como los de Life Drain, no cuentan como daño recibido: hace 20. {1}
+#138
+- Vale cualquier carta que dé Fuego: Rainbow Energy o un Electrode con Buzzap en Fuego. {1,2}
+- Si está Confundido, primero se lanza la moneda de Confusión y luego la del descarte. {3}
+#139
+- Se descartan 2 cartas de Energía. Con dos Double Colorless van las dos. {1}
+- Una Energía Oscura descartada para pagar ya no suma daño ni le hace daño a Charizard al terminar el turno. {2,3}
+#140
+- Contra un Bebé también se lanza la moneda del Bebé. {1}
+- La Energía Oscura le suma 10. {2}
+- El efecto se pierde si Moltres va a la Banca, aunque vuelva ese mismo turno. {3}
+#141
+- Primero se resuelve la Confusión y recién después decides el descarte. {1}
+#142
+- Rainbow Energy sirve para pagar el descarte de Fuego. {1}
+#143
+- Es obligatorio cambiar si tienes Banca. El que entra no puede recibir Condiciones Especiales mientras siga Activo y no evolucione ni involucione. {1,2}
+- La protección no cubre daño, Char, Paint ni Quemado. {1,4,5}
+- Brock's Ninetales la conserva aunque cambie de forma. {3}
+#144
+- Una Energía que usas para pagar el ataque no suma: con una Rayo y una Rainbow hace 20. {1}
+#145
+- Cuenta sólo tus Pokémon. {1}
+- Bellossom es aquí un nombre, no «este Pokémon»: al copiar el ataque se siguen contando los Bellossom. {2}
+#146
+- Si eliges a un Bebé de la Banca, no hay moneda del Bebé. {1}
+#147
+- El efecto queda en el Defensor hasta que evoluciona o va a la Banca, aunque Piloswine se retire. {1,2}
+#148
+- Usa sólo ataques de las cartas que están debajo de ese Kingdra, no los de Kingdra ni los de otros Seadra. {1,2}
+- La Energía Agua que paga Genetic Memory no suma para Water Gun. Con otras 3 Agua se llega al máximo de 20 extra. {3}
+- El ataque copiado habla de Kingdra: Agility lo protege a él. {4}
+- Copiado con Metronome, usa las etapas anteriores de quien copia, si evolucionó. {5}
+- Unido a Brock's Ninetales no sirve, porque no hay etapas anteriores de Kingdra. {6,7}
+#149
+- Un Básico que evolucionó de un Bebé cuenta como evolucionado: hace 50. {1}
+#150
+- Si al ir a la Banca pierde los PS extra y queda KO, el rival toma un Premio. {1}
+#151
+- El «no puede atacar» se quita al ir a la Banca. {1}
+#152
+- Las 2 Energías son aparte de la unión normal del turno. {1}
+#153
+- Reduce cualquier daño del próximo turno rival, también el de Digger. {1}
+#154
+- Todo depende de la moneda: con cruz no pasa nada. {1}
+- Con cara se quitan los contadores aunque no encuentres un Butterfree. {2}
+#155
+- Afecta sólo al rival. {1}
+- El rival no se libra retirándose. Termina si Psyduck va a la Banca, evoluciona o sale de juego. {2}
+#156
+- Pasar por la Banca quita el «no puedes usarlo el próximo turno». {1}
+#157
+- Funciona aunque el rival no tenga Banca, y en ese caso ganas la partida. {1,2}
+- Si Focus Band salva al Pokémon, igual vuelve a la mano con todas sus cartas. {3}
+#158
+- El descarte ocurre al final. Si deja KO a Dark Gyarados, Final Beam cuenta todavía esa Energía. {1}
+#159
+- Se puede repetir si Beedrill sale de juego o involuciona y vuelve a evolucionar. {1,2}
+#160
+- Son 20 más 10 por cada Energía del Defensor. Contra dos Double Colorless, 40 de daño y 4 contadores menos, según el FAQ oficial. {1}
+- Wild Growth cuenta doble si el Meganium es del Defensor. {2}
+- Si Agility evita el daño, no se quita ningún contador. {3}
+#161
+- Si la carta no es un Entrenador, vuelve arriba del mazo sin barajar. {1}
+#162
+- Su moneda se suma a la de Octazooka: son dos efectos distintos y el rival lanza dos veces. {1}
+#163
+- El Pokémon afectado no puede atacar a nadie, tampoco a la Banca. {1}
+- Subirle los PS después no quita el efecto. {2}
+#164
+- Con Narrow Gym y la Banca llena al nuevo límite, el ataque falla. {1}
+#165
+- Impide retirarse, Scoop Up y otros Entrenadores o poderes que lo muevan. Warp Energy sí funciona. {1,2}
+- Evolucionar está permitido y quita el efecto. {4,5}
+- Un Pokémon KO va al descarte de forma normal. {3,4}
+#166
+- Mueve contadores, así que ignora PlusPower, Defender, Debilidad, Resistencia y los poderes que sólo reducen daño. {1}
+#167
+- El daño va primero: una Energía Metal reduce el golpe antes de ser descartada. {1}
+- Puedes pagar con Recycle Energy, que vuelve a tu mano. {2}
+#168
+- Focus Band se revisa al hacer el daño, antes de quitar el Estadio. Si después pierde los PS de Rocket's Hideout, queda KO igual. {1}
+#169
+- 10 de daño equivalen a quitar 1 contador. {1}
+#170
+- Se quita si el Pokémon afectado evoluciona. {1}
+- No puede atacar en absoluto, ni siquiera a la Banca: todo ataque va contra el Defensor. {2}
+#171
+- Coloca contadores, no hace daño: ignora PlusPower, Defender, Debilidad, Resistencia, Shadow Images, Invisible Wall y Scrunch. {1,2,3,4,5,6}
+#172
+- Funciona como Crystal Body: evita los efectos hechos a Light Dragonite, no los demás ni el daño. {1}
+- También cubre los ataques que vienen de Technical Machines. {2}
+#173
+- Termina si el Defensor va a la Banca, evoluciona o involuciona. {1}
+#174
+- El contador se queda en la Banca y se quita al evolucionar, involucionar o salir de juego. {1}
+#175
+- Al atacar eliges: daño normal, o descartar todas las Energías Rayo y hacer 80. {2}
+- Rainbow Energy también se descarta, porque cuenta como Rayo. {3}
+- Quien copia el ataque también elige, incluso sin ninguna Energía Rayo que descartar. {1}
+#176
+- Sirve para las monedas del ataque, no para la de Confusión. {1}
+- Se pierde si cualquiera de los dos sale del puesto Activo. Otro Magnemite tiene que usarlo de nuevo. {2,3}
+#177
+- La moneda se lanza aunque no tengas a Giovanni's Nidoking: cara 50, cruz nada. {1}
+#178
+- Se puede usar en el primer turno, sobre un Pokémon recién bajado y con Prehistoric Power en juego, porque la carta sale del mazo. {2}
+- Hay dos respuestas sobre evolucionar dos veces al mismo Pokémon en un turno. La primera decía que no; la explicación posterior dice que las cartas del mazo se saltan ese límite. {1,3}
+#179
+- Si el rival no tiene Banca, la Energía no se mueve ni se descarta. {1,2}
+- Sólo mueve Energía básica. {3}
+#180
+- Magnemite es aquí un nombre: al copiar el ataque se siguen contando los Magnemite. {1}
+#181
+- Cuenta sólo Koffing, Weezing y Dark Weezing exactos, no los de Koga. {2}
+- Copiado contra un solo Dark Weezing, ese recibe 40: 20 del ataque y 20 del efecto. {1}
+#182
+- Se lanza una moneda por cada Energía de todos los Pokémon del rival. {1}
+#183
+- Se quita si el Pokémon atrapado involuciona. {1}
+#184
+- El límite vale para cualquier Mega Burn, también el que te llega por Psylink o Metronome. {1}
+- Se quita al ir a la Banca, involucionar o salir de juego. {1,2,3}
+- Si fallaste la moneda del Bebé no llegaste a atacar, así que puedes usarlo el próximo turno. {4}
+- Un ruling dice que evolucionar de Clefairy a Clefable no quita el límite, aunque la regla general dice que evolucionar sí lo quita. {5}
+#185
+- Quitas contadores por la mitad del daño hecho, redondeando hacia arriba: 40 quita 2, y 50 quita 3. {1,2}
+- Si Crosscounter devuelve el golpe, ese daño llega antes y también lo puedes curar. {3}
+#186
+- Se siguen lanzando monedas hasta que salga cruz, aunque el rival ya no tenga PS. {1}
+#187
+- Copia ataques, nunca Pokémon Powers. {3}
+- Pagas sólo el costo de Metronome, con cualquier Energía. Se ignora lo que el texto pide «in order to» usar el ataque, como los descartes de Fire Spin y Elemental Blast. {7,16,34,35}
+- Todo lo demás se cumple. Fireball pide una Energía Fuego, Dream Eater un Defensor Dormido, y Hyper Flame tener Fuego (Rainbow sirve). {12,17,20}
+- Los descartes que son efecto también se hacen: con Wildfire descartas tus propias Energías Fuego, y Continuous Fireball usa las de Clefable. {13,14,15,19}
+- El daño extra por Energía mira las de Clefable. Para Hydro Pump o Water Gun tienen que ser Agua y sobrar del costo de Metronome. {4,8,9,10}
+- Donde el ataque nombra a su propio Pokémon se lee «Clefable»: Double-Edge, Take Down, Fade Out, Barrier, Giant Growth y Star Boomerang recaen sobre él. {2,5,11,23,25,26,29,33}
+- Si nombra a otros por su nombre, no se cambia: Call for Family busca un Bellsprout, y Mass Explosion cuenta los mismos Pokémon. {11,24}
+- Con Rapid Evolution no puede convertirse en Gyarados: cada Pokémon sigue su propia línea. {21,22}
+- Copiar Swords Dance sirve si el turno siguiente copias también Slash. {18}
+- Electroburn no le hace daño si no tiene Energía Rayo. {28}
+- El límite de Mega Burn se aplica también a la copia, pero puedes copiar otro ataque. {31}
+- Contra Sabrina's Alakazam puedes copiar los ataques que le da Psylink. Contra Brock's Ninetales, sólo los de la carta unida. {27,32}
+- Contra un Ditto que copia a Clefable puedes elegir un ataque impreso en Ditto. {6}
+- Contra una carta boca abajo, primero se revela. Si se descarta, copias al siguiente Activo y no puedes arrepentirte. {30}
+- Copiar Swift o Feint Attack conserva su ventaja: nada reduce el daño al Defensor, tampoco Sprout Tower. {1}
+#188
+- Cuenta también a Meowth y al Activo, y puede llegar a 120. {1}
+- Se lanzan todas las monedas, aunque Meowth ya haya recibido daño para quedar KO. {2}
+- Una Energía Metal resta 10 del total, no de cada moneda. {3}

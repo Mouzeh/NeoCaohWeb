@@ -1,5 +1,7 @@
 import { serverQueryContent } from "#content/server";
 import { SITE } from "~/data/site";
+import reglas from "~/data/reglas/slugs.json";
+import reglasEs from "~/data/reglas/es.json";
 
 // Páginas fijas + posts del blog + mazos públicos de la comunidad.
 // Los mazos privados no salen (el servidor del juego no los lista).
@@ -14,6 +16,8 @@ const STATIC_PAGES: { path: string; priority: string; changefreq: string }[] = [
   { path: "/jugadores", priority: "0.6", changefreq: "daily" },
   { path: "/blog", priority: "0.8", changefreq: "daily" },
   { path: "/en/blog", priority: "0.8", changefreq: "daily" },
+  { path: "/reglas", priority: "0.9", changefreq: "weekly" },
+  { path: "/en/rules", priority: "0.9", changefreq: "weekly" },
   { path: "/registro", priority: "0.6", changefreq: "monthly" },
   { path: "/donar", priority: "0.4", changefreq: "monthly" },
   { path: "/contacto", priority: "0.4", changefreq: "monthly" },
@@ -28,7 +32,15 @@ const ALTERNATES: Record<string, { es: string; en: string }> = {
   "/en": { es: "/", en: "/en" },
   "/blog": { es: "/blog", en: "/en/blog" },
   "/en/blog": { es: "/blog", en: "/en/blog" },
+  "/reglas": { es: "/reglas", en: "/en/rules" },
+  "/en/rules": { es: "/reglas", en: "/en/rules" },
 };
+
+// Guía de reglas: una página por carta y por tipo de duda, en los dos idiomas
+const REGLAS = [
+  ...reglas.cartas.map((s) => ({ es: `/reglas/${s}`, en: `/en/rules/${s}` })),
+  ...reglasEs.dudas.map((d) => ({ es: `/reglas/${d.slug}`, en: `/en/rules/${d.alt}` })),
+];
 
 type Url = { loc: string; lastmod?: string; priority?: string; changefreq?: string; alt?: { es: string; en: string } };
 
@@ -60,6 +72,7 @@ export default defineEventHandler(async (event) => {
 
   const urls: Url[] = [
     ...STATIC_PAGES.map((p) => ({ loc: SITE.url + p.path, priority: p.priority, changefreq: p.changefreq, alt: ALTERNATES[p.path] })),
+    ...REGLAS.flatMap((alt) => [alt.es, alt.en].map((p) => ({ loc: SITE.url + p, priority: "0.6", changefreq: "monthly", alt }))),
     ...posts.map((p) => ({ loc: SITE.url + p._path, lastmod: isoDate(p.date), priority: "0.6", changefreq: "monthly", alt: altOf(p) })),
     ...news.map((p) => ({ loc: `${SITE.url}${p.lang === "en" ? "/en/blog" : "/blog"}/${p.slug}`, lastmod: isoDate(p.updated_at), priority: "0.6", changefreq: "monthly" })),
     ...decks.map((d) => ({ loc: `${SITE.url}/mazos/${d.code}`, lastmod: isoDate(d.updated_at), priority: "0.5", changefreq: "weekly" })),

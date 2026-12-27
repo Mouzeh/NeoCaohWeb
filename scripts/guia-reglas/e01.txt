@@ -1,0 +1,257 @@
+#79
+- It copies what's printed on the opposing Active card: HP, type, attacks, powers, Weakness, Resistance and Retreat Cost. It doesn't copy damage, attached cards, conditions or changes (Shift, Conversion, Paint, extra HP).
+- It's automatic: it transforms when the opposing Active changes, even on the first turn, and you can't decline.
+- It only works if Ditto is Active and has no Special Condition. Goop Gas Attack turns it back into Ditto.
+- It has two powers at once: Transform and the copied one. It uses powers that trigger on taking damage or being Knocked Out, and takes damage from its own Zzzap.
+- Facing a Baby, it copies the Baby rule too.
+- Conditions and attack effects stay on Ditto even when it changes form: Poison, Smokescreen, Agility, Crosscounter, Char or Paint.
+- Swords Dance carries over and works with any 30-base Slash it copies later.
+- Changes to basic traits are lost when it transforms again, like the type chosen with Shift or the HP from Giant Growth.
+- You treat each Energy attached to Ditto as the basic type you choose. Colorless isn't a type, and Darkness or Metal don't give their bonus effect.
+- If you don't declare a type, the Energy is what it is. You can't change it in the middle of an attack.
+- A Double Colorless provides 2 Energy of any types you like, even different ones, and can pay a 2-Fire cost.
+- It counts as a card of the declared type: with Electroburn, two Double Colorless do 20 damage to itself. With Wild Growth it still provides 2, not 4.
+- You can also choose Rainbow Energy's type. A Darkness Energy keeps its effect even if you treat it as something else.
+- Away from Ditto the Energy goes back to normal, for example when moved with Energy Trans. On the Bench it doesn't change type either.
+- A copied Rain Dance needs real Water Energy in the hand.
+- It can't evolve, or use Chain Reaction to look through the deck.
+- Facing Brock's Ninetales it copies only Ninetales, not the attached card. If it uses Shapeshift, it keeps its any-type Energy, and when it stops copying Ninetales it discards whatever it attached.
+- Copying Sabrina's Alakazam, it uses the attacks of the Psychic Pokémon on your own Bench.
+- It can copy Mysterious Fossil or Clefairy Doll. If it already had more damage than those 10 HP, it's discarded and doesn't count as a Knock Out.
+- If the new form has less HP than the damage on it, it's Knocked Out right then, before Gold Berry can act.
+- Knocking Out the opposing Active doesn't turn it back into Ditto for an instant: it goes straight to copying the replacement.
+- If an attack does damage and also applies a condition, the damage counts first. If it turns back into Ditto and doesn't have enough HP, it's Knocked Out before Gold Berry.
+- Copying a Muk, Ditto stays as Ditto.
+- If it copies the same Pokémon twice in one turn it counts as the same one: it can't repeat a once-per-turn power.
+- It can't use Recall for the earlier stage of what it's copying.
+- Copying one of Sabrina's Pokémon, it can carry Sabrina's ESP and keep using it later. This ruling was left pending confirmation.
+- If it goes straight from the hand to the Active spot, it doesn't use "when you play it from your hand" powers.
+#80
+- Flip against any attack that does something to Haunter, on the Bench too. It protects only that Haunter.
+- With two Haunter you flip one coin for each.
+- You flip before the attack's other effects: Paralysis, Sputter or Dark Wave can't stop it in time.
+- It also covers Juxtapose's counter swap.
+- You don't flip against powers, only attacks, and it doesn't stop Eeeeeeek.
+#81
+- It's an exchange: with no cards in the deck you can't use it.
+- With Here Comes Team Rocket in effect, Trickery doesn't hide the Prizes again. A later ruling explains what can turn them face down: see Search (Unown-S).
+#82
+- Each Grass Energy card provides 2 instead of 1, for you only. With two Meganium it's still 2.
+- A card that already provides 2 Grass, like an Electrode used with Buzzap or a Double Colorless on Ditto, isn't doubled.
+- Rainbow Energy provides 2, but only as Grass.
+#83
+- Your choice: a safe 40 damage or a coin flip for 80.
+#84
+- It protects only the Pokémon that used it, from things done to it. Effects on others or on the attacker still happen: Fetch, Stretch Kick, Bench damage, Eeeeeeek and Mirror Shell.
+- An old ruling said it stopped Wildfire. The final, later rule covers only what's done to the Pokémon itself.
+- It ends if that Pokémon goes to the Bench or evolves. It doesn't matter if the opponent switches theirs.
+- Poison still hurts it between turns.
+- Mirror Shell returns the hit as an attack, with Weakness: 30 becomes 60 against Rapidash.
+- Both Pokémon can be under Agility at once.
+#85
+- You choose one specific attack. If two share a name but have different damage, you block only one.
+- Against Sabrina's Alakazam you can choose an attack it gets through Psylink.
+- It ends when that Pokémon goes to the Bench.
+#86
+- Recall doesn't let you use it from Giovanni's Gyarados.
+#87
+- You can split the Energy or put it all on the same Pokémon.
+- You may take fewer than the heads allow.
+#88
+- It prevents everything the attack does to Mewtwo: damage, switching, Energy discards or returning to the hand.
+- The opponent's attack doesn't fail: anything that doesn't touch Mewtwo, like Fetch, goes ahead.
+#89
+- The effect is lost if Porygon goes to the Bench.
+#90
+- The damage for each tails goes to the Defending Pokémon, not the Bench.
+#91
+- There's no limit on Energy.
+- Count Energy, not cards: a Double Colorless is 2 flips, and with Wild Growth three Grass are 6.
+#92
+- A Rainbow Energy counts too and gets its own flip.
+#93
+- Count the Fire Energy each card provides: a single card that provides 2 Fire covers two heads.
+#94
+- Giovanni's Nidoking doesn't count: the name must be exactly Nidoking.
+#95
+- Moving the Energy and returning to the hand depend on the same heads.
+- Miracle Energy moved to another Pokémon is still discarded at the end of the turn. If it stayed on Azumarill, it returns to the hand with it.
+#96
+- The effect ends if Poliwag goes to the Bench, evolves or is Knocked Out.
+#97
+- You can discard an Energy that Energy Burn turned into Fire.
+#98
+- It's two flips. If the second is tails the attack does nothing, whatever the first was.
+- If the second is heads it does 40. If the first was heads too, it also does 40 to Pineco itself and 10 to every Benched Pokémon.
+#99
+- It only fails if the opponent's Bench is full.
+#100
+- If the Pokémon is in your deck you must put it on the Bench. If it isn't, you can still use the attack to shuffle.
+#101
+- Weakness and Resistance don't apply on the Bench unless the card specifically says so.
+#102
+- A Pokémon can have at most one Char counter.
+- It goes away on evolving, devolving or leaving play. The Bench and Full Heal Energy don't remove it.
+- After each turn you flip a coin, and tails puts on 2 counters: it isn't attack damage.
+- If both Actives have it, flip at the same time. In a double Knock Out, the player whose turn is next puts in their Active first.
+#103
+- The flip already happens at the end of that same turn.
+#104
+- You flip all the coins, even if the opponent has already taken enough damage to be Knocked Out.
+- An Electrode turned into Fire with Buzzap is a single card: one flip.
+- Order: Smokescreen, the attack's coins, then the discard.
+#105
+- The effect stays on the changed Pokémon until it goes to the Bench, evolves or leaves play. What happens to Porygon doesn't matter.
+- You can choose Darkness or Metal, but not Colorless.
+- On Ditto it carries over between forms. If a form has no Weakness there's nothing to change, and it counts again on the next form that has one.
+- If a type is both Weakness and Resistance, double first and then subtract 30.
+#106
+- Double Colorless counts as Special Energy.
+#107
+- Rainbow Energy counts as whatever type you choose.
+#108
+- The returned hit is calculated again, with Weakness: 100 taken can become 200. It includes the opponent's PlusPower.
+- It resolves before the attacker leaves, as with Fade Out.
+- It returns the attack's full damage, even if Focus Band saved it from some.
+- Moving counters isn't damage: it doesn't return Juxtapose.
+- It doesn't count as an attack for Focus Band or the Baby rule.
+#109
+- It returns double the damage taken, PlusPower included, and applies Weakness and Resistance.
+- It doesn't count as an attack for Focus Band or the Baby flip.
+- The effect continues even if Hitmonchan falls Asleep, but is lost if it goes to the Bench.
+- If it was already set up, a later Agility from the opponent doesn't avoid it. If Agility came first, it does stop Hitmonchan's attack.
+- Other defenses still count: Invisible Wall blocks a hit of 30 or more. Shadow Images gets a separate flip.
+- Placed counters, like Life Drain's, don't trigger it.
+#110
+- The extra damage starts after the attack: it doesn't add to that same Crunch.
+- It raises by 20 the damage that Pokémon does to itself on its turn and the damage it takes on your next turn. It doesn't raise the damage it does to you.
+- It ends if the Defending Pokémon goes to the Bench, not if Houndoom does.
+#111
+- Against a Baby you must flip for the Baby rule, even with Scare active.
+#112
+- It only stops the normal Energy attachment from the hand. Rain Dance, Buzzap, Energy Absorption and Energy Trans still work.
+- Blaine can't be played, because it replaces that attachment. An earlier ruling said otherwise and was overturned.
+- It ends if the Pokémon goes to the Bench.
+#113
+- Things that prevent all effects, like Transparency, stop it. Things that only prevent damage don't.
+#114
+- Discarding the Darkness Energy is mandatory, and only one.
+- With a Darkness Energy card it does 60. With another card that provides Darkness (Rainbow, Miracle, Electrode) it does 50.
+- Those extra 10 are added after Weakness and Resistance.
+#115
+- Damage comes first: the Darkness Energy you attach with the attack doesn't add to that hit.
+#116
+- Mr. Mime takes no damage: its power only shuts off afterwards.
+#117
+- The opponent can avoid it by switching Gastly out or by not attacking.
+- A Knock Out from Poison or Char doesn't trigger it.
+#118
+- Copied with Metronome or ESP it does 50 even without Fire Energy, but without the additional effect.
+#119
+- The opponent can evolve again on their turn, down a different branch if they like.
+- If it reached Stage 2 with Pokémon Breeder, it goes straight back to the Basic.
+- It also turns a Basic that evolved from its Baby back into the Baby.
+- If devolving Knocks it Out, Focus Band triggers.
+#120
+- Play it as 20×: 20 damage for each heads.
+#121
+- If the opponent avoids the hit with Transparency, Chansey still does 80 to itself.
+#122
+- If the Pokémon you bring up is a Baby, you don't flip for the Baby rule.
+#123
+- Against Misty's Tentacruel, Flee resolves first and Dragon Tornado after: you make the last switch.
+- This ruling says Tentacruel doesn't take the damage, but the Flee one says it takes it before switching.
+#124
+- You can use it with no cards in your hand.
+- Your opponent has to wait until you finish drawing your 7 cards.
+#125
+- Count Lightning Energy cards: an Electrode used with Buzzap is just one, and each Rainbow Energy counts too.
+- One Metal Energy takes 20 off the damage to itself: 10 for each of its two sentences.
+#126
+- It also triggers against Swift: the hit does its damage and then Endure leaves Phanpy with 10 HP.
+#127
+- If the new Active is a Baby, you don't flip for the Baby rule.
+#128
+- It does no damage, so Darkness Energy adds nothing.
+#129
+- It attaches the Energy only to the Active Mewtwo that's attacking.
+- It can take any Energy card from the discard pile, including Double Colorless and other Special Energy.
+- A Rainbow Energy attached this way does no damage, because it doesn't come from the hand.
+#130
+- It recovers 2 Energy cards of any kind, including Double Colorless.
+#131
+- It can move a Darkness Energy to another of your Pokémon, such as Cleffa.
+#132
+- If the Defending Pokémon is a Ditto copying it, you can copy ESP and flip the 3 coins again.
+#133
+- Everything depends on the flip: on tails nothing happens. The same goes for Hatch and Jet Stream.
+#134
+- If Sabrina's Haunter uses it with Recall, Haunter returns to the hand with the Gastly under it.
+- With Metronome, the Pokémon that copied it returns to the hand.
+#135
+- Half is rounded down: against 10 HP left it does no damage.
+- Work out half first, then Weakness.
+#136
+- Nothing can reduce its damage to the Defending Pokémon: not Metal, Strange Barrier, Unown-D, Sprout Tower, or a coin-flip power like Fluff.
+- Against the Bench, Murkrow's and Umbreon's take every reduction, even if the effect comes from the Active.
+- Houndour's (Aquapolis) ignores effects on the Bench too, because its text is different.
+- Darkness Energy only adds against the Defending Pokémon: with two, 40 to the Active and 20 on the Bench.
+- You still flip for Fortitude and Focus Band, because they act after the damage.
+#137
+- Placed counters, like Life Drain's, don't count as damage taken: it does 20.
+#138
+- Any card that provides Fire works: Rainbow Energy, or an Electrode turned into Fire with Buzzap.
+- If it's Confused, flip for Confusion first and then for the discard.
+#139
+- You discard 2 Energy cards. With two Double Colorless, both go.
+- A Darkness Energy discarded as payment no longer adds damage or hurts Charizard at the end of the turn.
+#140
+- Against a Baby you also flip for the Baby rule.
+- Darkness Energy adds 10.
+- The effect is lost if Moltres goes to the Bench, even if it returns that same turn.
+#141
+- Confusion resolves first, and only then do you decide on the discard.
+#142
+- Rainbow Energy can pay the Fire discard.
+#143
+- Switching is mandatory if you have a Bench. The Pokémon coming in can't get Special Conditions while it stays Active and doesn't evolve or devolve.
+- The protection doesn't cover damage, Char, Paint or Burned.
+- Brock's Ninetales keeps it even if it changes form.
+#144
+- Energy used to pay for the attack doesn't add: with one Lightning and one Rainbow it does 20.
+#145
+- Count only your Pokémon.
+- Bellossom is a name here, not "this Pokémon": if you copy the attack you still count Bellossom.
+#146
+- If you choose a Baby on the Bench, there's no Baby flip.
+#147
+- The effect stays on the Defending Pokémon until it evolves or goes to the Bench, even if Piloswine retreats.
+#148
+- It only uses attacks from the cards under that Kingdra, not Kingdra's own or another Seadra's.
+- The Water Energy that pays for Genetic Memory doesn't add to Water Gun. Another 3 Water reach the maximum of 20 extra.
+- The copied attack refers to Kingdra: Agility protects Kingdra.
+- Copied with Metronome, it uses the earlier stages of the Pokémon doing the copying, if it evolved.
+- Attached to Brock's Ninetales it's useless, because there are no earlier Kingdra stages.
+#149
+- A Basic that evolved from a Baby counts as evolved: it does 50.
+#150
+- If it loses the extra HP on going to the Bench and is Knocked Out, the opponent takes a Prize.
+#151
+- The "can't attack" effect goes away on the Bench.
+#152
+- The 2 Energy are separate from your normal attachment for the turn.
+#153
+- It reduces any damage during the opponent's next turn, including Digger's.
+#154
+- Everything depends on the flip: on tails nothing happens.
+- On heads the counters are removed even if you don't find a Butterfree.
+#155
+- It affects only the opponent.
+- The opponent can't escape it by retreating. It ends if Psyduck goes to the Bench, evolves or leaves play.
+#156
+- A trip to the Bench removes "can't use it next turn".
+#157
+- It works even if the opponent has no Bench, and in that case you win the game.
+- If Focus Band saves the Pokémon, it still returns to the hand with all its cards.
+#158
+- The discard comes last. If it Knocks Out Dark Gyarados, Final Beam still counts that Energy.

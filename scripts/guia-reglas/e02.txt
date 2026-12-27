@@ -1,0 +1,388 @@
+#159
+- You can repeat it if Beedrill leaves play or devolves and then evolves again.
+#160
+- It's 20 plus 10 for each Energy on the Defending Pokémon. Against two Double Colorless, that's 40 damage and 4 counters removed, according to the official FAQ.
+- Wild Growth counts double if the Meganium belongs to the Defending player.
+- If Agility prevents the damage, no counters are removed.
+#161
+- If the card isn't a Trainer, it goes back on top of the deck without shuffling.
+#162
+- Its flip adds to Octazooka's: they're two different effects and the opponent flips twice.
+#163
+- The affected Pokémon can't attack anyone, not even the Bench.
+- Raising its HP afterwards doesn't remove the effect.
+#164
+- With Narrow Gym and the Bench full at the new limit, the attack fails.
+#165
+- It stops retreating, Scoop Up and other Trainers or powers that move the Pokémon. Warp Energy does work.
+- Evolving is allowed and removes the effect.
+- A Knocked Out Pokémon goes to the discard pile as usual.
+#166
+- It moves counters, so it ignores PlusPower, Defender, Weakness, Resistance and powers that only reduce damage.
+#167
+- Damage comes first: a Metal Energy reduces the hit before it's discarded.
+- You can pay with Recycle Energy, which returns to your hand.
+#168
+- Focus Band is checked when the damage is done, before the Stadium is removed. If it then loses the HP from Rocket's Hideout, it's Knocked Out anyway.
+#169
+- 10 damage equals removing 1 counter.
+#170
+- It goes away if the affected Pokémon evolves.
+- It can't attack at all, not even the Bench: every attack is made against the Defending Pokémon.
+#171
+- It places counters rather than doing damage: it ignores PlusPower, Defender, Weakness, Resistance, Shadow Images, Invisible Wall and Scrunch.
+#172
+- It works like Crystal Body: it prevents effects done to Light Dragonite, not other effects or damage.
+- It also covers attacks that come from Technical Machines.
+#173
+- It ends if the Defending Pokémon goes to the Bench, evolves or devolves.
+#174
+- The counter stays on the Bench and goes away on evolving, devolving or leaving play.
+#175
+- When you attack, choose: normal damage, or discard all Lightning Energy and do 80.
+- Rainbow Energy is discarded too, because it counts as Lightning.
+- Whoever copies the attack also chooses, even with no Lightning Energy to discard.
+#176
+- It works for the attack's coins, not the Confusion flip.
+- It's lost if either Pokémon leaves the Active spot. Another Magnemite has to use it again.
+#177
+- You flip even if you don't have Giovanni's Nidoking: heads 50, tails nothing.
+#178
+- You can use it on the first turn, on a Pokémon you just played and with Prehistoric Power in play, because the card comes from the deck.
+- There are two answers about evolving the same Pokémon twice in a turn. The first said no; the later explanation says cards from the deck skip that limit.
+#179
+- If the opponent has no Bench, the Energy is neither moved nor discarded.
+- It only moves basic Energy.
+#180
+- Magnemite is a name here: if you copy the attack you still count Magnemite.
+#181
+- It counts only exact Koffing, Weezing and Dark Weezing, not Koga's.
+- Copied against a lone Dark Weezing, it takes 40: 20 from the attack and 20 from the effect.
+#182
+- Flip one coin for each Energy on all of the opponent's Pokémon.
+#183
+- It goes away if the trapped Pokémon devolves.
+#184
+- The limit applies to any Mega Burn, including one you get through Psylink or Metronome.
+- It goes away on the Bench, on devolving or on leaving play.
+- If you failed the Baby flip you never attacked, so you can use it next turn.
+- One ruling says evolving from Clefairy to Clefable doesn't remove the limit, although the general rule says evolving does.
+#185
+- You remove counters for half the damage done, rounded up: 40 removes 2, and 50 removes 3.
+- If Crosscounter hits back, that damage arrives first and you can heal it too.
+#186
+- Keep flipping until you get tails, even if the opponent has no HP left.
+#187
+- It copies attacks, never Pokémon Powers.
+- You pay only Metronome's cost, with any Energy. Ignore what the text asks for "in order to" use the attack, like the discards for Fire Spin and Elemental Blast.
+- Everything else applies. Fireball needs a Fire Energy, Dream Eater a sleeping Defending Pokémon, and Hyper Flame needs Fire (Rainbow works).
+- Discards that are effects also happen: with Wildfire you discard your own Fire Energy, and Continuous Fireball uses Clefable's.
+- Extra damage for Energy looks at Clefable's. For Hydro Pump or Water Gun it must be Water, beyond what paid for Metronome.
+- Where the attack names its own Pokémon, read "Clefable": Double-Edge, Take Down, Fade Out, Barrier, Giant Growth and Star Boomerang apply to it.
+- If it names other Pokémon, that doesn't change: Call for Family looks for a Bellsprout, and Mass Explosion counts the same Pokémon.
+- With Rapid Evolution it can't become Gyarados: each Pokémon follows its own line.
+- Copying Swords Dance is useful if you also copy Slash next turn.
+- Electroburn doesn't hurt it if it has no Lightning Energy.
+- Mega Burn's limit applies to the copy too, but you can copy a different attack.
+- Against Sabrina's Alakazam you can copy the attacks Psylink gives it. Against Brock's Ninetales, only those on the attached card.
+- Against a Ditto copying Clefable, you can choose an attack printed on Ditto.
+- Against a face-down card, it's revealed first. If it's discarded, you copy the next Active and can't back out.
+- Copying Swift or Feint Attack keeps their advantage: nothing reduces the damage to the Defending Pokémon, Sprout Tower included.
+#188
+- It counts Meowth and the Active too, and can reach 120.
+- Flip all the coins, even if Meowth has already taken enough damage to be Knocked Out.
+- One Metal Energy takes 10 off the total, not off each coin.
+#189
+- It returns only what was done to Pidgeotto or Spearow, also if it was on the Bench. A Fetch leaves nothing to return.
+- What counts is the final result: if the Paralysis didn't land, there's no flip to repeat. If there was Poison, you return it too.
+- Damage is taken with Weakness and Resistance, and before Focus Band: a 100 hit returns 100, even if Pidgeotto was left with 10 HP.
+- Parts that aren't about it, like drawing cards with Helping Hand, aren't copied.
+- If it survives Perish Song thanks to Focus Band, it can return it and Knock Out Misdreavus.
+#190
+- It returns all the damage the attack did, PlusPower included, even if that's more than Wartortle's HP.
+- The Weakness and Resistance of the Pokémon taking the returned hit apply, and the hit is Water type.
+- The hit goes to whichever Pokémon is attacking at that moment, even if the opponent changed their Active.
+- It ends if Wartortle goes to the Bench, evolves or devolves.
+- Agility neither prevents setting it up nor avoids the returned hit.
+- Confusion isn't checked when returning the hit.
+- On a Ditto the effect stays even if it changes form, and Rocket Tackle doesn't avoid it.
+#191
+- On heads, attached PlusPower are shuffled into the deck too.
+- If a counterattack Knocks it Out first, it doesn't return to the deck.
+#192
+- The Defending Pokémon flips as long as it stays Active, whatever Octillery does.
+- If it's Knocked Out, the effect doesn't pass to the next one.
+- It adds to Ink Spurt's flip: that's two coins.
+#193
+- Stantler's owner chooses which of their Benched Pokémon takes the damage.
+#194
+- It places counters, so Defender doesn't stop it.
+#195
+- It places counters: it ignores Metal Energy, but not Focus Band.
+#196
+- The color counter stays on the Bench and only goes away on evolving or leaving play. Full Heal doesn't remove it.
+- A new counter replaces the old one.
+- It stays on Ditto when it transforms and on Brock's Ninetales when it changes form.
+- Between Paint and Shift, the last one used counts.
+- It also changes the type of Misty's Psyduck when it uses ESP.
+- It can paint a Mysterious Fossil or a Clefairy Doll.
+- A Darkness Pokémon painted another type starts taking counters from Darkness Energy.
+#197
+- The Defending Pokémon must be Asleep, and Night Eyes must have hit it the turn before. It may have fallen Asleep some other way.
+- A trip to the Bench doesn't save it. Evolving, devolving or leaving play does, because it's no longer the same Pokémon.
+- Shapeshift doesn't count as evolving, so Brock's Ninetales is Knocked Out.
+- Focus Band triggers.
+#198
+- It ends up Confused even if all three coins are tails.
+#199
+- It only ends up Confused with two or more heads.
+#200
+- With tails and no Bench you lose the game.
+- If it Knocks Out Dark Gyarados and Final Beam takes it down, Moltres doesn't return to the deck and the opponent takes a Prize.
+#201
+- Attaching the Lightning Energy is mandatory if there's one in the discard pile.
+#202
+- It requires having a Fire Energy. That isn't a cost, so Metronome doesn't skip it either.
+#203
+- PlusPower and Darkness Energy raise the damage and also what you heal. Poison doesn't, because it comes later.
+#204
+- The card says Asleep by mistake but has no erratum: play it as written.
+#205
+- Reductions from several turns don't stack.
+#206
+- You only change the order of those cards: they stay on top of the same deck.
+#207
+- It protects only your Bench, not Entei.
+- It ends if Entei goes to the Bench.
+#208
+- Its name is "Ancient Mew", different from Mew: you can have 4 of each.
+- It's for casual games only, not tournaments.
+- Its attack costs 2 Psychic Energy.
+- It needs an opaque sleeve, because its back is different. Putting another card behind it doesn't work.
+#209
+- Count cards, not Energy: a Double Colorless adds 10, and the attack does 40.
+#210
+- It places counters: no Weakness, Resistance or Metal Energy.
+#211
+- It affects any card that provides Energy and isn't basic, even if it doesn't say "Special": Double Colorless, an Electrode used with Buzzap, or a Rainbow changed to Fire.
+- The Energy is shuffled into the deck even with Ecogym in play.
+#212
+- The Pokémon's type counts, not that of the Energy you paid with: Golduck is Water and doesn't trigger Psychic Weakness.
+#213
+- The switch is optional.
+- If you bring up a Baby, you don't flip for the Baby rule.
+- The switch doesn't work against Suicune (Crystal Body), Mew (Neutral Shield) or a Pokémon under Agility. Suicune does still take the damage.
+- Fluff doesn't stop it from the Bench, because the attack is made against the Active.
+#214
+- It triggers on the attempt to retreat, even if Confusion makes it fail.
+- It always does 10: Darkness Energy doesn't add.
+- A Metal Energy discarded to pay for the Retreat no longer reduces that damage.
+#215
+- It adds 10 for each different type of basic Energy card: four Grass add only 10.
+- Rainbow Energy is never basic.
+- Changing the type with Porygon2 doesn't help, because the card is still the same basic Energy.
+#216
+- With Rainbow Energy you choose one type, which can be Darkness or Metal.
+- The same Rainbow pays for the attack and lets you choose the type.
+#217
+- You can use it the turn Magikarp comes into play and with Prehistoric Power active, because the card comes from the deck. See also Recall.
+- It's your attack for the turn: Gyarados can't attack afterwards.
+#218
+- The Defending Pokémon doesn't switch if it's Neutral Shield Mew and an evolved Pokémon attacks. If Mew is on the Bench, choosing it also avoids the switch.
+#219
+- You can use it even if you already attached an Energy that turn.
+#220
+- The card should have said Shining Mewtwo does 20 damage to the attacker. Apply Weakness and Resistance.
+#221
+- Rainbow Energy in the discard pile doesn't count as Water.
+- With Parasect in play the damage is worked out the same, but the Energy doesn't return to the deck.
+- If it Knocks Out the Muk that was shutting off Parasect, Parasect's power returns in time to stop the shuffle.
+#222
+- Rainbow Energy can also be discarded to add damage.
+#223
+- Discard all the Energy first, then flip the coins together.
+#224
+- On tails the attack was used, but with no damage or effects.
+- The effect is on the Defending Pokémon and continues even if Eevee is switched out.
+#225
+- The effect is on the Defending Pokémon: you can evolve or switch your own and still add the damage.
+- It also raises the damage that Pokémon does to itself.
+- It doesn't raise the damage your own Pokémon takes.
+#226
+- It only prevents damage: Poison and other effects go through.
+#227
+- Two Defender can keep it alive.
+#228
+- Using it several times doesn't stack.
+- The effect is on Scyther: it doesn't matter if the opponent changes their Active, and on a Ditto it carries over.
+- You flip against any attack, even one that does no damage.
+- It ends when Scyther takes damage, even if Focus Band saves it.
+- Placed counters (Poison, Char, Curse, Juxtapose…) don't end it. This was a provisional view awaiting confirmation from Japan.
+- Against Crosscounter there are two flips: one for the counterattack and one to dodge it.
+#229
+- With Wild Growth each Grass Energy gives two flips.
+#230
+- Everything depends on the flip: on tails nothing happens.
+#231
+- The Pokémon that attacked must still be Active.
+- It copies the attack, not its result: damage is worked out from your Energy and your discard pile.
+- If it copied with Metronome, you repeat the copied attack. A Sketch of a Sketch does nothing.
+- Against a Ditto you use the last attack it made, even if it's now Smeargle.
+- If it failed because of Confusion there's no attack to copy. The compendium adds that, strictly speaking, you'd copy the 20 damage to yourself.
+- You ignore only what the text asks for "in order to" attack. Continuous Fireball needs your own Fire Energy.
+- Attacks corrected in Legendary Collection (Ninetales, Charizard, Flareon) need the right Energy discarded. On EX cards the discard is an effect and also applies.
+- With Lava Flow you can discard your Rainbow Energy. With Lightning Strike you can choose the 80 without having Lightning Energy.
+#232
+- If you failed the Baby flip you never attacked, and you can use it next turn.
+#233
+- If fewer basic Energy remain, take what there is.
+- It doesn't let you return cards to the deck if there's no Energy left. This ruling was left pending confirmation.
+#234
+- On tails nothing from the attack happens, including effects on the attacker or a Fetch.
+- It lasts only for the opponent's next turn.
+- It's on the Defending Pokémon: it goes away if that Pokémon goes to the Bench or evolves, not if Magmar leaves. If it's Knocked Out, it doesn't pass to the next.
+- The attack's cost is paid before the flip.
+- It comes before the Confusion flip.
+#235
+- Metal Energy reduces this damage, also if Dark Golbat damages itself.
+#236
+- It does the damage to the Defending Pokémon and to the one on the Bench.
+#237
+- The effect lasts even if Ariados leaves. You get out with cards like Double Gust or Scoop Up.
+#238
+- It shuts off all Pokémon Powers, including Poké-Powers, Poké-Bodies, Transform and Crystal Body.
+- It doesn't shut off those that trigger when you play the card from your hand, like Howl, Stare or Surprise Bite.
+- Damage comes first, so Fortitude or Pollen Defense still trigger.
+- The effect is on Magby: it ends if Magby is Knocked Out, goes to the Bench, evolves or leaves play.
+- While Magby is retreating it's still active, so Spikes and Sinkhole don't trigger.
+#239
+- On heads all attached cards return to the hand, PlusPower included.
+- Pollen Defense resolves before Staryu returns to the hand.
+#240
+- Damage comes first and then the power shuts off: Final Beam, Kabuto Armor, Transparency and Strikes Back still act.
+- The effect goes away if the Active goes to the Bench or the Pokémon evolves. Moving from the Bench to Active doesn't remove it.
+#241
+- All the Energy goes to the attacking Mareep.
+- Only Mareep count, not those that already evolved.
+#242
+- The effect is lost if Skarmory goes to the Bench.
+#243
+- It reduces any damage during the opponent's next turn, including Digger's.
+#244
+- Keep flipping until the first tails.
+#245
+- The Defending Pokémon ends up both Poisoned and Paralyzed.
+#246
+- The power comes back if the Pokémon goes to the Bench.
+#247
+- If the opponent changes their Active, the new one can attack.
+#248
+- With two heads, every other Pokémon in play takes 20, except Gyarados itself.
+#249
+- The flip is only for removing counters. You search for the Evolution even on tails.
+#250
+- PlusPower adds 10 after working out half.
+#251
+- It can copy the attack of a Pokémon on the opponent's Bench.
+#252
+- If Omanyte leaves the hand face up, the opponent hides it while you choose.
+#253
+- Metal Energy reduces this damage, including what it does to itself.
+#254
+- If the first flip is tails, the base damage still happens.
+#255
+- You can use it with fewer than three cards in the deck.
+#256
+- Nothing on the opponent's side changes the damage: powers, Weakness, Resistance, Defender, Metal Energy, Barrier, Agility, Scrunch, Invisible Wall or Sprout Tower.
+- You still have to get past whatever stops you attacking: Smokescreen, Sand-Attack, the Baby flip or being Asleep.
+- There are two answers on Transparency: one says it can stop Swift and the other says Swift goes through.
+- Your own effects do count: PlusPower, Darkness Energy and Metal Energy.
+#257
+- On heads, discard the Trainers attached to all of the opponent's Pokémon.
+#258
+- The effect is on that Scyther: it's lost if it goes to the Bench, is Knocked Out or evolves. Another Scyther can't use it.
+- It doesn't matter if the opponent changes their Active.
+- If you're put to Sleep or Paralyzed and can't attack on your next turn, it's lost.
+#259
+- Besides having the same number of Energy cards as the Defending Pokémon, you must pay the attack's cost.
+#260
+- It stops any attack by the Defending Pokémon, even ones that don't touch Eevee, like Fetch or Swords Dance.
+- It ends if either of the two goes to the Bench.
+#261
+- If the opponent has no Bench, you win the game.
+#262
+- If it was already Confused, it stays Confused even if the attack's flip is heads.
+#263
+- It only moves basic Energy: not Rainbow Energy.
+#264
+- The switch is optional.
+- Damage comes first, then the powers it triggers, and the switch last. Final Beam and Shock Blast hit Dark Alakazam.
+- Pollen Defense Confuses it, and going to the Bench cures it.
+#265
+- If the hit Knocks it Out, the switch happens first and then the Knock Out, already on the Bench.
+#266
+- It discards all the Energy on the attacking Zapdos, not another one's.
+#267
+- PlusPower only adds to the Defending Pokémon, not to the damage Electabuzz does to itself.
+#268
+- Toxic's Poison puts on 2 counters between turns. It isn't damage.
+#269
+- Darkness Energy only adds to the Defending Pokémon, not the Bench.
+#270
+- The effect is on the Defending Pokémon.
+- It triggers when you attach an Energy from your hand, including with Rain Dance. Not with Buzzap, or attacks that attach from the discard pile like Plasma or Fire Recharge.
+- Full Heal Energy cures the other conditions, but the Pokémon ends up Poisoned.
+#271
+- The effect is lost if Onix goes to the Bench. An earlier ruling said otherwise and was corrected.
+#272
+- You can use it without a Bench, but you lose the game.
+#273
+- The Energy it attaches doesn't trigger Energy Evolution.
+#274
+- On the promo Marill, because of its text, any extra Energy adds damage, not just Water. It has no erratum: play it as is.
+#275
+- Resistance doesn't apply, but Weakness does.
+#276
+- You discard a whole card, even if it's a Double Colorless.
+#277
+- If the opponent has no Bench there's no switch. The same goes for Gust of Wind.
+#278
+- It asks you to discard two cards: a single Miracle Energy isn't enough.
+#279
+- Discarding is optional. You can attack without discarding anything, and then nothing happens.
+- The discard is an effect, so you decide after the Confusion flip.
+- If the opponent runs out of deck, they lose when they can't draw at the start of their turn.
+#280
+- It prevents any damage during the opponent's next turn, including Digger's.
+#281
+- On tails it still does the 10 damage.
+#282
+- It damages every Pokémon that has a Pokémon Power or Poké-Body, whether or not it's working.
+- That includes Suicune, a Ditto, and Brock's Ninetales in any form.
+- PlusPower only adds against the Defending Pokémon.
+#283
+- A deck can hold 4 Unown in total, in any mix of letters.
+- Unown-D, M and N protect all your Pokémon, even from damage done by your own.
+- You only need to spell a word if the card asks for it.
+- With two of your own Unown-D in play, neither works. One of yours and one of your opponent's do. The same goes for M and N.
+#284
+- It places counters: no Weakness or Resistance.
+#285
+- It protects all your Pokémon from damage by Darkness Pokémon. Feint Attack ignores it only when attacking the Active, wherever Unown-D is.
+#286
+- The letters must be on your Bench. An Active Ditto copying Unown-I doesn't count.
+#287
+- The power works even with a Special Condition.
+#288
+- It doesn't need other letters in play.
+- It also prevents Spikes damage.
+#289
+- It stacks with Sprout Tower: 60 less in total.
+- It also reduces the damage Chansey does to itself with Double-Edge.
+#290
+- It only works if you have a single Unown-Q in play. If it leaves play and returns, you can use it again.
+#291
+- It can turn face down Prizes that Here Comes Team Rocket left face up.
+- If another effect swaps a Prize and doesn't say how to place it, the new one stays the way the old one was.
+#292
+- The damage from heads is added to the base damage of the attacking Unown.

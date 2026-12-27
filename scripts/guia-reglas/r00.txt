@@ -1,0 +1,169 @@
+#0
+- Roaring Flames salió con el símbolo de Lucha impreso por error. Se juega como si dijera Energía Fuego. {1}
+#1
+- El texto de Call Back habla de «tu Banca», pero lo que importa es si la Banca del rival está llena. {1}
+#2
+- El daño de Shock Blast nunca dispara otro Shock Blast: ni el propio, ni el de otro Lt. Surge's Electrode, ni el de un Ditto transformado en él. {1}
+#3
+- A la carta le falta un número: son 2 contadores de daño. {1}
+#4
+- Double Claw se calcula como 20 por cada cara (20×), no como 20 más algo. {1}
+#5
+- Si sale cara en Mind Games, el Entrenador falla y va arriba del mazo de su dueño. {1}
+#6
+- Chase coloca contadores de daño, así que la frase sobre Debilidad y Resistencia sobra. {1}
+#7
+- Desde enero de 2002, Dormido, Confundido, Paralizado, Envenenado y Quemado forman el grupo de Condiciones Especiales. Todas se quitan si el Pokémon evoluciona, involuciona, va a la Banca o sale de juego. {1,2}
+- Si un poder dice que se apaga con Dormido, Confundido o Paralizado, también se apaga con Envenenado o Quemado. Si la carta no menciona esas condiciones, ninguna lo apaga. El efecto Char de Quilava no cuenta como Quemado. {1,2,5,6}
+- Poké-Body y Poké-Power son dos clases de Pokémon Power: lo que apaga los Pokémon Powers apaga a los dos. Al revés no vale: una carta que sólo nombra Poké-Bodies o Poké-Powers no toca los Pokémon Powers antiguos. Las Condiciones Especiales no apagan un Poké-Body. {3,16,17,18}
+- Los poderes que se activan al jugar la carta desde la mano (Stare, Surprise Bite…) funcionan aunque estén activos Sputter o Goop Gas Attack, porque ocurren antes de que el Pokémon quede en juego. {4}
+- Lo que se usa una vez por turno se reinicia si el Pokémon evoluciona, involuciona o sale de juego y vuelve. Mandarlo a la Banca no reinicia un poder, pero sí termina un «no puedes usar este ataque el próximo turno». {7}
+- Un poder que no te da a elegir está siempre activo, como el de Aerodactyl. {8}
+- Un Pokémon en la Banca puede usar su poder. Cada carta dice cuándo y cuántas veces. {9,10}
+- El daño que hace un poder se considera hecho por ese Pokémon. {11}
+- Con dos copias del mismo Pokémon puedes usar el poder de cada una, aunque en los de efecto continuo (Muk) una basta. {12}
+- La regla del Bebé no es un Pokémon Power. {13}
+- Mientras se resuelve un poder no se puede intercalar otro ni jugar un Entrenador. {14,15}
+- Si dos poderes se activan en el mismo paso, como Bench Guard y Strange Barrier, su dueño elige el orden. {19}
+#8
+- Sólo protege las cartas que ya están en la pila de descartes. No frena a Howl, que trabaja con cartas del mazo. {1}
+- Si Riptide deja KO a tu único Muk, el poder de Parasect vuelve antes del efecto de barajar y las Energías se quedan en el descarte. {2}
+#9
+- Protege del daño de poderes como Sneak Attack, pero no de Curse, que sólo mueve un contador. {1}
+- Puede absorber tanto daño como para quedar KO, incluso los 30 de un Gigashock. {2}
+- La Energía Metal unida a Rhydon no reduce el daño que él absorbe: esa reducción ya pasó en un paso anterior. {3}
+#10
+- La moneda es obligatoria. {1}
+- Sólo se activa con daño de un ataque y si Entei sobrevive. Vale también si sobrevivió gracias a Focus Band. {2,3}
+- No se activa por veneno, por contadores colocados (Life Drain) ni por poderes como Playful Punch. {4,5,8}
+- Sí se activa contra Jaw Clamp y contra Swift: Swift sólo ignora lo que cambia el daño. {6,7}
+#11
+- Tu rival toma un Premio al usarlo, y Voltorb va al descarte. {1,2}
+- Electrode pasa a ser una sola carta de Energía Especial que da 2 del tipo elegido. Le afecta todo lo que apunte a Energías Especiales, y con Miraculous Wind da 2 Incoloras. {3,4,5}
+- No la mueven los ataques que piden Energía básica, como Magnetic Lines o Telekinesis. {6}
+- Se elige un solo tipo, y no puede ser Incolora. Puede ser Oscura o Metal, sin el efecto extra de esas cartas. No copia Energías Especiales. {7,8,9,14}
+- Cuenta como carta de Energía del tipo elegido: si es Planta, Energy Trans puede moverla. {13}
+- Al volver a la mano o ir al descarte es otra vez un Pokémon. Muk o Goop Gas Attack no la revierten, porque en juego ya no es un Pokémon. {10,11}
+- No gasta la unión de Energía del turno. {12}
+#12
+- Es opcional y puede usarse el mismo turno en que Eevee entra en juego. {1,2,7}
+- Se activa cuando evoluciona cualquier Pokémon, tuyo o del rival, también con Energy Evolution o Rapid Evolution. {4,5,8}
+- Prehistoric Power no lo impide: la Evolución sale del mazo, no de la mano. {1,4,6}
+- Al evolucionar se quitan el veneno, Smokescreen y los demás efectos. {3}
+- Si el rival evoluciona a Dark Golbat, Eevee alcanza a evolucionar antes del daño de Sneak Attack. {9}
+#13
+- El rival juega con la mano a la vista, incluidas las cartas que robe, sólo mientras Omanyte esté en juego. {1}
+#14
+- Si hay dos y uno tiene el poder apagado, el otro tampoco funciona. {1}
+- Cuenta cada Energía unida desde la mano: con Blaine, Rain Dance o Harvest Bounty se recibe daño por cada una. {2,3}
+- Una Energía Metal alcanza a proteger al Pokémon del daño que causa su propia unión. {4}
+- Si coincide con otro efecto (Potion Energy, Pokémon Park), primero van los del jugador en turno y después los del rival. Cada uno ordena los suyos. {5,6}
+#15
+- Tentacool puede volver a la Banca el mismo turno, pero su poder no se usa en el turno en que entra. {1}
+#16
+- Evita los efectos hechos a Suicune, nunca el daño, ni a él ni a la Banca. Lo mismo vale para Agility y Transparency: sólo cubren al propio Pokémon. {1,5,15,16}
+- Un ataque que no le hace nada al Defensor, como Eeeeeeek, sigue funcionando. {1}
+- Bloquea estados, contadores colocados y efectos añadidos por Entrenadores como Koga. {13,14}
+- Los costos y lo que el atacante se hace a sí mismo no se evitan: Charizard descarta su Energía igual. {1,12}
+- Sigue el cálculo normal: Oscura suma, Metal resta, y Debilidad y Resistencia se aplican. {3,4}
+- Las monedas que calculan el daño se lanzan (Double Claw, Hyper Fang). No se permiten decisiones que suban el daño: Aerowing y Lightning Strike hacen sólo lo impreso. {6,7,11}
+- No impide que Metronome o ESP copien su ataque. {9,10}
+- En la Banca, Stare le hace 10 de daño pero no le apaga el poder. Sputter sí lo apaga, porque es un efecto general. {1,2}
+- Entre dos Suicune, o contra un Ditto transformado, Aurora Wave hace sólo daño. {8}
+- Un efecto puesto mientras el poder estaba apagado, como Mean Look, se queda cuando el poder vuelve. {17}
+#17
+- Cada Gengar en juego puede usar el suyo: con cuatro, cuatro veces. {1}
+#18
+- Mueve contadores sólo entre tus Pokémon. {1}
+- No es un ataque: no aplica Debilidad ni Resistencia, y Defender no lo reduce. {2,3}
+- No puede dejar KO al que recibe el contador, así que no sirve con Clefairy Doll ni Mysterious Fossil. {4}
+#19
+- Con dos Dark Gengar se siguen lanzando sólo 2 monedas. {1}
+- Gaze no ayuda a despertar: termina con el turno, y el chequeo de sueño ocurre entre turnos. {2}
+#20
+- Es opcional, aunque la carta no lo diga. {1}
+- Permite cambiar aunque el Activo esté Dormido o bajo Mean Look. {2}
+#21
+- Evoluciona desde el mazo: se salta la espera de un turno y Prehistoric Power no lo impide. {1}
+- Si un Beedrill involuciona a Kakuna con Devolution Spray, puede usar Emerge ese mismo turno. {2}
+#22
+- Las Energías quedan como Fuego hasta el final del turno, aunque después Charizard se duerma, involucione o se juegue Goop Gas Attack. {3,4,7,8}
+- Una Double Colorless pasa a ser una sola carta que da 2 Fuego. Con dos de ellas, Fire Spin descarta ambas. {1,2}
+- Mientras son Fuego, Energy Trans no las mueve como Planta. {5}
+- Fuera de juego recuperan su tipo. {6}
+- Las Energías Especiales conservan su efecto propio. {9}
+#23
+- Sólo cambia Energías básicas: ni Double Colorless ni un Electrode con Buzzap. {4,5}
+- La Energía pasa a ser del nuevo tipo para todo: pagar, descartar o dejar de descartar. Metal y Oscura no traen su efecto extra. {1,2,3,9}
+- Incolora no es un tipo que se pueda elegir. {7}
+- Crystal Energy mira las cartas básicas reales, no el tipo cambiado. {6}
+- Al salir de juego, la carta vuelve a su tipo. {8}
+#24
+- Funciona el primer turno y con Prehistoric Power en juego, porque la Evolución sale del mazo. {1,2}
+- La moneda es obligatoria al unir la Energía, aunque no haya Evolución de ese tipo. {5}
+- Con Rainbow Energy puedes buscar cualquier Evolución de Eevee, sin anunciar el tipo antes. {3}
+- Sólo se activa con la unión normal del turno, no con un ataque como Warm Up. {4}
+- Si unes dos Energías a la vez, van en orden. Si evoluciona con la primera, la segunda ya no lo activa. {6}
+- Con 10 PS y Rainbow Energy, el jugador decide si va antes el daño o la moneda. {7}
+#25
+- Sólo mueve Energía Planta. Una que pasó a otro tipo por Energy Burn o Porygon2 ya no se mueve. {1,2,3}
+- No saca Energías de un Tyranitar con Dark Aura. {4}
+#26
+- Dark Dragonair puede evolucionar ese mismo turno si no acaba de llegar a Dark Dragonair. {1}
+- No busca Básicos, tampoco los que vienen de un Bebé. {2}
+- Si hay una Evolución en el mazo tienes que tomarla. Puedes usarlo aunque no quede ninguna. {3}
+- Evolucionar y volver con Devolution Spray no te da un segundo uso. {4}
+#27
+- Se activa antes de los demás efectos del ataque: ni la parálisis ni Stare que lo dejan KO lo impiden. {1,3}
+- Si Dark Alakazam lo deja KO con Teleport Blast, el rayo le pega a él, antes de cambiar. {2}
+- Un poder que lo deja KO, como Sneak Attack, no lo activa. {4}
+- Rainbow Energy cuenta como Agua para el daño. {5}
+#28
+- Primero Tentacruel recibe el daño y después se cambia. Los demás efectos del ataque no llegan ni a él ni al que entra. {1,2,3}
+#29
+- Se activa con daño o contadores de un ataque rival, no con Curse ni con veneno. {1,4}
+- Si también tiene Focus Band, tú eliges cuál va primero. Feint Attack no evita ninguno de los dos. {2,3}
+- Se resuelve antes de los demás efectos del ataque que lo dejó KO, como la Confusión. {6}
+- Gaze sí puede apagarlo antes, mientras está en la Banca. {5}
+#30
+- Si falla por Confusión, los 30 extra también se los hace a sí mismo: 50 en total. {1}
+- Envenenarlo no apaga el poder, porque la carta no menciona condiciones. {2}
+#31
+- Si Doubleslap no saca ninguna cara, no hay daño y tampoco los 40 extra. {1}
+- Cuenta un Poliwhirl unido a Brock's Ninetales. {2}
+#32
+- Mueve cualquier carta que ahora dé Fuego: Rainbow, las de Energy Burn o las unidas a un Ditto. {1,2,3}
+- Sólo la trae hacia el mismo Charmander, una vez por turno. {4}
+#33
+- Si pierde la Energía, pierde también los PS que le daba. {1}
+- Con 10 PS, unirle Rainbow Energy lo deja KO antes de que suban sus PS. {2}
+#34
+- Es opcional y dura hasta el final del turno. {1}
+- Con dos Igglybuff se apagan dos poderes. {2}
+- El efecto queda sobre el Pokémon elegido, aunque Igglybuff salga de juego o el objetivo pase a Activo. {4,8}
+- Si Igglybuff sale de juego y vuelve, puede usarlo otra vez ese turno. {7}
+- No se puede intercalar entre la moneda de Chaos Gym y el Entrenador. {3}
+- No quita Deep Sleep, porque termina antes del chequeo de sueño. {5}
+- Apagar Gaseous Form puede dejar KO a Sabrina's Gastly. {6}
+#35
+- Primero se resta la Energía Metal y después actúa Hard Shell: 70 menos 30 quedan en 40, y el poder los baja a 10. {1}
+#36
+- Impide jugar nuevos Estadios, pero no quita el que ya está en juego. {1}
+#37
+- Es obligatorio, y cura un contador por cada Fuego unida desde la mano, también con Blaine. {1,3}
+- Fire Recharge no lo activa. {2}
+- Con 10 PS, Rainbow Energy lo deja KO antes de curar. {4}
+#38
+- Con uno en cada lado, el daño se suma: 20. {1}
+#39
+- Es opcional y sólo se activa al jugar Entei desde la mano: no en la preparación ni al buscarlo con Pokémon Fan Club. {1,2,3}
+- Las Energías se reparten como quieras, también en el propio Entei. {4,5}
+- No cuentan como jugadas desde la mano, así que Conductivity no hace daño. {6}
+- Funciona con Sputter, Toxic Gas, Allergic Pollen y Pokémon Tower en juego. {7,8,9,10}
+#40
+- No es un error: cuenta las Energías Agua, aunque Floodlight se pague con Rayo. {1}
+- Es todo o nada: no eliges una parte. {2}
+#41
+- Con 30 o más de daño no recibe nada, en vez de recibir 20. {1}
+- Sólo frena daño de ataques: no el de Rainbow Energy, ni el de Damage Swap, ni los contadores que un ataque coloca. {2,3,4}
+- Defender, PlusPower y Metal se calculan antes. Con Defender, 40 bajan a 20 y entran. Con dos PlusPower, un golpe que llega a 30 se bloquea. {5,6,7}

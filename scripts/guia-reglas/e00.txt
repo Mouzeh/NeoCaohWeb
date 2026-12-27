@@ -1,0 +1,325 @@
+#0
+- Roaring Flames was misprinted with a Fighting symbol. Play it as if it said Fire Energy.
+#1
+- Call Back's text mentions "your Bench", but what matters is whether the opponent's Bench is full.
+#2
+- Shock Blast damage never sets off another Shock Blast: not its own, not another Lt. Surge's Electrode's, not a transformed Ditto's.
+#3
+- The card is missing a number: it's 2 damage counters.
+#4
+- Double Claw does 20 for each heads (20×), not 20 plus something.
+#5
+- On heads, Mind Games makes the Trainer fail and it goes on top of its owner's deck.
+#6
+- Chase places damage counters, so its line about Weakness and Resistance is redundant.
+#7
+- Since January 2002, Asleep, Confused, Paralyzed, Poisoned and Burned are grouped as Special Conditions. All of them go away if the Pokémon evolves, devolves, moves to the Bench or leaves play.
+- A power that shuts off while Asleep, Confused or Paralyzed also shuts off while Poisoned or Burned. If the card doesn't mention those conditions, none of them stop it. Quilava's Char doesn't count as Burned.
+- Poké-Bodies and Poké-Powers are both Pokémon Powers, so anything that stops Pokémon Powers stops both. It doesn't work in reverse: a card that names only Poké-Bodies or Poké-Powers leaves older Pokémon Powers alone. Special Conditions don't stop a Poké-Body.
+- Powers that trigger when you play the card from your hand (Stare, Surprise Bite…) work even under Sputter or Goop Gas Attack, because they happen before the Pokémon is in play.
+- Once-per-turn uses reset if the Pokémon evolves, devolves, or leaves play and comes back. Benching it doesn't reset a power, but it does end a "can't use this attack next turn" restriction.
+- A power that gives you no choice is always on, like Aerodactyl's.
+- Benched Pokémon can use their powers. Each card says when and how often.
+- Damage done by a power counts as done by that Pokémon.
+- With two copies of the same Pokémon you can use each one's power, though for continuous powers (Muk) one is enough.
+- The Baby rule is not a Pokémon Power.
+- While a power is resolving you can't squeeze in another power or a Trainer.
+- If two powers trigger at the same step, like Bench Guard and Strange Barrier, their owner picks the order.
+#8
+- It only protects cards already in the discard pile. It doesn't stop Howl, which works with cards from the deck.
+- If Riptide Knocks Out your only Muk, Parasect's power comes back before the shuffle, so the Energy stays in the discard pile.
+#9
+- It guards against damage from powers like Sneak Attack, but not Curse, which only moves a counter.
+- Rhydon can absorb enough damage to be Knocked Out, even all 30 from a Gigashock.
+- Metal Energy on Rhydon doesn't reduce the damage it absorbs: that reduction belongs to an earlier step.
+#10
+- The coin flip is mandatory.
+- It triggers only from attack damage, and only if Entei survives. Surviving thanks to Focus Band counts.
+- Poison, placed counters (Life Drain) and powers like Playful Punch don't trigger it.
+- It does trigger against Jaw Clamp and Swift: Swift only ignores things that change the damage.
+#11
+- Your opponent takes a Prize when you use it, and Voltorb goes to the discard pile.
+- Electrode becomes a single Special Energy card that provides 2 of the chosen type. Anything that targets Special Energy affects it, and under Miraculous Wind it provides 2 Colorless.
+- Attacks that ask for basic Energy, like Magnetic Lines or Telekinesis, can't move it.
+- You choose one type, and it can't be Colorless. It can be Darkness or Metal, without those cards' bonus effect. It can't copy Special Energy.
+- It counts as an Energy card of the chosen type: as Grass, Energy Trans can move it.
+- Back in the hand or discard pile it's a Pokémon again. Muk and Goop Gas Attack don't turn it back, because in play it's no longer a Pokémon.
+- It doesn't use up your Energy attachment for the turn.
+#12
+- It's optional, and you can use it the turn Eevee comes into play.
+- It triggers when any Pokémon evolves, yours or your opponent's, including through Energy Evolution or Rapid Evolution.
+- Prehistoric Power doesn't stop it: the Evolution comes from the deck, not the hand.
+- Evolving removes Poison, Smokescreen and other effects.
+- If your opponent evolves into Dark Golbat, Eevee gets to evolve before Sneak Attack's damage.
+#13
+- Your opponent plays with their hand face up, including cards they draw, only while Omanyte is in play.
+#14
+- If there are two and one has its power shut off, the other stops working too.
+- It counts every Energy attached from the hand: with Blaine, Rain Dance or Harvest Bounty, you take damage for each one.
+- Metal Energy protects the Pokémon in time from the damage caused by attaching it.
+- If it coincides with another effect (Potion Energy, Pokémon Park), the current player's effects go first, then the opponent's. Each player orders their own.
+#15
+- Tentacool can go back to the Bench the same turn, but its power can't be used the turn it comes into play.
+#16
+- It prevents effects done to Suicune, never damage, whether to Suicune or the Bench. The same goes for Agility and Transparency: they only cover the Pokémon itself.
+- An attack that does nothing to the Defending Pokémon, like Eeeeeeek, still works.
+- It blocks conditions, placed counters and effects added by Trainers such as Koga.
+- Costs and things the attacker does to itself aren't prevented: Charizard still discards its Energy.
+- Damage is worked out as usual: Darkness adds, Metal subtracts, and Weakness and Resistance apply.
+- Coins that calculate damage are flipped (Double Claw, Hyper Fang). Choices that raise the damage aren't allowed: Aerowing and Lightning Strike do only what's printed.
+- It doesn't stop Metronome or ESP from copying Suicune's attack.
+- On the Bench, Stare does 10 to it but doesn't shut off its power. Sputter does, because it's a global effect.
+- Between two Suicune, or against a transformed Ditto, Aurora Wave does damage only.
+- An effect applied while the power was off, like Mean Look, stays when the power returns.
+#17
+- Each Gengar in play can use its own: four Gengar, four times.
+#18
+- It only moves counters among your own Pokémon.
+- It isn't an attack: no Weakness or Resistance, and Defender doesn't reduce it.
+- It can't Knock Out the Pokémon receiving the counter, so it's no use with Clefairy Doll or Mysterious Fossil.
+#19
+- With two Dark Gengar you still flip only 2 coins.
+- Gaze doesn't help you wake up: it ends with the turn, and the sleep check happens between turns.
+#20
+- It's optional, even though the card doesn't say so.
+- It lets you switch even if the Active Pokémon is Asleep or under Mean Look.
+#21
+- It evolves from the deck, so it skips the one-turn wait and Prehistoric Power doesn't stop it.
+- If Devolution Spray turns a Beedrill back into Kakuna, it can use Emerge that same turn.
+#22
+- The Energy stays Fire until the end of the turn, even if Charizard then falls Asleep, devolves or Goop Gas Attack is played.
+- A Double Colorless becomes one card that provides 2 Fire. With two of them, Fire Spin discards both.
+- While they are Fire, Energy Trans can't move them as Grass.
+- Out of play they return to their own type.
+- Special Energy keeps its own effect.
+#23
+- It only changes basic Energy: not Double Colorless, nor an Electrode used with Buzzap.
+- The Energy is the new type for everything: paying, discarding or avoiding a discard. Metal and Darkness don't bring their bonus effect.
+- Colorless isn't a type you can choose.
+- Crystal Energy looks at the actual basic cards, not the changed type.
+- Once it leaves play, the card goes back to its own type.
+#24
+- It works on the first turn and with Prehistoric Power in play, because the Evolution comes from the deck.
+- The flip is mandatory when you attach the Energy, even if there's no Evolution of that type.
+- With Rainbow Energy you can look for any Eevee Evolution, without naming the type first.
+- Only the normal attachment for the turn triggers it, not an attack such as Warm Up.
+- If you attach two Energy at once, resolve them in order. If it evolves with the first, the second no longer triggers it.
+- With 10 HP left and Rainbow Energy, the player decides whether the damage or the flip comes first.
+#25
+- It only moves Grass Energy. One changed to another type by Energy Burn or Porygon2 can't be moved.
+- It can't take Energy from a Tyranitar with Dark Aura.
+#26
+- Dark Dragonair can evolve that same turn, as long as it didn't just become Dark Dragonair.
+- It can't find Basics, not even those that come from a Baby.
+- If there's an Evolution in the deck you must take it. You can use the power even if none are left.
+- Evolving and going back with Devolution Spray doesn't give you a second use.
+#27
+- It triggers before the attack's other effects: neither Paralysis nor a Stare that Knocks it Out can stop it.
+- If Dark Alakazam Knocks it Out with Teleport Blast, the beam hits Dark Alakazam before it switches.
+- A power that Knocks it Out, like Sneak Attack, doesn't trigger it.
+- Rainbow Energy counts as Water for the damage.
+#28
+- Tentacruel takes the damage first and then switches. The attack's other effects reach neither it nor the Pokémon coming in.
+#29
+- It triggers from damage or counters from an opponent's attack, not from Curse or Poison.
+- If it also has Focus Band, you choose which goes first. Feint Attack avoids neither.
+- It resolves before the other effects of the attack that Knocked it Out, such as Confusion.
+- Gaze can shut it off beforehand, while it's on the Bench.
+#30
+- If it fails because of Confusion, it does the extra 30 to itself too: 50 in total.
+- Poisoning it doesn't shut off the power, because the card mentions no conditions.
+#31
+- If Doubleslap gets no heads there's no damage, and no extra 40 either.
+- A Poliwhirl attached to Brock's Ninetales counts.
+#32
+- It moves any card that currently provides Fire: Rainbow, cards changed by Energy Burn, or those attached to a Ditto.
+- It only brings it to that Charmander, once per turn.
+#33
+- If it loses the Energy, it also loses the HP it was getting from it.
+- With 10 HP left, attaching Rainbow Energy Knocks it Out before its HP goes up.
+#34
+- It's optional and lasts until the end of the turn.
+- Two Igglybuff shut off two powers.
+- The effect stays on the chosen Pokémon, even if Igglybuff leaves play or the target becomes Active.
+- If Igglybuff leaves play and returns, it can use the power again that turn.
+- You can't squeeze it in between the Chaos Gym flip and the Trainer.
+- It doesn't remove Deep Sleep, because it ends before the sleep check.
+- Shutting off Gaseous Form can Knock Out Sabrina's Gastly.
+#35
+- Metal Energy subtracts first, then Hard Shell works: 70 minus 30 leaves 40, and the power drops it to 10.
+#36
+- It stops new Stadiums from being played but doesn't remove the one already in play.
+#37
+- It's mandatory, and heals one counter for each Fire attached from the hand, including with Blaine.
+- Fire Recharge doesn't trigger it.
+- With 10 HP left, Rainbow Energy Knocks it Out before it heals.
+#38
+- With one on each side the damage adds up: 20.
+#39
+- It's optional and only triggers when you play Entei from your hand: not during setup or when you find it with Pokémon Fan Club.
+- Split the Energy however you like, including onto Entei itself.
+- It doesn't count as attaching from the hand, so Conductivity does no damage.
+- It works with Sputter, Toxic Gas, Allergic Pollen and Pokémon Tower in play.
+#40
+- It's not a mistake: it counts Water Energy, even though Floodlight is paid with Lightning.
+- It's all or nothing: you can't choose a part.
+#41
+- Against 30 or more damage it takes nothing, rather than taking 20.
+- It only stops attack damage: not Rainbow Energy's, not Damage Swap, not counters placed by an attack.
+- Defender, PlusPower and Metal are applied first. With Defender, 40 drops to 20 and goes through. With two PlusPower, a hit that reaches 30 is blocked.
+#42
+- It only reduces attack damage: you can't use it to erase counters moved with Damage Swap.
+- Against Stare, the damage is reduced first and then the power shuts off.
+#43
+- While it's Active, Energy Removal can't take its Energy.
+- It doesn't prevent costs: if you pay for Super Energy Removal or Lightning Cube with its Energy, you still discard it.
+- PlusPower, Defender or Sabrina's ESP on the other Pokémon work, because they affect that Pokémon and not the legendary. Goop Gas Attack does nothing to it while it's Active.
+- With Double Gust the opposing Active changes, but yours stays.
+- It discards Trainers attached to it only while Active. A Ditto with Gold Berry that copies it loses the Berry too.
+#44
+- You have to attach a Lightning Energy from your hand. Rainbow Energy doesn't trigger it, because it only counts as Lightning once in play.
+- It isn't optional: it triggers when the Energy is attached.
+#45
+- Moving the Fire Energy is mandatory, also when Switch or Double Gust causes the change.
+#46
+- To use a copied attack you must pay its cost, with the same types of Energy.
+#47
+- Flip one coin for each Slowking in play.
+- The Trainer's cost is paid before the flip (the discards for Computer Search or Item Finder). Anything that's an effect, like shuffling your hand, doesn't happen if it fails.
+- On heads, the Trainer fails and goes on top of its owner's deck.
+- With Chaos Gym in play as well, the current player's effects resolve first. If both effects belong to the same player, that player picks the order.
+- If Chaos Gym hands your Trainer to your opponent, they pay the full cost and don't flip for Chaos Gym again, but your Slowking can still stop it.
+#48
+- While Light Dragonite is Active, Special Energy in play provides only Colorless and loses its other effects. A Double Colorless or an Electrode used with Buzzap still provides 2.
+- It doesn't change cards in the discard pile.
+- Whatever an Energy does when played from the hand still happens: Potion and Full Heal heal, and Rainbow does its damage.
+- Miracle Energy and Boost Energy aren't discarded at the end of the turn if the power is active at that moment, on either side of the table.
+- Boost Energy stays even if the power is shut off on a later turn. It can also pay for a Retreat while the power is active.
+- If Light Dragonite is Knocked Out, its Recycle Energy goes to the discard pile. If another Active is Knocked Out and Light Dragonite comes in afterwards, Recycle returns to the hand.
+- Ecogym doesn't protect that Energy, because it's now Colorless.
+- Energy Burn can't change Special Energy while this power is active, but it can change basic Energy.
+- Against Photosynthesis, whichever applies last wins, and the current player's goes first. On Oddish's turn the Energy ends up Colorless; on the opponent's turn, Grass.
+- If Drag Off brings it up as the Active Pokémon, the attacker's Darkness Energy no longer adds damage.
+#49
+- Bringing up a Benched Pokémon in place of the Active counts as affecting the Active. That's why Pull In doesn't work against this Mew, Suicune with Crystal Body, or a Pokémon with Agility.
+- Rapid Spin from an evolved Pokémon doesn't switch it either. If Mew is on the Bench, you can choose it and avoid the switch.
+- It doesn't protect the Bench.
+- Feint Attack and Swift still damage it.
+#50
+- If Mankey leaves play and returns, it can use Peek again.
+- Two Mankey look at the same card twice, not at the top two cards of the deck.
+#51
+- The effect ends when it evolves.
+- A Double Colorless attached to it counts as Grass and Energy Trans can move it, but it's Colorless again once it arrives.
+- Rainbow, Potion and Full Heal keep their effects, as does Darkness Energy with its damage: only the type they provide changes.
+- One ruling says it beats Miraculous Wind, like Dark Aura does. A more detailed one says it depends on whose turn it is: see that power.
+#52
+- It isn't an attack, so you don't flip for Agility or the Baby rule. It still takes the place of your attack and ends your turn, so only one Elekid can use it.
+- Darkness Energy adds no damage to it, but Metal Energy does take 10 off.
+#53
+- This power follows the same order as Flee and Teleport Blast: damage first, then the power, then the other effects.
+- You flip even if the same attack sends it to the Bench or shuts off its power with Sputter.
+- Damage from counterattacks like Crosscounter triggers it too.
+- Poison doesn't shut it off, because the card mentions no conditions.
+#54
+- Sabrina's Alakazam can't use another Pokémon's earlier-stage attacks through this power.
+#55
+- It's always on: you can't choose not to use it.
+- It stops any Evolution from being played, even another Aerodactyl or one through Pokémon Breeder, as long as Aerodactyl has no Special Condition.
+- Putting a Basic on top of its Baby is evolving, so it isn't allowed. Playing the Basic straight to the Bench is.
+- It doesn't stop evolutions that come from the deck, like Chain Reaction or Rapid Evolution.
+#56
+- Two attacks are the same only if cost, name, damage and effect all match. Alakazam doesn't get duplicates, but it does have a 30-damage Mind Shock and a 40-damage one as separate attacks. Amnesia must pick one of them.
+- It can copy a Venomoth that changed to Psychic.
+- When a copied attack names its own Pokémon, read "Sabrina's Alakazam". With Fade Out, Alakazam goes back to the deck; Juxtapose swaps its counters; Synchronize counts its Energy.
+- It can't copy a Pokémon hidden by Lt. Surge's Secret Plan: showing the attack would mean revealing it and discarding it.
+#57
+- You can attach as many Water Energy as you like, as long as Blastoise has no Special Condition.
+- It works on a Venomoth that's currently Water.
+- Rainbow Energy can't be attached this way, because it isn't Water in your hand.
+- Each attachment triggers Conductivity and Trigger Poison.
+#58
+- The card doesn't say the power shuts off, so Poison doesn't stop it.
+#59
+- You can use Pokémon Breeder on Buried Fossil.
+- Buried Fossil can attack, for example after devolving.
+#60
+- It only triggers if it was already Asleep when the attack hit.
+- Poisoning it doesn't shut off the power.
+- It comes before the other effects: before Baton Pass switches, and before Thundershock's Paralysis, which wakes it up.
+#61
+- It stacks: with two Dodrio on the Bench, Clefable retreats for free.
+- It doesn't change the Retreat Cost on the card, only what you pay. An opposing Ditto gets no benefit.
+#62
+- The Pokémon that comes in this way counts as a Basic, for example for Strange Barrier.
+#63
+- It stops Babies from attacking while Dark Feraligatr is the Defending Pokémon. Not from the Bench.
+- You still flip for the Baby rule, because it isn't a Pokémon Power.
+#64
+- You can use it the same turn you evolve into Ninetales.
+- Attaching a card with Shapeshift isn't evolving: Prehistoric Power doesn't stop it, and Devolution Beam and Hyper Devolution Spray don't remove it.
+- You also can't use Pokémon Breeder on Brock's Vulpix to reach another line.
+- It can't use the attached card's Poké-Bodies. For Zzzap, Ninetales still has a Pokémon Power.
+- If its power is shut off (Special Condition, Goop Gas Attack…), all attached cards are discarded. Miracle Berry comes too late, since it works between turns.
+- An attached Muk doesn't shut off Shapeshift.
+- A Poisoned Ninetales stays Poisoned after changing form. Since 2002, Poison also stops it from using the power.
+- The Paint color counter stays.
+- You can attach several cards, one per turn, but only the last one counts. If you discard it, Ninetales goes back to being Ninetales, not the previous form.
+- The other cards don't count, though Prehistoric Memory lets you use their attacks. Mr. Fuji shuffles all of them into the deck.
+- It counts as the Pokémon it's copying for Mass Explosion, Night Spirits or Boyfriends.
+- Pewter City Gym doesn't help it while it's copying Sabrina's Alakazam.
+- If Focus Band saves it, it keeps the attached card: a Wigglytuff is left with 70 damage.
+#65
+- It only changes Venomoth's type, to one that's in play right then. Costs, Weakness and Resistance stay the same.
+- The change lasts even if that type leaves play, Muk shows up, it goes to the Bench or it gets a Special Condition. It just can't shift again while Confused.
+- It can be Darkness or Metal and make use of that Energy.
+- Another Venomoth that already shifted works as a reference.
+- It can replace the Paint color. The counter stays but does nothing.
+#66
+- Shock Blast damage never sets off another Shock Blast.
+- Placed counters don't trigger it: Darkness Energy, Poison or Char.
+- With one Metal Energy it does 10 to the opponent and 0 to itself.
+- The hit that Knocks it Out gives one last flip and nothing more.
+- Each instance of Spikes damage is checked separately.
+#67
+- It only triggers if the Retreat succeeds. A Confused Pokémon pays, flips its coin, and if it does retreat, you flip for Sinkhole.
+- Flip one coin for each Dark Dugtrio.
+- The Pokémon retreats even if it takes the damage.
+#68
+- It can bring back a Stadium from the discard pile even with a Dark Vileplume around, because you aren't playing it.
+#69
+- You can't use it with an empty deck: you have to draw a card first.
+#70
+- Each Forretress does its 10 damage separately. One Metal Energy can bring them all to 0.
+- Unown-M on the Bench prevents it.
+- It triggers each time your opponent's Active changes during their own turn: Retreat, Switch, Double Gust, Warp Point or an attack like Teleport Blast. The Pokémon coming in takes the damage, even a Baby.
+- It doesn't trigger if you make the change (Gust of Wind) or if the replacement happens between turns.
+- If your Active is Knocked Out on your own turn, the replacement does take it. If both are Knocked Out, the opponent puts theirs in first.
+- A Ditto that was copying Forretress does no damage if Rapid Spin switches it out first.
+#71
+- You can use it even if your Active has a Special Condition.
+#72
+- Dark Muk has to be Active, so you can't stack several.
+#73
+- Trainers and Metal Energy are applied first, and then the power sets the damage to 10. So PlusPower doesn't raise it and Metal doesn't bring it to 0, unless the whole attack is no bigger than what Metal takes off.
+- It works against Crosscounter too, since that's an attack. Feint Attack ignores it.
+- Babies count as Basics, and Zzzap does 10 to it. A Pokémon that came from a Baby counts as evolved.
+- If it coincides with Unown-D, M or N, their owner picks the order.
+#74
+- It hits back even if Machamp takes the damage on the Bench.
+- It isn't an attack, so two Machamp don't hit each other forever.
+#75
+- With a full Bench you can't search. With a single spot left, you bring one.
+#76
+- It prevents new conditions but doesn't remove existing ones. If it was Poisoned while the power was off, it stays Poisoned, and Toxic can't make it worse later.
+- Char isn't a Special Condition, so it does affect it.
+- To Poison it you first have to shut off its power.
+#77
+- If it also has Focus Band, you choose which one to flip for first.
+#78
+- It shuts off all Pokémon Powers in play, yours and your opponent's, including Poké-Bodies.
+- It doesn't shut off the Baby rule, though it does stop a power like Elekid's.
+- It doesn't shut off powers that trigger when you play the card from your hand, like Howl or Sneak Attack.
+- Two Muk don't cancel each other out.
+- When Grimer evolves into Muk, Chain Reaction still triggers from that evolution, but not from later ones.
+- If an attack Knocks Out Muk, powers come back after all the damage and before the other effects. Unown-D doesn't protect from that same Trample, but Allergic Pollen does stop Riptide.
