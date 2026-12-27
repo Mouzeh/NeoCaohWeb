@@ -1,6 +1,6 @@
 #400
 - En Base-Neo puedes retirarte todas las veces que quieras en tu turno, mientras pagues cada Retirada. La excepción es un Pokémon Confundido: si lanza la moneda y sale cruz, ya no puede retirarse ese turno. {8}
-- La Retirada es un cambio con otro Pokémon de tu Banca, así que se puede con la Banca llena. El que se retira no puede volver en ese mismo cambio. {1,7}
+- Al retirarte, tu Activo cambia de lugar con otro Pokémon de tu Banca. Por eso puedes hacerlo con la Banca llena, y tiene que entrar un Pokémon distinto del que se retira. En otra Retirada del mismo turno sí puedes traerlo de vuelta. {1,7,8}
 - La Energía se descarta del Pokémon, no de tu mano, y no puedes pagar de más. {2,3}
 - Retirarse no quita el daño, pero sí las Condiciones Especiales y los efectos de ataques. {4}
 - Un Confundido que falla la moneda no puede volver a intentarlo ese turno, aunque lo cures. Si evoluciona, sí puede. {5,6}
