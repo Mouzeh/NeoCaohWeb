@@ -13,7 +13,7 @@ const sections = [
       'Tu nombre de entrenador, que es público.',
       'Tu correo, que no mostramos a otros jugadores.',
       'Tu contraseña cifrada: no podemos leerla.',
-      'Tu cumpleaños, si decides ponerlo: sólo el día y el mes, sin el año. No lo mostramos a otros jugadores y puedes quitarlo cuando quieras. Lo usa la carta «_____’s Pikachu», así que si la juegas ese día, tu rival puede notarlo.',
+      'Tu cumpleaños, si decides ponerlo: sólo el día y el mes, sin el año. No lo mostramos a otros jugadores y puedes quitarlo cuando quieras. Lo usamos para darte un regalo ese día y en la carta «_____’s Pikachu»: si la juegas ese día, tu rival puede notarlo.',
     ],
   },
   {
@@ -86,7 +86,7 @@ const sections = [
         </nav>
 
         <div class="max-w-[720px]">
-          <p class="text-white/60 mb-10">Última actualización: 24 de diciembre de 2026. NEOTCG también se conoce como NeoCaoh.</p>
+          <p class="text-white/60 mb-10">Última actualización: 27 de diciembre de 2026. NEOTCG también se conoce como NeoCaoh.</p>
 
           <article
             v-for="s in sections" :id="s.id" :key="s.id"
