@@ -201,7 +201,7 @@
 #256
 - El daño no lo cambia nada que esté en el rival: poderes, Debilidad, Resistencia, Defender, Energía Metal, Barrier, Agility, Scrunch, Invisible Wall o Sprout Tower. {1,2,3,6,7,8,10}
 - Sí hay que superar lo que impide atacar: Smokescreen, Sand-Attack, la moneda del Bebé o estar Dormido. {2,4,5,9}
-- Sobre Transparency hay dos respuestas: una dice que puede frenarlo y otra que Swift la atraviesa. {2,3}
+- En NEOTCG, Swift atraviesa Transparency: el daño entra aunque Haunter saque cara. El compendium se contradice en esto: el 17 de agosto de 2000 respondieron que la atraviesa, y una semana después, que Transparency sí puede frenarlo. {2,3}
 - Tus propios efectos sí cuentan: PlusPower, Energía Oscura y Energía Metal. {8,11}
 #257
 - Con cara se descartan los Entrenadores unidos a todos los Pokémon del rival. {1}

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { SITE } from "~/data/site";
 import { FUENTE, OSS_URL, REGLAS_TXT } from "~/data/reglas-textos";
+import { CABECERAS } from "~/data/reglas-cabeceras";
 import { cartasDe, filtrarReglas, imagenCarta, logoEdicion, plano, REGLAS_BASE, type GuiaDatos, type Lang } from "~/composables/useReglas";
 
 const props = defineProps<{ lang: Lang }>();
@@ -100,7 +101,12 @@ onMounted(() => {
 // ── Portada ───────────────────────────────────────────
 const edicion = ref(datos.ediciones[0].id);
 const grilla = computed(() => cartasDe(datos, edicion.value));
-const abanico = ["muk", "clefable", "ditto"].filter((s) => datos.cartas[s]).map((s) => ({ s, ...datos.cartas[s] }));
+// Ilustración: la de la portada o la de la duda. Las páginas de una carta no llevan.
+const cabecera = computed(() => {
+  if (carta.value) return undefined;
+  const a = duda.value ? (props.lang === "es" ? duda.value.slug : duda.value.alt) : "reglas-y-dudas";
+  return CABECERAS[a] ? { src: `/cabeceras/${a}`, color: CABECERAS[a] } : undefined;
+});
 const selector = ref<{ abrir: () => void } | null>(null);
 
 // ── SEO ───────────────────────────────────────────────
@@ -114,6 +120,8 @@ useSeoMeta({
   ogDescription: () => seo.value.d,
   twitterTitle: () => seo.value.t,
   twitterDescription: () => seo.value.d,
+  ogImage: () => (cabecera.value ? `${SITE.url}${cabecera.value.src}-og.jpg` : undefined),
+  twitterImage: () => (cabecera.value ? `${SITE.url}${cabecera.value.src}-og.jpg` : undefined),
   ogLocale: props.lang === "en" ? "en_US" : "es_CL",
 });
 const pathOtro = computed(() => {
@@ -149,12 +157,25 @@ useHead(() => {
 <template>
   <div class="bg-night text-white" :lang="lang">
     <!-- Buscador -->
-    <section class="cabeza relative bg-indigo overflow-hidden px-5 sm:px-6 md:px-[6vw] pt-28 pb-[calc(6vw+2.5rem)]" :class="slug ? '' : 'md:pt-36'">
-      <span class="stripes absolute left-0 bottom-0 w-[32%] h-[55%] text-white/[0.05]" aria-hidden="true" />
-      <div class="relative max-w-[1300px] mx-auto grid lg:grid-cols-[minmax(0,1fr)_400px] gap-10 items-center">
+    <section class="cabeza" :class="{ 'cabeza--dibujo': cabecera, 'cabeza--portada': !slug }" :style="cabecera && { backgroundColor: cabecera.color }">
+      <img
+        v-if="cabecera"
+        :key="cabecera.src"
+        class="dibujo"
+        :src="`${cabecera.src}.webp`"
+        :srcset="`${cabecera.src}-m.webp 1000w, ${cabecera.src}.webp 1920w`"
+        sizes="(min-width: 768px) 1400px, 130vw"
+        width="1920"
+        height="824"
+        alt=""
+        fetchpriority="high"
+      />
+      <span v-else class="stripes absolute left-0 bottom-0 w-[32%] h-[55%] text-white/[0.05]" aria-hidden="true" />
+      <div class="relative w-full max-w-[1300px] mx-auto">
         <div class="min-w-0">
           <!-- En la página de una carta o una duda, el título es su nombre -->
-          <component :is="slug ? 'p' : 'h1'" class="cabeza-tit" :class="{ 'cabeza-tit--chico': slug }">
+          <h1 v-if="duda && !carta" class="cabeza-tit cabeza-tit--duda">{{ duda.n }}</h1>
+          <component :is="slug ? 'p' : 'h1'" v-else class="cabeza-tit" :class="{ 'cabeza-tit--chico': slug }">
             <span>{{ t.titulo[0] }}</span> <span>{{ t.titulo[1] }}</span>
           </component>
           <p v-if="!slug" class="mt-5 max-w-[46ch] text-white/85 text-lg leading-relaxed">{{ t.intro }}</p>
@@ -189,13 +210,6 @@ useHead(() => {
             </ul>
           </div>
           <NuxtLink :to="pathOtro" class="idioma"><AppIcon name="language" class="w-5 h-5" /> {{ t.otroIdioma }}</NuxtLink>
-        </div>
-
-        <!-- Las tres cartas que más discusiones traen -->
-        <div v-if="!slug" class="abanico hidden lg:block">
-          <NuxtLink v-for="c in abanico" :key="c.s" :to="`${base}/${c.s}`" class="abanico-carta" :aria-label="c.n">
-            <img :src="imagenCarta(c.id)" alt="" width="320" height="446" />
-          </NuxtLink>
         </div>
       </div>
     </section>
@@ -245,8 +259,8 @@ useHead(() => {
       <section v-if="activo" class="pt-8 pb-16 lg:py-14 min-w-0">
         <header class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 pb-7">
           <div class="min-w-0">
-            <component :is="slug ? 'h1' : 'h2'" class="font-display font-black italic text-[2.6rem] sm:text-[3.4rem] leading-[0.95] break-words">{{ encabezado }}</component>
-            <p class="mt-2 text-white/65" aria-live="polite">{{ cuenta }}<template v-if="q.trim() && (carta || duda)">, “{{ q.trim() }}”</template></p>
+            <component :is="carta ? 'h1' : 'h2'" v-if="carta || !duda" class="mb-2 font-display font-black italic text-[2.6rem] sm:text-[3.4rem] leading-[0.95] break-words">{{ encabezado }}</component>
+            <p :class="duda && !carta ? 'text-lg font-medium text-white/85' : 'text-white/65'" aria-live="polite">{{ cuenta }}<template v-if="q.trim() && (carta || duda)">, “{{ q.trim() }}”</template></p>
             <div v-if="carta" class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
               <img :src="logoEdicion(carta.set)" :alt="nombreEd[carta.set]" class="h-12 w-auto rounded-lg bg-white px-2.5 py-1.5" />
               <p v-if="hermanas.length" class="text-white/65">{{ t.otrasEd }}: <template v-for="([s, c], i) in hermanas" :key="s"><template v-if="i">, </template><NuxtLink :to="`${base}/${s}`" class="enlace">{{ nombreEd[c.set] }}<template v-if="c.v"> ({{ c.v }})</template></NuxtLink></template></p>
@@ -358,9 +372,25 @@ useHead(() => {
 </template>
 
 <style scoped>
-.cabeza { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 6vw), 0 100%); }
+.cabeza { position: relative; overflow: hidden; display: flex; align-items: center; background: var(--indigo); padding: 7rem 1.25rem calc(6vw + 2.5rem); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 6vw), 0 100%); }
+/* Con dibujo el corte sube hacia el otro lado, para no cortarles los pies */
+.cabeza--dibujo { padding: calc(56vw + 5.25rem) 1.25rem calc(4vw + 2rem); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 4vw)); }
+.dibujo { position: absolute; top: 4.75rem; left: 0; width: 100%; height: 58vw; object-fit: cover; object-position: 100% 50%; mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 78%, transparent); }
+@media (min-width: 640px) { .cabeza { padding-inline: 1.5rem; } }
+@media (min-width: 768px) {
+  .cabeza { padding-inline: 6vw; }
+  .cabeza--dibujo { min-height: clamp(400px, 34vw, 600px); padding-block: 8rem calc(4vw + 1.5rem); }
+  .cabeza--portada { min-height: clamp(560px, 45vw, 780px); }
+  .dibujo { top: auto; bottom: 0; left: auto; right: 0; width: auto; height: 100%; max-height: 37vw; max-width: 100%; object-position: 100% 100%; mask-image: linear-gradient(to right, transparent 6%, #000 46%), linear-gradient(to bottom, transparent, #000 16%); mask-composite: intersect; }
+  .cabeza--portada .dibujo { top: 6.25rem; bottom: auto; mask-image: linear-gradient(to right, transparent 6%, #000 46%), linear-gradient(to bottom, transparent, #000 14%, #000 84%, transparent); }
+  .cabeza:not(.cabeza--portada) .dibujo { mask-image: linear-gradient(to right, transparent 6%, #000 46%); }
+  .cabeza--dibujo form, .cabeza--dibujo p { max-width: min(640px, 40vw); }
+  .cabeza--dibujo ul { max-width: min(620px, 40vw); }
+}
 .cabeza-tit { font-family: "Barlow Condensed", sans-serif; font-weight: 900; font-style: italic; text-transform: uppercase; line-height: 0.86; font-size: clamp(3.4rem, 9vw, 7.5rem); }
 .cabeza-tit span { display: block; }
+.cabeza-tit--duda { font-size: clamp(2.9rem, 6.2vw, 6rem); max-width: 9.5em; text-wrap: balance; }
+@media (min-width: 768px) { .cabeza-tit--duda { max-width: min(9.5em, 46vw); } }
 .cabeza-tit--chico { font-size: clamp(2.2rem, 4vw, 3.2rem); }
 .cabeza-tit--chico span { display: inline; }
 .campo { width: 100%; height: 68px; padding: 0 3.75rem; border-radius: 16px; background: #fff; color: var(--night); font-size: 1.2rem; box-shadow: 0 14px 0 -6px rgba(16, 13, 38, 0.35); }
@@ -376,16 +406,6 @@ useHead(() => {
 .sug-carta { flex: none; width: 36px; height: 36px; border-radius: 50%; background-size: 175%; background-position: 50% 21%; background-color: var(--panel); }
 .idioma { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; margin-top: 0.75rem; color: var(--aqua2); }
 .idioma:hover { text-decoration: underline; text-underline-offset: 4px; }
-
-.abanico { position: relative; height: 400px; }
-.abanico-carta { position: absolute; left: 50%; top: 24px; width: 220px; margin-left: -110px; transform-origin: 50% 130%; transition: transform 0.35s var(--ease-out); }
-.abanico-carta img { width: 100%; height: auto; border-radius: 11px; box-shadow: 0 18px 40px -14px rgba(16, 13, 38, 0.8); }
-.abanico-carta:nth-child(1) { transform: rotate(-15deg); }
-.abanico-carta:nth-child(2) { transform: rotate(0deg); }
-.abanico-carta:nth-child(3) { transform: rotate(15deg); }
-.abanico-carta:nth-child(1):hover { transform: rotate(-15deg) translateY(-22px); }
-.abanico-carta:nth-child(2):hover { transform: translateY(-22px); }
-.abanico-carta:nth-child(3):hover { transform: rotate(15deg) translateY(-22px); }
 
 /* Teléfono y tablet: los dos filtros quedan abajo, al alcance del pulgar */
 .filtros { order: 2; position: sticky; bottom: 0; z-index: 30; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 0 -1.25rem; padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom)); background: var(--ink2); border-top: 1px solid rgba(255, 255, 255, 0.1); }
@@ -449,7 +469,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
   .filtro-tit { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.35rem; line-height: 1; color: #fff; margin-bottom: 0.8rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .abanico-carta { animation: abrir 0.7s var(--ease-out) backwards; }
-  @keyframes abrir { from { transform: rotate(0) translateY(60px); opacity: 0; } }
+  .dibujo { animation: entrar 0.7s var(--ease-out) backwards; }
+  @keyframes entrar { from { transform: translateX(36px); opacity: 0; } }
 }
 </style>

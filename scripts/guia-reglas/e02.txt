@@ -295,7 +295,7 @@
 #256
 - Nothing on the opponent's side changes the damage: powers, Weakness, Resistance, Defender, Metal Energy, Barrier, Agility, Scrunch, Invisible Wall or Sprout Tower.
 - You still have to get past whatever stops you attacking: Smokescreen, Sand-Attack, the Baby flip or being Asleep.
-- There are two answers on Transparency: one says it can stop Swift and the other says Swift goes through.
+- In NEOTCG, Swift goes through Transparency: the damage lands even if Haunter flips heads. The compendium contradicts itself here: on August 17, 2000 the answer was that it goes through, and a week later that Transparency can stop it.
 - Your own effects do count: PlusPower, Darkness Energy and Metal Energy.
 #257
 - On heads, discard the Trainers attached to all of the opponent's Pokémon.
