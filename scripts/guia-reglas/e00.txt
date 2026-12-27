@@ -140,7 +140,7 @@
 #34
 - It's optional and lasts until the end of the turn.
 - With two Igglybuff you can shut off the powers of two Pokémon.
-- The chosen power stays off until the end of the turn, even if Igglybuff leaves play. In NEOTCG it also stays off if that Pokémon becomes the Active; the compendium says the effect ends there.
+- The chosen power stays off until the end of the turn, even if Igglybuff leaves play. But if that Pokémon leaves the Bench (for example, you make it Active with Gust of Wind), the effect ends and its power works again right away.
 - If Igglybuff leaves play and returns, it can use the power again that turn.
 - If a Trainer requires the Chaos Gym flip, you can't use Gaze between that flip and the Trainer's effect.
 - Using it on Dark Gengar doesn't remove Deep Sleep when it's time to wake up: Gaze ends with the turn and the wake-up flip comes afterwards.

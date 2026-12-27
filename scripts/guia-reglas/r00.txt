@@ -140,7 +140,7 @@
 #34
 - Es opcional y dura hasta el final del turno. {1}
 - Con dos Igglybuff puedes apagar los poderes de dos Pokémon. {2}
-- El poder elegido queda apagado hasta el final del turno, aunque Igglybuff salga de juego. En NEOTCG también sigue apagado si ese Pokémon pasa a ser el Activo; el compendium dice que ahí el efecto termina. {4,8}
+- El poder elegido queda apagado hasta el final del turno, aunque Igglybuff salga de juego. Pero si ese Pokémon deja la Banca (por ejemplo, lo pasas a Activo con Gust of Wind), el efecto termina y su poder vuelve a funcionar al instante. {4,8}
 - Si Igglybuff sale de juego y vuelve, puede usarlo otra vez ese turno. {7}
 - Si un Entrenador pide la moneda de Chaos Gym, no puedes usar Gaze entre la moneda y el efecto del Entrenador. {3}
 - Usarlo contra Dark Gengar no quita su Deep Sleep a la hora de despertar: Gaze termina con el turno y la moneda para despertar se lanza después. {5}
