@@ -58,13 +58,13 @@ const host = (u: string) => {
               >
               <div class="min-w-0">
                 <p class="font-mono text-[0.65rem] uppercase tracking-[0.2em]" :style="{ color: p.color }">
-                  {{ p.tag }}<template v-if="p.city"> · {{ p.city }}</template>
+                  {{ en ? p.tagEn : p.tag }}<template v-if="p.city"> · {{ p.city }}</template>
                 </p>
                 <h3 class="mt-1 font-display font-black italic uppercase text-2xl sm:text-3xl leading-none break-words">{{ p.name }}</h3>
               </div>
             </div>
 
-            <p class="relative mt-5 text-white/70 leading-relaxed">{{ p.desc }}</p>
+            <p class="relative mt-5 text-white/70 leading-relaxed">{{ en ? p.descEn : p.desc }}</p>
 
             <div class="relative mt-6 flex flex-wrap items-center gap-2">
               <a :href="p.url" target="_blank" rel="noopener" class="btn-primary !py-2.5 !px-5 max-w-full min-w-0 !tracking-[0.06em]">
@@ -77,7 +77,7 @@ const host = (u: string) => {
                 target="_blank"
                 rel="noopener noreferrer"
                 class="grid place-items-center w-11 h-11 rounded-full bg-white/[0.06] ring-1 ring-white/10 text-white/75 hover:text-white hover:ring-white/40 transition-colors"
-                :aria-label="`${p.name} en ${l.label}`"
+                :aria-label="`${p.name} ${en ? 'on' : 'en'} ${l.label}`"
               >
                 <AppIcon :name="l.label === 'Instagram' ? 'instagram' : 'facebook'" class="w-5 h-5" />
               </a>

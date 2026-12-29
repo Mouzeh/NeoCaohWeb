@@ -4,7 +4,9 @@ export type Partner = {
   name: string;
   short: string;
   tag: string;
+  tagEn: string;
   desc: string;
+  descEn: string;
   url: string;
   city?: string;
   color: string;
@@ -17,7 +19,9 @@ export const PARTNERS: Partner[] = [
     name: "Old School Santiago",
     short: "OSS",
     tag: "Liga Pokémon TCG",
+    tagEn: "Pokémon TCG league",
     desc: "La liga comunitaria de Pokémon TCG clásico de Santiago: standings de sus torneos, listas de mazos y noticias. Sus reglas son la base de nuestro formato Base-Neo Chileno.",
+    descEn: "Santiago's community league for classic Pokémon TCG: tournament standings, deck lists and news. Its rules are the basis of our Base-Neo Chile format.",
     url: "https://oldschoolsantiago.netlify.app/",
     city: "Santiago, Chile",
     color: "#FFD43B",
@@ -31,7 +35,9 @@ export const PARTNERS: Partner[] = [
     name: "Pokémon TCG Old School Arg",
     short: "OSA",
     tag: "Comunidad Pokémon TCG",
+    tagEn: "Pokémon TCG community",
     desc: "La comunidad argentina de Pokémon TCG clásico: torneos, encuentros y novedades del formato Old School en Argentina.",
+    descEn: "Argentina's classic Pokémon TCG community: tournaments, meetups and news about the Old School format in Argentina.",
     url: "https://www.instagram.com/oldschool.tcg.arg/",
     city: "Argentina",
     color: "#74ACDF",

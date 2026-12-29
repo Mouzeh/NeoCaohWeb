@@ -20,7 +20,7 @@
 - [Inicio](https://www.neotcg.cl/): qué es NEOTCG y sus funciones
 - [English](https://www.neotcg.cl/en): overview, features and FAQ in English
 - [Jugar ahora / Play now](https://www.neotcg.cl/play): abre el simulador en el navegador
-- [Descargar / Download](https://www.neotcg.cl/descargar): instaladores para Windows, Mac y Android
+- [Descargar / Download](https://www.neotcg.cl/descargar): instaladores para Windows, Mac y Android · [in English](https://www.neotcg.cl/en/download)
 - [Cartas / Cards](https://www.neotcg.cl/cartas): archivo de cartas con PS, ataques, debilidades y resistencias
 - [Mazos de la comunidad / Community decks](https://www.neotcg.cl/mazos): mazos públicos con lista de cartas, tier, valoraciones y código para importar al juego
 - [Reglas y rulings en español](https://www.neotcg.cl/reglas): guía propia con más de 1.000 reglas del Pokémon TCG clásico (Base Set a Neo), buscador, filtros por carta y por tipo de duda, y cita del ruling oficial. Una página por carta: https://www.neotcg.cl/reglas/muk

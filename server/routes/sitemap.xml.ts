@@ -10,6 +10,7 @@ const STATIC_PAGES: { path: string; priority: string; changefreq: string }[] = [
   { path: "/en", priority: "0.9", changefreq: "weekly" },
   { path: "/play", priority: "0.9", changefreq: "weekly" },
   { path: "/descargar", priority: "0.9", changefreq: "weekly" },
+  { path: "/en/download", priority: "0.9", changefreq: "weekly" },
   { path: "/cartas", priority: "0.8", changefreq: "weekly" },
   { path: "/mazos", priority: "0.8", changefreq: "daily" },
   { path: "/ranking", priority: "0.7", changefreq: "daily" },
@@ -30,6 +31,8 @@ const STATIC_PAGES: { path: string; priority: string; changefreq: string }[] = [
 const ALTERNATES: Record<string, { es: string; en: string }> = {
   "/": { es: "/", en: "/en" },
   "/en": { es: "/", en: "/en" },
+  "/descargar": { es: "/descargar", en: "/en/download" },
+  "/en/download": { es: "/descargar", en: "/en/download" },
   "/blog": { es: "/blog", en: "/en/blog" },
   "/en/blog": { es: "/blog", en: "/en/blog" },
   "/reglas": { es: "/reglas", en: "/en/rules" },
