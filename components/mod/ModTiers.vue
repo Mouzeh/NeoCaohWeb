@@ -122,8 +122,8 @@ const RARITY: Record<string, string> = { COMMON: "Común", UNCOMMON: "Infrecuent
       <div>
         <h2 class="mp-h2">Poder de cartas</h2>
         <p class="mp-lede mt-3">
-          Cada carta vale de 0 a 100. El tier de un mazo sale del promedio de sus 20 cartas con más poder:
-          <template v-for="([t, min], i) in thresholds" :key="t"><b :style="{ color: MP_TIER_COLOR[t] }">{{ t }}</b> desde {{ min }}{{ i < thresholds.length - 1 ? ", " : "" }}</template>; bajo eso, C. Las que valen 0 no cuentan.
+          Cada carta vale de 0 a 100. El tier de un mazo sale del promedio de sus 8 mejores Pokémon:
+          <template v-for="([t, min], i) in thresholds" :key="t"><b :style="{ color: MP_TIER_COLOR[t] }">{{ t }}</b> desde {{ min }}{{ i < thresholds.length - 1 ? ", " : "" }}</template>; bajo eso, C. Los Entrenadores no suman. El poder también fija el precio en el GTS; si una carta muestra «tier», esa es la nota que cuenta para el mazo hasta que cambies su poder.
         </p>
       </div>
       <div class="flex flex-wrap gap-2 shrink-0">
@@ -155,6 +155,7 @@ const RARITY: Record<string, string> = { COMMON: "Común", UNCOMMON: "Infrecuent
               <p class="mp-num text-[0.7rem] text-white/40">
                 #{{ c.number }} · {{ RARITY[c.rarity] ?? c.rarity }}
                 <template v-if="powerDraft[c.id] != null"> · antes {{ c.power }}</template>
+                <b v-else-if="c.tier_power && c.tier_power !== c.power" class="text-white/70"> · tier {{ c.tier_power }}</b>
               </p>
             </div>
             <input

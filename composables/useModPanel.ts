@@ -10,6 +10,7 @@ export type PackOdds = { group: string; label: string; holo: number; base_holo: 
 export type TierCard = {
   id: string; img: string; number: number; name: string; rarity: string; type: string;
   pokemon_type: string; stage: number | string | null; base: number; power: number;
+  tier_power?: number;
 };
 export type TierExplain = {
   tier: string; base_tier: string; avg: number;

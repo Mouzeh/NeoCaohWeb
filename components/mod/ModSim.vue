@@ -54,7 +54,7 @@ async function simulate() {
 watch([cards, powerDraft], () => { clearTimeout(sTimer); sTimer = setTimeout(simulate, 250); }, { deep: true });
 
 const view = computed(() => result.value?.draft ?? result.value?.now ?? null);
-const thresholds = computed(() => view.value?.thresholds ?? [["SS", 71], ["S", 51], ["A", 36], ["B", 21]] as [string, number][]);
+const thresholds = computed(() => view.value?.thresholds ?? [["SS", 84], ["S", 66], ["A", 48], ["B", 30]] as [string, number][]);
 // Bandas de la regla 0–100
 const bands = computed(() => {
   const asc = [...thresholds.value].reverse();   // B, A, S, SS
@@ -149,9 +149,6 @@ const uniqueCounted = computed(() => {
                   Promedio <span class="mp-num text-white">{{ view?.avg.toFixed(1) ?? "–" }}</span>
                   <template v-if="result?.draft"> (ahora {{ result.now.avg.toFixed(1) }})</template>
                 </p>
-                <p v-if="view && view.tier !== view.base_tier" class="mt-2 text-sm text-[#FFD43B]">
-                  Por promedio sería {{ view.base_tier }}, pero tiene 3 o más copias de una carta rota: queda en {{ view.tier }}.
-                </p>
                 <p v-if="nextUp" class="mt-2 text-sm text-white/60">Le faltan <b class="text-white mp-num">{{ nextUp.gap.toFixed(1) }}</b> de promedio para ser <b :style="{ color: MP_TIER_COLOR[nextUp.t] }">{{ nextUp.t }}</b>.</p>
                 <p v-if="nextDown?.t" class="text-sm text-white/60">Con <b class="text-white mp-num">{{ nextDown.gap.toFixed(1) }}</b> menos bajaría a <b :style="{ color: MP_TIER_COLOR[nextDown.t] }">{{ nextDown.t }}</b>.</p>
               </div>
@@ -180,8 +177,8 @@ const uniqueCounted = computed(() => {
 
           <!-- Cartas que cuentan -->
           <div class="mp-card mt-5 p-4 md:p-5">
-            <h3 class="font-display font-black italic uppercase text-xl mb-1">Las 20 que cuentan</h3>
-            <p class="text-sm text-white/50 mb-4">Las cartas con más poder del mazo (las de 0 no cuentan). Ajusta con − y +.</p>
+            <h3 class="font-display font-black italic uppercase text-xl mb-1">Los 8 Pokémon que cuentan</h3>
+            <p class="text-sm text-white/50 mb-4">Los de mejor nota, sin las preevoluciones de una línea que ya está en el mazo. Si hay menos de 8, cada lugar vacío vale 20. Los Entrenadores no suman. Lo que ajustes con − y + también cambia el precio en el GTS.</p>
             <ul class="grid sm:grid-cols-2 gap-x-6 gap-y-2">
               <li v-for="c in uniqueCounted" :key="c.id" class="flex items-center gap-3">
                 <img :src="cardImg(c.img || c.id)" alt="" class="w-8 rounded-[3px]" loading="lazy" @error="onCardImgError($event, c.img || c.id)" />
