@@ -63,7 +63,7 @@ useGsap((mm) => {
         </span>
         <h2 class="sec-head-big text-white">{{ en ? "formats" : "formatos" }}</h2>
       </div>
-      <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 [&:has(details[open])]:items-start">
         <li
           v-for="f in FORMATS"
           :key="f.id"
@@ -111,6 +111,25 @@ useGsap((mm) => {
           </h3>
           <p class="relative mt-2 text-sm font-medium text-white/85">{{ en ? f.poolEn : f.pool }}</p>
           <p class="relative mt-2 text-sm text-white/60 leading-relaxed">{{ en ? f.noteEn : f.note }}</p>
+          <details v-if="f.stars" class="relative mt-3 text-sm">
+            <summary class="cursor-pointer py-1.5 font-medium" :style="{ color: f.color }">
+              {{ en ? "See the star list" : "Ver la lista de estrellas" }}
+            </summary>
+            <dl class="mt-2 space-y-3">
+              <div v-for="row in f.stars" :key="row.stars">
+                <dt :style="{ color: f.color }">
+                  <span aria-hidden="true">{{ "★".repeat(row.stars) }}</span>
+                  <span class="sr-only">{{ row.stars }} {{ en ? (row.stars > 1 ? "stars" : "star") : row.stars > 1 ? "estrellas" : "estrella" }}</span>
+                </dt>
+                <dd class="mt-0.5 text-white/75 leading-relaxed">
+                  {{ row.cards.map((c) => (c.set ? `${c.name} (${(en && c.setEn) || c.set})` : c.name)).join(", ") }}
+                </dd>
+              </div>
+            </dl>
+            <p class="mt-3 text-white/60 leading-relaxed">
+              {{ en ? "Reprints with the same text are worth the same." : "Las reimpresiones con el mismo texto valen lo mismo." }}
+            </p>
+          </details>
         </li>
       </ul>
     </div>

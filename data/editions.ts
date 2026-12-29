@@ -20,11 +20,59 @@ export const EDITIONS: Edition[] = [
   { name: "Wizards Black Star Promos", es: "Promos Wizards", year: 1999, era: "Otras" },
 ];
 
+// `set` sólo cuando la carta tiene versiones de otras ediciones que no suman.
+export type StarRow = { stars: number; cards: { name: string; set?: string; setEn?: string }[] };
+
+// Espejo de HOF_STARS (game/formats.js del servidor): lista original de 2001.
+const HOF_STARS: StarRow[] = [
+  {
+    stars: 3,
+    cards: [
+      { name: "Blastoise", set: "Base Set" },
+      { name: "Wigglytuff", set: "Jungla", setEn: "Jungle" },
+      { name: "Erika's Jigglypuff" },
+      { name: "Sneasel", set: "Neo Genesis" },
+    ],
+  },
+  {
+    stars: 2,
+    cards: [
+      { name: "Electabuzz", set: "Base Set" },
+      { name: "Hitmonchan", set: "Base Set" },
+      { name: "Chansey", set: "Base Set" },
+      { name: "Clefable", set: "Jungla", setEn: "Jungle" },
+      { name: "Scyther", set: "Jungla", setEn: "Jungle" },
+      { name: "Magmar", set: "Fósil", setEn: "Fossil" },
+      { name: "Muk", set: "Fósil", setEn: "Fossil" },
+      { name: "Rocket's Zapdos" },
+      { name: "Super Energy Removal" },
+      { name: "Item Finder" },
+      { name: "Double Colorless Energy" },
+      { name: "Imposter Oak's Revenge" },
+      { name: "The Rocket's Trap" },
+      { name: "Chaos Gym" },
+    ],
+  },
+  {
+    stars: 1,
+    cards: [
+      { name: "Aerodactyl", set: "Fósil", setEn: "Fossil" },
+      { name: "Cleffa" },
+      { name: "Energy Removal" },
+      { name: "Lass" },
+      { name: "Gold Berry" },
+      { name: "Darkness Energy" },
+      { name: "Metal Energy" },
+    ],
+  },
+];
+
 export type Format = {
   id: string; name: string; en: string; pool: string; poolEn: string; note: string; noteEn: string; color: string;
   logo?: string;          // ruta en /public (los logos de formatos van en /formatos)
   flag?: "AR" | "CL";     // bandera junto al nombre (formatos nacionales)
   soon?: boolean;         // reglas todavía por publicar
+  stars?: StarRow[];      // cartas con estrellas (Hall of Fame)
 };
 
 export const FORMATS: Format[] = [
@@ -67,13 +115,13 @@ export const FORMATS: Format[] = [
     id: "hall_of_fame",
     name: "Hall of Fame",
     en: "Hall of Fame",
-    pool: "Reglas próximamente",
-    poolEn: "Rules coming soon",
-    note: "Un formato nuevo para los clásicos de siempre. Muy pronto publicamos qué cartas valen.",
-    noteEn: "A new format for the all-time classics. We'll publish the card pool very soon.",
+    pool: "Todas las ediciones, con 8 estrellas por mazo como máximo",
+    poolEn: "Every set, with up to 8 stars per deck",
+    note: "Las cartas más fuertes valen de 1 a 3 estrellas y cada copia suma. Se juega con las erratas japonesas.",
+    noteEn: "The strongest cards are worth 1 to 3 stars and every copy counts. Played with the Japanese errata.",
     color: "#F2C94C",
     logo: "/formatos/hall-of-fame.webp",
-    soon: true,
+    stars: HOF_STARS,
   },
   {
     id: "rocket_on",
