@@ -133,4 +133,13 @@ patch('NeoTcgMac.js',
 patch('NeoTcgMac.service.worker.js',
  ('FULL_CACHE.some((v) => v === local)', f"(local === '{PCK}' || FULL_CACHE.some((v) => v === local))  /* neoMovil */"),
  ('FULL_CACHE.map((name) => cache.match(name))', f"FULL_CACHE.map(async (name) => (await cache.match(name)) || (name === 'NeoTcgMac.pck' ? cache.match('{PCK}') : undefined))"))
+# Cloudflare guarda las imágenes varias horas: con la huella en la dirección, el ícono y la
+# imagen de carga cambian apenas se publica
+import hashlib
+for name in ('NeoTcgMac.html', 'NeoTcgMac.manifest.json'):
+    p = OUT / name; t = p.read_text()
+    def huella(m):
+        f = OUT / m[1]
+        return f'"{m[1]}?v={hashlib.md5(f.read_bytes()).hexdigest()[:8]}"' if f.exists() else m[0]
+    p.write_text(re.sub(r'"(NeoTcgMac\.[\w.-]*png)"', huella, t))
 print(f'  ✓ {PCK}: {size / 1e6:.0f} MB (normal: {normal / 1e6:.0f} MB)')
